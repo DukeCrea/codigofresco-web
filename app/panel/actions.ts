@@ -12,8 +12,10 @@ import {
   updateLeadStatus,
 } from "../lib/leads";
 import {
+  agregarEvento,
   agregarTarea,
   alternarTarea,
+  borrarEvento,
   borrarTarea,
   createTrabajo,
   deleteTrabajo,
@@ -265,6 +267,34 @@ export async function quitarTarea(formData: FormData) {
 
   await accionProtegida("/panel/trabajos", async () => {
     await borrarTarea(tareaId);
+  });
+
+  revalidatePath("/panel/trabajos");
+  redirect("/panel/trabajos");
+}
+
+export async function anadirEvento(formData: FormData) {
+  const trabajoId = texto(formData, "trabajoId");
+
+  await accionProtegida("/panel/trabajos", async () => {
+    await agregarEvento(
+      trabajoId,
+      texto(formData, "titulo"),
+      texto(formData, "tipo"),
+      texto(formData, "fecha"),
+      texto(formData, "detalle")
+    );
+  });
+
+  revalidatePath("/panel/trabajos");
+  redirect("/panel/trabajos");
+}
+
+export async function quitarEvento(formData: FormData) {
+  const eventoId = texto(formData, "eventoId");
+
+  await accionProtegida("/panel/trabajos", async () => {
+    await borrarEvento(eventoId);
   });
 
   revalidatePath("/panel/trabajos");

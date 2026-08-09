@@ -16,9 +16,29 @@ export type Trabajo = {
   fechaEntrega?: string;
   notas?: string;
   tareas: Tarea[];
+  eventos: Evento[];
   createdAt: string;
   updatedAt: string;
 };
+
+/**
+ * Un apunte de la bitacora del trabajo.
+ *
+ * No son tareas: son cosas que pasaron. Sirven para releer un proyecto
+ * terminado y entender por que se decidio lo que se decidio, que se rompio y
+ * que se aprendio. Es lo que hace que el siguiente proyecto salga mejor.
+ */
+export type Evento = {
+  id: string;
+  fecha: string;
+  tipo: TipoEvento;
+  titulo: string;
+  detalle?: string;
+};
+
+export type TipoEvento = "Hito" | "Decision" | "Incidente" | "Aprendizaje";
+
+export const tiposEvento: TipoEvento[] = ["Hito", "Decision", "Incidente", "Aprendizaje"];
 
 export type Tarea = {
   id: string;
@@ -74,6 +94,15 @@ type TrabajoRow = {
   created_at: string;
   updated_at: string;
   trabajo_tareas?: TareaRow[] | null;
+  trabajo_eventos?: EventoRow[] | null;
+};
+
+type EventoRow = {
+  id: string;
+  fecha: string;
+  tipo: string;
+  titulo: string;
+  detalle: string | null;
 };
 
 type TareaRow = {
@@ -93,8 +122,23 @@ function rowToTrabajo(row: TrabajoRow): Trabajo {
     }))
     .sort((a, b) => a.orden - b.orden);
 
+  /* Mas reciente primero: al abrir un trabajo interesa lo ultimo que paso,
+     * no como empezo. Para leerlo en orden cronologico esta la propia fecha. */
+  const eventos = (row.trabajo_eventos || [])
+    .map((evento) => ({
+      id: evento.id,
+      fecha: evento.fecha,
+      tipo: (tiposEvento.includes(evento.tipo as TipoEvento)
+        ? evento.tipo
+        : "Hito") as TipoEvento,
+      titulo: evento.titulo,
+      detalle: evento.detalle || undefined,
+    }))
+    .sort((a, b) => (a.fecha < b.fecha ? 1 : a.fecha > b.fecha ? -1 : 0));
+
   return {
     tareas,
+    eventos,
     id: row.id,
     leadId: row.lead_id || undefined,
     cliente: row.cliente,
@@ -140,7 +184,7 @@ export function getEstadosTrabajo() {
 export async function listTrabajos() {
   const { data, error } = await getClient()
     .from("trabajos")
-    .select("*, trabajo_tareas(id, titulo, hecha, orden)")
+    .select("*, trabajo_tareas(id, titulo, hecha, orden), trabajo_eventos(id, fecha, tipo, titulo, detalle)")
     .order("created_at", { ascending: false });
 
   if (error) {
@@ -153,7 +197,7 @@ export async function listTrabajos() {
 export async function listTrabajosDeLead(leadId: string) {
   const { data, error } = await getClient()
     .from("trabajos")
-    .select("*, trabajo_tareas(id, titulo, hecha, orden)")
+    .select("*, trabajo_tareas(id, titulo, hecha, orden), trabajo_eventos(id, fecha, tipo, titulo, detalle)")
     .eq("lead_id", leadId)
     .order("created_at", { ascending: false });
 
@@ -304,5 +348,50 @@ export async function borrarTarea(tareaId: string) {
 
   if (error) {
     throw new Error(`No pudimos borrar la tarea: ${error.message}`);
+  }
+}
+
+/* -------------------------------------------------------------------------
+ * Bitacora del trabajo
+ * ---------------------------------------------------------------------- */
+
+export async function agregarEvento(
+  trabajoId: string,
+  titulo: unknown,
+  tipo: unknown,
+  fecha: unknown,
+  detalle: unknown
+) {
+  const texto = cleanText(titulo, 200);
+
+  if (!texto) {
+    throw new Error("Escribe qué pasó antes de añadirlo a la bitácora.");
+  }
+
+  const tipoLimpio = tiposEvento.includes(tipo as TipoEvento) ? (tipo as TipoEvento) : "Hito";
+
+  /* Sin fecha se usa la de hoy. Se permite escribirla a mano porque muchas
+   * cosas se apuntan un par de días después de que pasaran, y una bitácora
+   * con fechas falsas no sirve para reconstruir nada. */
+  const fechaLimpia = cleanDate(fecha) || new Date().toISOString().slice(0, 10);
+
+  const { error } = await getClient().from("trabajo_eventos").insert({
+    trabajo_id: trabajoId,
+    titulo: texto,
+    tipo: tipoLimpio,
+    fecha: fechaLimpia,
+    detalle: cleanNotas(detalle) || null,
+  });
+
+  if (error) {
+    throw new Error(`No pudimos añadir el apunte: ${error.message}`);
+  }
+}
+
+export async function borrarEvento(eventoId: string) {
+  const { error } = await getClient().from("trabajo_eventos").delete().eq("id", eventoId);
+
+  if (error) {
+    throw new Error(`No pudimos borrar el apunte: ${error.message}`);
   }
 }
