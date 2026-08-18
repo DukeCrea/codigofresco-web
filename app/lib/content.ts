@@ -337,6 +337,111 @@ export const resourceArticles: ResourceArticle[] = [
     ],
     relatedServices: ["control-gestion-atencion-leads", "chatbot-whatsapp-redes-sociales-ia", "desarrollo-de-software"],
   },
+  {
+    slug: "cuanto-cuesta-una-pagina-web-en-panama",
+    title: "¿Cuánto cuesta una página web en Panamá? Precios reales 2026",
+    metaTitle: "¿Cuánto cuesta una página web en Panamá? Precios 2026",
+    metaDescription:
+      "Rangos de precio en Panamá para landing pages, webs corporativas, e-commerce y software a medida: qué incluye cada uno, costos ocultos y señales de alerta.",
+    excerpt:
+      "Rangos orientativos del mercado panameño por tipo de proyecto, qué debe incluir cada uno y qué costos recurrentes nadie menciona en la primera reunión.",
+    answer:
+      "En Panamá, una landing page profesional suele costar entre $150 y $500; una web corporativa administrable, entre $300 y $1,500; una tienda en línea, entre $800 y $3,000; y el software a medida parte de los $3,000 por fase. Son rangos orientativos del mercado: el precio real depende del alcance, y por eso cada proyecto serio se cotiza por escrito.",
+    publishedAt: "2026-08-18",
+    updatedAt: "2026-08-18",
+    readingTime: "8 min",
+    sections: [
+      {
+        heading: "Por qué las cifras varían tanto",
+        paragraphs: [
+          "Si pides tres cotizaciones para el mismo sitio en Panamá, es normal recibir una de $200, una de $900 y una de $4,000. No es que alguien esté mintiendo: cada propuesta describe un producto distinto. Una usa una plantilla sin ajustar, otra incluye diseño propio y optimización para Google, y la tercera contempla integraciones y funcionalidad a medida.",
+          "Por eso la pregunta útil no es solo cuánto cuesta, sino qué incluye exactamente ese precio. Los rangos de esta guía son orientativos del mercado panameño en 2026 y sirven para ubicarse; el precio final de cualquier proyecto se define con una cotización detallada por escrito, con alcance, entregables y plazos.",
+        ],
+      },
+      {
+        heading: "Rangos por tipo de proyecto",
+        paragraphs: [
+          "Una landing page —una sola página enfocada en convertir visitas en contactos o ventas— suele moverse entre $150 y $500 según el nivel de diseño, los textos y la conexión con publicidad y medición.",
+          "Una web corporativa administrable, del tipo que necesita la mayoría de las empresas en Panamá —entre 4 y 8 páginas, editable por el propio cliente, con formulario de contacto y optimización para Google—, parte desde unos $300 y puede llegar a $1,500 cuando exige diseño a la medida, versión bilingüe o secciones especiales. Como referencia real: un proyecto corporativo de 6 páginas con tema propio en WordPress, SEO, correos corporativos y formulario conectado a una hoja de cálculo puede entregarse llave en mano por poco más de $400.",
+          "Una tienda en línea funcional —catálogo, carrito, pasarela de pago y notificaciones— suele ubicarse entre $800 y $3,000 según la cantidad de productos, los métodos de pago (Yappy, tarjetas, transferencia) y la logística de entrega. Y el software a medida —sistemas con reglas de negocio propias, varios roles, integraciones o mercados separados, por ejemplo una operación que vende en Panamá y Venezuela con precios y pagos distintos— normalmente parte de los $3,000 por fase y se presupuesta por etapas.",
+        ],
+        bullets: [
+          "Landing page: $150 – $500",
+          "Web corporativa: $300 – $1,500",
+          "E-commerce: $800 – $3,000",
+          "Software a medida: desde $3,000 por fase",
+        ],
+      },
+      {
+        heading: "Qué debe incluir un precio serio",
+        paragraphs: [
+          "Un precio profesional incluye más que páginas publicadas. Antes de comparar cifras, verifica que la propuesta cubra lo mínimo que separa un sitio que trabaja de un folleto en internet.",
+        ],
+        bullets: [
+          "Diseño adaptado a celular, tablet y computadora",
+          "Panel para editar textos e imágenes sin programar",
+          "Optimización SEO: títulos, datos estructurados, sitemap",
+          "Formulario que registra los prospectos, no solo un correo",
+          "Carga rápida e imágenes optimizadas",
+          "Propiedad total del sitio y sus accesos para el cliente",
+        ],
+      },
+      {
+        heading: "Factores que suben o bajan el precio",
+        paragraphs: [
+          "Sube el precio todo lo que exige trabajo a la medida: diseño propio en lugar de plantilla, redacción de contenidos desde cero, versión en otro idioma, integraciones con sistemas que ya usa la empresa (CRM, facturación, WhatsApp), cantidad de productos en una tienda y funcionalidad especial como cotizadores, reservas o áreas de clientes.",
+          "Baja el precio llegar con el material listo —textos, fotografías, logotipo— y definir bien el alcance desde el inicio. Los proyectos más caros no suelen serlo por la tecnología, sino por los cambios de rumbo a mitad de camino: cada rediseño sobre lo ya construido cuesta más que haberlo decidido antes.",
+        ],
+      },
+      {
+        heading: "Los costos que no aparecen en la cotización",
+        paragraphs: [
+          "El desarrollo se paga una vez; la operación se paga siempre. Un sitio profesional en Panamá tiene costos recurrentes que conviene conocer antes de firmar: el dominio ronda los $15 a $25 al año; un hosting decente, entre $5 y $15 al mes; el correo corporativo sobre Google Workspace, alrededor de $6 a $7 por usuario al mes; y el mantenimiento —actualizaciones, respaldos, seguridad— suele ofrecerse desde unos $25 mensuales.",
+          "En total, mantener operativa una web corporativa típica cuesta entre $25 y $50 al mes entre servicios de terceros y mantenimiento. Desconfía de quien no menciona estos costos: no desaparecen por omitirlos, solo llegan por sorpresa. Y un punto no negociable: dominio y hosting deben contratarse a nombre del cliente, nunca del proveedor.",
+        ],
+      },
+      {
+        heading: "Señales de alerta en una cotización demasiado barata",
+        paragraphs: [
+          "Una web de $100 existe, pero conviene entender qué se está comprando. Las señales de alerta más comunes en el mercado panameño son fáciles de detectar si se sabe qué preguntar.",
+        ],
+        bullets: [
+          "No especifica qué incluye ni cuántas páginas son",
+          "El dominio y el hosting quedan a nombre del proveedor",
+          "No entrega accesos ni propiedad del sitio",
+          "No menciona SEO, velocidad ni versión móvil",
+          "Cobra cada cambio pequeño porque el cliente no puede editar",
+          "No existe cotización por escrito ni garantía",
+        ],
+      },
+      {
+        heading: "Cómo saber cuánto costaría tu proyecto",
+        paragraphs: [
+          "La única cifra que importa es la de tu caso: cuántas páginas, qué debe hacer el sitio, con qué sistemas se conecta y quién lo va a operar. En DukeCrea cada proyecto se cotiza por escrito, con alcance detallado, plazos de entrega, rondas de revisión y garantía, y el sitio queda en propiedad total del cliente.",
+          "Si estás evaluando una página web para tu empresa en Panamá, pide un diagnóstico gratis en dukecrea.com/contacto: revisamos tu situación, te decimos qué tipo de proyecto necesitas de verdad y recibes una cotización clara para comparar con quien quieras.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "¿Cuánto cuesta una página web sencilla en Panamá?",
+        a: "Una landing page profesional suele costar entre $150 y $500, y una web corporativa administrable parte desde unos $300 más los costos anuales de dominio y hosting. El precio exacto depende del número de páginas, el diseño y las funciones, por eso se confirma con una cotización por escrito.",
+      },
+      {
+        q: "¿Cuánto cuesta mantener una página web al mes?",
+        a: "Entre $25 y $50 mensuales para una web corporativa típica: hosting ($5–$15), dominio prorrateado, correo corporativo si se usa Google Workspace y un plan de mantenimiento con actualizaciones y respaldos desde unos $25 al mes.",
+      },
+      {
+        q: "¿Por qué hay webs de $100 y webs de $3,000?",
+        a: "Porque son productos distintos. La de $100 suele ser una plantilla sin SEO, sin panel de edición y muchas veces con el dominio a nombre del proveedor. La de $3,000 incluye diseño propio, funcionalidad a medida o comercio electrónico. Lo importante es comparar qué incluye cada precio, no solo la cifra.",
+      },
+      {
+        q: "¿El precio incluye el dominio y el hosting?",
+        a: "Normalmente no: son servicios de terceros que se pagan aparte ($15–$25 al año el dominio y $5–$15 al mes el hosting) y deben contratarse a nombre del cliente. Una cotización seria los detalla por separado en lugar de esconderlos.",
+      },
+    ],
+    relatedServices: ["paginas-web-corporativas", "e-commerce", "desarrollo-de-software"],
+  },
 ];
 
 export function getResourceArticle(slug: string) {
