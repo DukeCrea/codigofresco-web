@@ -10,6 +10,8 @@ import { getServiceBySlug, siteConfig } from "../../lib/site";
 
 type Props = { params: Promise<{ slug: string }> };
 
+const dateFormatter = new Intl.DateTimeFormat("es-PA", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+
 export const dynamicParams = false;
 
 export function generateStaticParams() {
@@ -73,7 +75,7 @@ export default async function ResourcePage({ params }: Props) {
               <h1 className="mt-4 text-4xl font-bold leading-tight md:text-6xl">{article.title}</h1>
               <p className="mt-6 text-lg leading-8 text-gray-300">{article.excerpt}</p>
               <p className="mt-5 text-sm text-gray-300">
-                Publicado y revisado el <time dateTime={article.updatedAt}>17 de agosto de 2026</time> por el equipo de DukeCrea.
+                Publicado y revisado el <time dateTime={article.updatedAt}>{dateFormatter.format(new Date(article.updatedAt))}</time> por el equipo de DukeCrea.
               </p>
             </div>
           </header>
