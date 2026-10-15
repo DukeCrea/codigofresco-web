@@ -165,6 +165,20 @@ export default async function IndustriaPage({ params }: Props) {
               </Link>
             ) : null}
           </div>
+          {industria.producto ? (
+            <div className="mx-auto mt-6 flex max-w-4xl flex-col gap-5 rounded-xl border border-lime-400/40 bg-lime-400/5 p-8 md:flex-row md:items-center md:justify-between">
+              <div>
+                <p className="text-sm font-semibold uppercase tracking-[0.18em] text-lime-300">Producto listo para usar</p>
+                <p className="mt-3 leading-7 text-gray-200">{industria.producto.pitch}</p>
+              </div>
+              <Link
+                href={industria.producto.href}
+                className="shrink-0 rounded-lg bg-lime-400 px-6 py-3 text-center font-bold text-gray-950 transition hover:bg-lime-300"
+              >
+                Conocer {industria.producto.name}
+              </Link>
+            </div>
+          ) : null}
         </section>
 
         <section className="border-t border-gray-900 bg-black px-6 py-20 md:px-8">

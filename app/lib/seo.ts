@@ -72,6 +72,26 @@ export function buildMetadata({
   };
 }
 
+/**
+ * Metaetiquetas de verificación de Google Search Console y Bing Webmaster Tools.
+ *
+ * Los códigos vienen de variables de entorno para no tener que tocar código
+ * cada vez que se da de alta una propiedad. No son secretos (se ven en el HTML
+ * de cualquier página), pero así quedan junto al resto de la configuración del
+ * despliegue. Se leen al compilar: tras cambiarlas hay que volver a desplegar.
+ * Si la propiedad se verifica por DNS, estas variables pueden quedar vacías.
+ */
+export function siteVerification(): Metadata["verification"] {
+  const google = process.env.GOOGLE_SITE_VERIFICATION?.trim();
+  const bing = process.env.BING_SITE_VERIFICATION?.trim();
+  if (!google && !bing) return undefined;
+
+  return {
+    ...(google ? { google } : {}),
+    ...(bing ? { other: { "msvalidate.01": bing } } : {}),
+  };
+}
+
 export function breadcrumbJsonLd(items: Array<{ name: string; path: string }>) {
   return {
     "@type": "BreadcrumbList",

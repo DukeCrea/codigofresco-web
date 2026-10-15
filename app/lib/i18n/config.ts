@@ -23,6 +23,7 @@ export const segmentMap: Record<string, string> = {
   casos: "cases",
   nosotros: "about",
   contacto: "contact",
+  productos: "products",
 };
 
 /** Slug de cada servicio: español -> inglés. */
@@ -93,6 +94,7 @@ export function alternatePaths(esPath: string): { es: string; en: string | null 
     "/privacidad": "/en/privacy",
     "/cookies": "/en/cookies",
     "/terminos": "/en/terms",
+    "/productos/zodesk": "/en/products/zodesk",
   };
 
   return { es: esPath, en: simple[esPath] ?? null };
@@ -108,6 +110,7 @@ export function englishPaths(): string[] {
     ...Object.values(caseSlugMap).map((slug) => `/en/cases/${slug}`),
     "/en/about",
     "/en/contact",
+    "/en/products/zodesk",
     "/en/privacy",
     "/en/cookies",
     "/en/terms",

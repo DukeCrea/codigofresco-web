@@ -96,6 +96,8 @@ export type CaseStudy = {
   capabilities: string[];
   stack: string[];
   relatedServices: string[];
+  /** Producto propio que nació de este proyecto, si lo hay. */
+  product?: { name: string; href: string };
 };
 
 export const caseStudies: CaseStudy[] = [
@@ -105,16 +107,17 @@ export const caseStudies: CaseStudy[] = [
     sector: "Concesionario de autos",
     metaTitle: "Caso Champion Motors: automatización para concesionario",
     metaDescription:
-      "Web, documentos, OCR, Telegram, Zoho CRM y Google Drive conectados para apoyar la operación comercial de Champion Motors.",
+      "Web del concesionario y ZoDesk, la plataforma que une contratos, lectura de cédulas, clientes, cobros, Zoho CRM y Google Drive en la operación de Champion Motors.",
     challenge:
       "La operación comercial necesitaba producir cotizaciones y contratos, leer documentos, organizar archivos y mantener seguimiento sin depender de tareas desconectadas.",
     solution:
-      "Desarrollamos la web del concesionario y ChampionDesk, un flujo que usa Telegram como interfaz operativa, OCR para leer cédulas, Zoho CRM para la gestión comercial y Google Drive para organizar documentos.",
+      "Desarrollamos la web del concesionario y la plataforma que hoy se llama ZoDesk: contratos y proformas que se generan desde el celular, lectura de cédulas con OCR, reparto de clientes entre vendedores, cobros, Zoho CRM para la gestión comercial y Google Drive para ordenar los documentos. Empezó como un bot de mensajería para generar contratos y creció hasta convertirse en un sistema completo.",
     result:
-      "El equipo dispone de un recorrido conectado para generar documentos, consultar información y emitir recordatorios de saldos desde herramientas que ya forman parte de su trabajo diario.",
-    capabilities: ["Captura y consulta de datos", "Generación de contratos y cotizaciones", "OCR de cédulas", "Recordatorios comerciales"],
-    stack: ["Laravel", "Python", "Telegram", "Zoho CRM", "Google Drive"],
+      "El equipo opera compras, ventas, cobros, trámites y caja desde un mismo sistema, en la computadora o en el celular. Lo construido para Champion Motors es la base de ZoDesk, que hoy ofrecemos a otros concesionarios y talleres.",
+    capabilities: ["Contratos y proformas automáticos", "OCR de cédulas", "Reparto y seguimiento de clientes", "Cobros y saldos"],
+    stack: ["Laravel", "Python", "FastAPI", "Zoho CRM", "Google Drive"],
     relatedServices: ["desarrollo-de-software", "control-gestion-atencion-leads", "panel-monitor-administrativo-inteligente"],
+    product: { name: "ZoDesk", href: "/productos/zodesk" },
   },
   {
     slug: "baretec-wordpress-corporativo",
@@ -347,8 +350,8 @@ export const resourceArticles: ResourceArticle[] = [
       "Rangos orientativos del mercado panameño por tipo de proyecto, qué debe incluir cada uno y qué costos recurrentes nadie menciona en la primera reunión.",
     answer:
       "En Panamá, una landing page profesional suele costar entre $150 y $500; una web corporativa administrable, entre $300 y $1,500; una tienda en línea, entre $800 y $3,000; y el software a medida parte de los $3,000 por fase. Son rangos orientativos del mercado: el precio real depende del alcance, y por eso cada proyecto serio se cotiza por escrito.",
-    publishedAt: "2026-08-18",
-    updatedAt: "2026-08-18",
+    publishedAt: "2026-10-15",
+    updatedAt: "2026-10-15",
     readingTime: "8 min",
     sections: [
       {
@@ -417,8 +420,8 @@ export const resourceArticles: ResourceArticle[] = [
       {
         heading: "Cómo saber cuánto costaría tu proyecto",
         paragraphs: [
-          "La única cifra que importa es la de tu caso: cuántas páginas, qué debe hacer el sitio, con qué sistemas se conecta y quién lo va a operar. En DukeCrea cada proyecto se cotiza por escrito, con alcance detallado, plazos de entrega, rondas de revisión y garantía, y el sitio queda en propiedad total del cliente.",
-          "Si estás evaluando una página web para tu empresa en Panamá, pide un diagnóstico gratis en dukecrea.com/contacto: revisamos tu situación, te decimos qué tipo de proyecto necesitas de verdad y recibes una cotización clara para comparar con quien quieras.",
+          "La única cifra que importa es la de tu caso: cuántas páginas, qué debe hacer el sitio, con qué sistemas se conecta y quién lo va a operar. En CodigoFresco cada proyecto se cotiza por escrito, con alcance detallado, plazos de entrega, rondas de revisión y garantía, y el sitio queda en propiedad total del cliente.",
+          "Si estás evaluando una página web para tu empresa en Panamá, pide un diagnóstico gratis en codigofresco.com/contacto: revisamos tu situación, te decimos qué tipo de proyecto necesitas de verdad y recibes una cotización clara para comparar con quien quieras.",
         ],
       },
     ],
@@ -441,6 +444,168 @@ export const resourceArticles: ResourceArticle[] = [
       },
     ],
     relatedServices: ["paginas-web-corporativas", "e-commerce", "desarrollo-de-software"],
+  },
+  {
+    slug: "por-que-mi-pagina-web-no-aparece-en-google",
+    title: "¿Por qué mi página web no aparece en Google? Causas y soluciones",
+    metaTitle: "¿Por qué mi página web no aparece en Google?",
+    metaDescription:
+      "Las causas más comunes por las que una web no aparece en Google y cómo resolverlas: indexación, Search Console, sitemap, contenido, velocidad y ficha de negocio.",
+    excerpt:
+      "Una guía para revisar paso a paso por qué Google no muestra tu sitio, qué puedes arreglar tú mismo y cuándo el problema está en cómo se construyó la web.",
+    answer:
+      "Una página web no aparece en Google por tres motivos principales: Google todavía no la ha descubierto o indexado, algo en el sitio le impide indexarla (una etiqueta noindex, un robots.txt mal configurado o páginas duplicadas), o sí está indexada, pero no tiene contenido ni autoridad suficientes para competir en las búsquedas que importan. Search Console es la herramienta gratuita que permite saber en cuál de los tres casos estás.",
+    publishedAt: "2026-10-15",
+    updatedAt: "2026-10-15",
+    readingTime: "7 min",
+    sections: [
+      {
+        heading: "Primero: comprueba si Google conoce tu sitio",
+        paragraphs: [
+          "Escribe site:tudominio.com en el buscador de Google. Si no aparece ningún resultado, Google no tiene tu web en su índice y el problema es de indexación, no de posicionamiento. Si aparecen tus páginas, pero no cuando buscas lo que vendes, el problema es de relevancia y competencia.",
+          "Esa distinción ahorra tiempo y dinero: no tiene sentido invertir en contenido o en enlaces si Google ni siquiera puede leer el sitio, y no sirve de nada pedir una reindexación si la web ya está indexada y lo que falta es una página que responda a la búsqueda del cliente.",
+        ],
+      },
+      {
+        heading: "Causas técnicas que impiden la indexación",
+        paragraphs: [
+          "Son las más frustrantes porque no se ven a simple vista: el sitio se ve bien en el navegador, pero le dice a Google que no lo indexe. Suelen aparecer cuando una web se publica desde un entorno de pruebas o cuando una plantilla trae configuraciones por defecto que nadie revisó.",
+        ],
+        bullets: [
+          "Etiqueta noindex olvidada en todo el sitio o en páginas clave",
+          "Un robots.txt que bloquea el rastreo de todo el dominio",
+          "Sin sitemap.xml o con URLs que dan error",
+          "Versiones duplicadas (con y sin www, http y https) sin redirección",
+          "Contenido que solo se carga con JavaScript y llega vacío al rastreador",
+          "Una web nueva que nadie ha dado de alta en Search Console",
+        ],
+      },
+      {
+        heading: "Search Console: la herramienta que lo explica todo",
+        paragraphs: [
+          "Google Search Console es gratuita y muestra qué páginas están indexadas, cuáles no y por qué. Allí se envía el sitemap, se solicita la indexación de una URL nueva y se ven las búsquedas por las que tu web ya aparece, con sus clics e impresiones.",
+          "Para darla de alta hay que demostrar que eres el dueño del dominio, con un registro DNS o una etiqueta en el HTML. Bing tiene su equivalente, Bing Webmaster Tools, que además alimenta a varios asistentes de inteligencia artificial. Si tu proveedor no te dio acceso a ninguna de las dos, pídeselo: son tuyas, no suyas.",
+        ],
+      },
+      {
+        heading: "Cuando sí está indexada, pero nadie la encuentra",
+        paragraphs: [
+          "Una web de cinco páginas con textos genéricos compite mal contra sitios con años de contenido. Google muestra la página que mejor responde a cada búsqueda, y si tu sitio solo dice que ofreces servicios de calidad, no responde a nada concreto.",
+          "Lo que funciona es tener una página por cada servicio y por cada tipo de cliente, con títulos que usen las palabras con las que busca la gente, preguntas frecuentes reales y datos verificables. También ayudan la velocidad de carga en el celular, los datos estructurados que explican a Google qué es cada página y los enlaces desde otros sitios que hablan de tu empresa.",
+        ],
+      },
+      {
+        heading: "Si tu negocio atiende en una ciudad, no olvides la ficha",
+        paragraphs: [
+          "Para búsquedas como diseño de páginas web en Panamá o taller de pintura cerca de mí, Google muestra primero el mapa con fichas de negocio. Crear y verificar el Perfil de Empresa de Google, con categoría, horario, fotos y reseñas, suele traer contactos antes que la propia web.",
+        ],
+      },
+      {
+        heading: "Cuándo el problema es la web misma",
+        paragraphs: [
+          "Si el sitio está hecho con un constructor que no deja editar títulos ni descripciones, carga lento en el celular o no permite crear páginas nuevas sin pagar cada cambio, ningún ajuste de SEO lo va a salvar. En ese caso conviene rehacerlo sobre una base que el equipo pueda mantener y que Google pueda leer sin obstáculos.",
+          "En CodigoFresco revisamos estos puntos en el diagnóstico inicial, sin costo: te decimos si el problema es de indexación, de contenido o de la plataforma, y qué cuesta resolverlo.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "¿Cuánto tarda Google en indexar una página web nueva?",
+        a: "Puede tardar desde unos días hasta varias semanas. Enviar el sitemap en Search Console y solicitar la indexación de las páginas principales acelera el proceso, pero Google decide cuándo rastrear y qué indexar.",
+      },
+      {
+        q: "¿Tengo que pagar para aparecer en Google?",
+        a: "No. Los resultados orgánicos no se compran. Lo que se paga son los anuncios de Google Ads, que aparecen marcados como patrocinados. El posicionamiento orgánico depende de la calidad técnica y del contenido del sitio.",
+      },
+      {
+        q: "¿Por qué mi web aparece cuando busco el nombre de mi empresa, pero no mis servicios?",
+        a: "Porque buscar el nombre es fácil: nadie más compite por él. Para aparecer en búsquedas de servicios hace falta una página dedicada a cada uno, con contenido útil y suficiente autoridad frente a la competencia.",
+      },
+      {
+        q: "¿Sirve de algo el archivo llms.txt para la inteligencia artificial?",
+        a: "Es un resumen del sitio pensado para asistentes de IA. No sustituye al SEO: los asistentes también se apoyan en buscadores como Google y Bing, así que primero hay que estar bien indexado.",
+      },
+    ],
+    relatedServices: ["seo-y-geo", "paginas-web-corporativas", "landing-pages"],
+  },
+  {
+    slug: "software-para-concesionarios-de-autos",
+    title: "Software para concesionarios de autos: qué debe tener en 2026",
+    metaTitle: "Software para concesionarios de autos: qué debe tener",
+    metaDescription:
+      "Qué debe resolver un software o CRM para concesionarios de autos usados: inventario, leads, contratos, cobros, trámites y marketing. Guía para elegir en Latinoamérica.",
+    excerpt:
+      "Los módulos que de verdad mueven la operación de un patio de autos usados y las preguntas que conviene hacer antes de contratar un sistema.",
+    answer:
+      "Un buen software para concesionarios de autos usados debe reunir en un solo lugar el inventario con su costo real, los clientes que llegan de la web y las redes, los contratos y documentos, los cobros y saldos, los trámites de traspaso y la medición de la publicidad. Si cada una de esas piezas vive en una herramienta distinta, el concesionario sigue dependiendo de hojas de cálculo y de la memoria de su equipo.",
+    publishedAt: "2026-10-15",
+    updatedAt: "2026-10-15",
+    readingTime: "6 min",
+    sections: [
+      {
+        heading: "Por qué un CRM genérico se queda corto",
+        paragraphs: [
+          "Los CRM genéricos están pensados para registrar contactos y oportunidades. Un concesionario necesita eso y mucho más: cada venta lleva un auto con su historial de gastos, un contrato con datos exactos, a veces un bono del banco o una carta promesa, un traspaso que tarda semanas y un saldo que hay que cobrar.",
+          "Cuando el CRM no entiende de autos, el equipo termina usándolo como libreta de teléfonos y el resto de la operación sigue en Word, Excel y WhatsApp.",
+        ],
+      },
+      {
+        heading: "Los módulos que no pueden faltar",
+        paragraphs: [
+          "Más que una lista larga de funciones, importa que estas piezas estén conectadas entre sí, para que un dato se escriba una sola vez.",
+        ],
+        bullets: [
+          "Inventario con el costo de compra y lo invertido en cada auto",
+          "Reparto de clientes de la web y las redes entre vendedores",
+          "Contratos y proformas generados con los datos del cliente",
+          "Lectura de cédula y documentos del vehículo",
+          "Cuentas por cobrar, cartas promesa y bonos del banco",
+          "Trámites de traspaso con su estado",
+          "Caja chica y gastos con recibo",
+          "Medición de qué campaña trae compradores",
+        ],
+      },
+      {
+        heading: "La ganancia real de cada auto",
+        paragraphs: [
+          "Muchos patios conocen el precio de venta, pero no lo que realmente ganaron. El margen real es el precio de venta menos la compra y todo lo que se le invirtió: mecánica, pintura, rines, trámites y la pauta que hizo falta para venderlo. Un sistema que registra cada gasto contra el auto da esa cifra sin hacer cuentas a mano.",
+        ],
+      },
+      {
+        heading: "Preguntas antes de contratar un sistema",
+        paragraphs: [
+          "Una demostración bonita no garantiza que el sistema sirva en tu patio. Estas preguntas ayudan a separar lo que funciona de lo que solo se ve bien.",
+        ],
+        bullets: [
+          "¿Se adapta a mis contratos y a los bancos con los que trabajo?",
+          "¿Mis vendedores pueden usarlo desde el celular?",
+          "¿Se conecta con mi web actual o me obliga a cambiarla?",
+          "¿Quién ve los números del negocio y quién no?",
+          "¿Puedo cancelar sin perder mi información?",
+        ],
+      },
+      {
+        heading: "Comprar un producto o construir a medida",
+        paragraphs: [
+          "Para la mayoría de los concesionarios conviene un producto ya probado, porque el costo de construir un sistema propio solo se justifica cuando la operación tiene reglas que nada en el mercado resuelve. Nosotros hacemos las dos cosas: ZoDesk es el software para concesionarios que desarrollamos con un patio real en Panamá y que hoy se ofrece por suscripción, y cuando un cliente necesita algo distinto, lo construimos a medida.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "¿Cuánto cuesta un software para concesionarios?",
+        a: "Los sistemas por suscripción suelen cobrar una mensualidad según los módulos y el número de usuarios. Como referencia, los planes de ZoDesk van de $100 a $350 al mes para hasta 10 personas, según lo publicado en zodesk.lat.",
+      },
+      {
+        q: "¿Sirve para un concesionario pequeño?",
+        a: "Sí. Un patio pequeño suele beneficiarse más, porque la misma persona vende, cobra y hace los trámites, y un sistema ordenado le devuelve horas cada semana.",
+      },
+      {
+        q: "¿Tengo que dejar de usar WhatsApp?",
+        a: "No. Lo razonable es que el sistema se apoye en WhatsApp: que el vendedor reciba el aviso y abra la conversación con un toque, y que quede registrado quién atiende a cada cliente.",
+      },
+    ],
+    relatedServices: ["desarrollo-de-software", "control-gestion-atencion-leads", "panel-monitor-administrativo-inteligente"],
   },
 ];
 

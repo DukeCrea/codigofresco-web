@@ -974,8 +974,8 @@ export const cases = [
   {
     client: "Champion Motors",
     sector: "Concesionario de autos",
-    desc: "Web del concesionario + ChampionDesk: bot de Telegram que genera contratos y cotizaciones, lee cédulas con OCR, se integra con Zoho CRM y Google Drive, y envía recordatorios de saldos.",
-    tags: ["Laravel", "Python", "Telegram", "Zoho CRM"],
+    desc: "Web del concesionario + la plataforma que hoy es ZoDesk: contratos y proformas desde el celular, lectura de cédulas con OCR, reparto de clientes, cobros, Zoho CRM y Google Drive.",
+    tags: ["Laravel", "Python", "FastAPI", "Zoho CRM"],
   },
   {
     client: "BARETEC Panamá",

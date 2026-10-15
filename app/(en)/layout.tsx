@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { AnalyticsScripts } from "../analytics-scripts";
 import { enServices } from "../lib/i18n/en/services";
-import { defaultSocialImage, organizationId, serializeJsonLd, websiteId } from "../lib/seo";
+import { defaultSocialImage, organizationId, serializeJsonLd, websiteId, siteVerification } from "../lib/seo";
 import { siteConfig } from "../lib/site";
 import "../globals.css";
 
@@ -20,6 +20,7 @@ import "../globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
+  verification: siteVerification(),
   applicationName: siteConfig.name,
   title: {
     default: "Software, Automation and AI Agency | CodigoFresco",

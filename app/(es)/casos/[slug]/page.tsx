@@ -85,6 +85,20 @@ export default async function CasePage({ params }: Props) {
             </div>
           </section>
 
+          {item.product ? (
+            <section className="px-6 pb-20 md:px-8">
+              <div className="mx-auto flex max-w-6xl flex-col gap-5 rounded-lg border border-lime-400/40 bg-lime-400/5 p-8 md:flex-row md:items-center md:justify-between">
+                <p className="leading-7 text-gray-200">
+                  Este proyecto se convirtió en <strong className="text-white">{item.product.name}</strong>, nuestro software para
+                  concesionarios y talleres, disponible como suscripción mensual.
+                </p>
+                <Link href={item.product.href} className="shrink-0 rounded-lg bg-lime-400 px-6 py-3 text-center font-bold text-gray-950 transition hover:bg-lime-300">
+                  Conocer {item.product.name}
+                </Link>
+              </div>
+            </section>
+          ) : null}
+
           <section className="border-t border-gray-900 bg-gray-950 px-6 py-20 md:px-8">
             <div className="mx-auto grid max-w-6xl gap-10 lg:grid-cols-2">
               <div>

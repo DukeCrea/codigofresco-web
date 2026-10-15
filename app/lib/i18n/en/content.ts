@@ -99,8 +99,8 @@ export const enCases = [
   {
     client: "Champion Motors",
     sector: "Car dealership",
-    desc: "Dealership website plus an operations bot that generates contracts and quotes, reads ID documents with OCR, syncs with Zoho CRM and Google Drive, and sends balance reminders.",
-    tags: ["Laravel", "Python", "Telegram", "Zoho CRM"],
+    desc: "Dealership website plus the platform that became ZoDesk: contracts and quotes generated from a phone, ID reading with OCR, lead routing, collections, Zoho CRM and Google Drive.",
+    tags: ["Laravel", "Python", "FastAPI", "Zoho CRM"],
   },
   {
     client: "BARETEC Panama",
@@ -229,16 +229,17 @@ export const enCaseStudies: CaseStudy[] = [
     sector: "Car dealership",
     metaTitle: "Case Study: Car Dealership Automation",
     metaDescription:
-      "Website, documents, OCR, messaging, Zoho CRM and Google Drive connected to support a dealership's commercial operation.",
+      "Dealership website and ZoDesk, the platform that ties contracts, ID reading, leads, collections, Zoho CRM and Google Drive into one operation.",
     challenge:
       "The sales operation had to produce quotes and contracts, read customer documents, organize files and keep follow-up alive, all through disconnected manual tasks.",
     solution:
-      "We built the dealership website and an operations layer that uses a messaging bot as the interface, OCR to read ID documents, Zoho CRM for sales management and Google Drive to organize paperwork.",
+      "We built the dealership website and the platform now called ZoDesk: contracts and quotes generated from a phone, OCR to read ID documents, lead routing across salespeople, collections, Zoho CRM for sales management and Google Drive to organize paperwork. It started as a messaging bot for contracts and grew into a complete system.",
     result:
-      "The team now has one connected path to generate documents, look up information and send balance reminders, from tools that were already part of their day.",
-    capabilities: ["Data capture and lookup", "Contract and quote generation", "ID document OCR", "Sales reminders"],
-    stack: ["Laravel", "Python", "Telegram", "Zoho CRM", "Google Drive"],
+      "The team runs purchasing, sales, collections, paperwork and cash from a single system, on a computer or a phone. What we built for Champion Motors is the foundation of ZoDesk, which we now offer to other dealerships and body shops.",
+    capabilities: ["Automatic contracts and quotes", "ID document OCR", "Lead routing and follow-up", "Collections and balances"],
+    stack: ["Laravel", "Python", "FastAPI", "Zoho CRM", "Google Drive"],
     relatedServices: ["custom-software-development", "lead-management", "intelligent-admin-dashboard"],
+    product: { name: "ZoDesk", href: "/en/products/zodesk" },
   },
   {
     slug: "corporate-wordpress-site",

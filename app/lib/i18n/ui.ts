@@ -68,6 +68,7 @@ export const ui: Record<Locale, UiDictionary> = {
             { label: "Soluciones", href: "/servicios" },
             { label: "Casos", href: "/casos" },
             { label: "Recursos", href: "/recursos" },
+            { label: "ZoDesk", href: "/productos/zodesk" },
             { label: "Nosotros", href: "/nosotros" },
             { label: "Contacto", href: "/contacto" },
           ],
@@ -118,6 +119,7 @@ export const ui: Record<Locale, UiDictionary> = {
           links: [
             { label: "Solutions", href: "/en/services" },
             { label: "Work", href: "/en/cases" },
+            { label: "ZoDesk", href: "/en/products/zodesk" },
             { label: "About", href: "/en/about" },
             { label: "Contact", href: "/en/contact" },
           ],

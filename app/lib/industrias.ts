@@ -22,6 +22,8 @@ export type Industria = {
   caso: { client: string; desc: string; detalles: string[] };
   faq: Array<{ q: string; a: string }>;
   serviciosRelacionados: string[];
+  /** Producto propio que resuelve esta industria, con su página en el sitio. */
+  producto?: { name: string; href: string; pitch: string };
   whatsapp: string;
 };
 
@@ -60,14 +62,14 @@ export const industrias: Industria[] = [
       },
       {
         title: "Operación desde el teléfono",
-        desc: "Todo el flujo funciona desde un bot de mensajería, así que el vendedor lo usa en el piso de ventas y no atado a un escritorio.",
+        desc: "Todo el flujo funciona en el navegador del celular, así que el vendedor lo usa en el piso de ventas y no atado a un escritorio.",
       },
     ],
     caso: {
       client: "Champion Motors",
-      desc: "Concesionario de autos para el que construimos la web y ChampionDesk, el sistema que hoy maneja su operación documental.",
+      desc: "Concesionario de autos para el que construimos la web y la plataforma que hoy es ZoDesk, con la que maneja compras, ventas, cobros y trámites.",
       detalles: [
-        "Bot de Telegram que genera contratos y cotizaciones",
+        "Contratos y proformas que se generan desde el celular",
         "Lectura de cédulas con OCR",
         "Integración con Zoho CRM y Google Drive",
         "Recordatorios automáticos de saldos",
@@ -80,7 +82,7 @@ export const industrias: Industria[] = [
       },
       {
         q: "¿Mis vendedores tienen que aprender un programa nuevo?",
-        a: "No necesariamente. La operación puede vivir dentro de una app de mensajería que ya usan a diario, con preguntas guiadas. Esa fue la decisión de diseño en Champion Motors y por eso se adoptó rápido.",
+        a: "No hace falta un curso. Cada persona entra desde el celular y el sistema le hace preguntas guiadas para armar el contrato o registrar la venta. Esa fue la decisión de diseño en Champion Motors y por eso se adoptó rápido.",
       },
       {
         q: "¿Puede adaptarse a mis formatos de contrato?",
@@ -96,6 +98,12 @@ export const industrias: Industria[] = [
       "control-gestion-atencion-leads",
       "chatbot-whatsapp-redes-sociales-ia",
     ],
+    producto: {
+      name: "ZoDesk",
+      href: "/productos/zodesk",
+      pitch:
+        "Si prefieres no construir desde cero, ZoDesk es nuestro software para concesionarios listo para usar: inventario, compras, ventas, contratos, cobros y marketing por una suscripción mensual.",
+    },
     whatsapp:
       "Hola CodigoFresco, tengo un concesionario de autos y quiero automatizar contratos y cotizaciones. ¿Podemos hablar?",
   },
@@ -168,6 +176,81 @@ export const industrias: Industria[] = [
     serviciosRelacionados: ["e-commerce", "desarrollo-de-software", "panel-monitor-administrativo-inteligente"],
     whatsapp:
       "Hola CodigoFresco, quiero vender en varios países con una sola tienda. ¿Podemos hablar?",
+  },
+  {
+    slug: "talleres-de-latoneria-y-pintura",
+    eyebrow: "Talleres",
+    metaTitle: "Software para talleres de latonería y pintura",
+    metaDescription:
+      "Sistema para talleres de latonería y pintura en Panamá: cada carro por estación, cotizaciones por pieza por WhatsApp, inventario de insumos, cobros y créditos.",
+    heroTitle: "Software para talleres de latonería y pintura",
+    intro:
+      "En un taller, la plata se pierde en los detalles: el carro que nadie sabe en qué estación va, la cotización que se discute al final, el galón de pintura que salió de la bodega sin anotar para qué carro. Construimos ZoDesk talleres para que cada carro tenga su etapa, su cotización y su cobro en un solo sistema.",
+    problemas: [
+      "Para saber en qué va un carro hay que ir a buscarlo al patio o preguntarle a cada trabajador.",
+      "La cotización se hace a mano y el cliente discute el precio cuando el trabajo ya está hecho.",
+      "Los insumos salen de la bodega y nadie anota para qué carro fueron, así que el costo real de cada trabajo es un misterio.",
+      "Las cuotas de los autos vendidos a crédito se llevan en un cuaderno y los atrasos se descubren tarde.",
+    ],
+    construimos: [
+      {
+        title: "Cada carro en su estación",
+        desc: "Tú defines las estaciones del taller (chapistería, preparación, pintura, lavado) y ves quién tiene cada carro y cuántos días lleva ahí.",
+      },
+      {
+        title: "Cotización por pieza",
+        desc: "Se marcan las piezas en el dibujo del carro, el precio sale de tu lista y la cotización se envía por WhatsApp. Cada cambio queda guardado como una versión nueva.",
+      },
+      {
+        title: "Inventario ligado al carro",
+        desc: "Cada salida de bodega queda asociada al carro que la usó, con aviso cuando un insumo está por acabarse.",
+      },
+      {
+        title: "Cobros y créditos",
+        desc: "Lo que debe cada cliente y, si vendes carros a crédito, la cuota de cada día con los más atrasados primero.",
+      },
+      {
+        title: "Trabajadores con PIN",
+        desc: "Cada trabajador entra desde el celular con su nombre y un PIN, ve solo sus carros y toca «Empezar» y «Terminé». La plata solo la ven el dueño y administración.",
+      },
+    ],
+    caso: {
+      client: "ZoDesk talleres",
+      desc: "Nuestro sistema para talleres, hecho junto a un taller de latonería y pintura en Panamá y en producción como servicio mensual.",
+      detalles: [
+        "Estaciones configurables y seguimiento por carro",
+        "Cotizaciones por pieza enviadas por WhatsApp",
+        "Contratos de venta a cuotas y cartas con membrete",
+        "Gastos fijos, maquinaria y recordatorios",
+      ],
+    },
+    faq: [
+      {
+        q: "¿Mis trabajadores tienen que saber de computadoras?",
+        a: "No. Cada uno entra desde el celular con su nombre y un PIN, ve solo los carros que tiene asignados y marca cuándo empieza y cuándo termina.",
+      },
+      {
+        q: "¿Puedo pasar lo que ya tengo en Excel?",
+        a: "Sí. Los autos que ya tienes a crédito se suben de una vez desde una hoja de Excel, y los proveedores, el equipo y la maquinaria se cargan contigo al empezar.",
+      },
+      {
+        q: "¿Cuánto cuesta?",
+        a: "ZoDesk talleres tiene un solo plan de $200 al mes, para hasta 10 personas y sin costo de instalación. Los precios vigentes están publicados en zodesk.lat/talleres.",
+      },
+      {
+        q: "¿Y si mi taller necesita algo que el sistema no hace?",
+        a: "Escríbenos. Si es algo que sirve a otros talleres, lo evaluamos para el producto; si es exclusivo de tu operación, lo cotizamos como desarrollo a medida.",
+      },
+    ],
+    serviciosRelacionados: ["desarrollo-de-software", "panel-monitor-administrativo-inteligente", "control-gestion-atencion-leads"],
+    producto: {
+      name: "ZoDesk talleres",
+      href: "/productos/zodesk",
+      pitch:
+        "ZoDesk talleres es parte de ZoDesk, el ecosistema de CodigoFresco para negocios de autos. Funciona en el navegador y en el celular, sin instalar nada.",
+    },
+    whatsapp:
+      "Hola CodigoFresco, tengo un taller de latonería y pintura y quiero ver ZoDesk talleres. ¿Podemos hablar?",
   },
 ];
 
