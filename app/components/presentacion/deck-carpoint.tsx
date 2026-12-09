@@ -13,6 +13,13 @@ import { DeckProgress } from "./deck-progress";
  */
 
 const WA_NUMBER = "50763006579";
+const DEMO_WEB = "https://demo.codigofresco.com";
+const DEMO_PANEL = "https://demo.codigofresco.com/admin";
+const DEMO_OTRO = "https://demo1.codigofresco.com";
+
+function waLink(texto: string) {
+  return `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(texto)}`;
+}
 const etapas = ["Inicio", "Web", "ZoDesk", "Chatbot", "Planes", "Siguiente paso"] as const;
 
 function Captura({ src, alt, caption, priority = false }: { src: string; alt: string; caption?: string; priority?: boolean }) {
@@ -80,7 +87,8 @@ const modulos: Array<[string, string[]]> = [
 ];
 
 export function DeckCarpoint() {
-  const wa = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent("Hola Código Fresco, les escribo de Carpoint. Vi su presentación y quiero conversar.")}`;
+  const wa = waLink("Hola Código Fresco, les escribo de Carpoint. Vi la presentación y queremos agendar una reunión.");
+  const waUsuario = waLink("Hola Código Fresco, les escribo de Carpoint. Queremos un usuario de prueba para el panel de la web.");
 
   return (
     <div className="min-h-screen bg-[#050505] text-[#ededed]">
@@ -104,7 +112,7 @@ export function DeckCarpoint() {
                   <PixelArrow />
                 </a>
                 <a href={wa} target="_blank" rel="noopener noreferrer" className="cf-btn-ghost">
-                  Escribir por WhatsApp
+                  Agendar una reunión
                 </a>
               </div>
             </div>
@@ -114,7 +122,7 @@ export function DeckCarpoint() {
           </div>
           <ol className="relative mx-auto mt-14 grid max-w-6xl gap-3 sm:grid-cols-3">
             {[
-              ["01", "Web de catálogo", "USD 2,000 · pago único"],
+              ["01", "Web de catálogo", "USD 2,000 · 50 % al iniciar y 50 % a la entrega"],
               ["02", "ZoDesk", "USD 250 al mes"],
               ["03", "ZoDesk + Chatbot", "USD 800 al mes"],
             ].map(([n, t, p]) => (
@@ -147,8 +155,41 @@ export function DeckCarpoint() {
                 <Check><strong className="text-white">Español e inglés</strong>, con SEO para aparecer en Google.</Check>
               </ul>
               <div className="mt-8"><Precio monto="USD 2,000" detalle="pago único" /></div>
+              <p className="mt-3 text-gray-300"><strong className="text-white">50 %</strong> al iniciar y <strong className="text-white">50 %</strong> a la entrega.</p>
             </div>
             <Captura src="web-panel.jpg" alt="Panel administrativo con rendimiento, sincronización y línea de tiempo de un vehículo" caption="Panel administrativo: rendimiento y dónde está publicado cada auto." />
+          </div>
+          <div className="mt-12 rounded-3xl border border-lime-400/40 bg-[#0c0d0b] p-6 sm:p-8">
+            <p className="cf-eyebrow">{"// pruébela usted mismo"}</p>
+            <p className="font-display mt-2 text-2xl text-white sm:text-3xl">La web y su panel ya están funcionando</p>
+            <ol className="mt-6 grid gap-4 md:grid-cols-3">
+              {[
+                ["Abra la web de demostración", "Recorra el catálogo, las fichas, el cotizador y el financiamiento como lo haría un cliente."],
+                ["Entre al panel administrativo", "Le enviamos por WhatsApp un usuario de administrador de prueba."],
+                ["Suba un auto", "Cárguelo con sus fotos y véalo publicado en la web al instante."],
+              ].map(([t, b], i) => (
+                <li key={t} className="break-inside-avoid">
+                  <span className="font-mono text-xs text-lime-400">{`0${i + 1}`}</span>
+                  <p className="font-display mt-1 text-lg text-white">{t}</p>
+                  <p className="mt-1 text-sm leading-6 text-gray-400">{b}</p>
+                </li>
+              ))}
+            </ol>
+            <div className="mt-7 flex flex-wrap gap-3">
+              <a href={DEMO_WEB} target="_blank" rel="noopener noreferrer" className="cf-btn">
+                Abrir la web de demostración
+                <PixelArrow />
+              </a>
+              <a href={DEMO_PANEL} target="_blank" rel="noopener noreferrer" className="cf-btn-ghost">
+                Entrar al panel
+              </a>
+              <a href={waUsuario} target="_blank" rel="noopener noreferrer" className="cf-btn-ghost">
+                Pedir mi usuario de prueba
+              </a>
+            </div>
+            <p className="mt-5 text-sm leading-6 text-gray-500">
+              demo.codigofresco.com · También puede ver otro diseño en <a href={DEMO_OTRO} target="_blank" rel="noopener noreferrer" className="text-gray-300 underline underline-offset-4">demo1.codigofresco.com</a>. Las demos vuelven a su estado inicial cada noche: puede probar sin miedo a dañar nada.
+            </p>
           </div>
         </Lamina>
 
@@ -217,7 +258,7 @@ export function DeckCarpoint() {
         <Lamina id="planes" etapa={4} eyebrow="inversión" title="Elija cómo empezar">
           <ul className="grid gap-5 lg:grid-cols-3">
             {[
-              { n: "01", t: "Web de catálogo", p: "USD 2,000", d: "pago único", items: ["Catálogo, fichas y buscador", "Panel administrativo", "Financiamiento y «Vende tu auto»", "Español, inglés y SEO"], destacado: false },
+              { n: "01", t: "Web de catálogo", p: "USD 2,000", d: "pago único", items: ["50 % al iniciar y 50 % a la entrega", "Catálogo, fichas y buscador", "Panel administrativo", "Financiamiento y «Vende tu auto»", "Español, inglés y SEO"], destacado: false },
               { n: "02", t: "ZoDesk", p: "USD 250", d: "al mes", items: ["CRM y ERP del concesionario", "Contratos, gastos y caja menuda", "Cobros, ventas y trámites", "Todos los módulos incluidos"], destacado: false },
               { n: "03", t: "ZoDesk + Chatbot", p: "USD 800", d: "al mes", items: ["Todo ZoDesk incluido", "Chatbot de WhatsApp con IA", "Precalificación y reparto", "Bandeja para todo el equipo"], destacado: true },
             ].map((plan) => (
@@ -243,10 +284,10 @@ export function DeckCarpoint() {
         </Lamina>
 
         {/* Siguiente paso */}
-        <Lamina id="contacto" etapa={5} fin eyebrow="siguiente paso" title={<>Empecemos por <em className="text-lime-400">una llamada de 30 minutos</em></>} alt>
+        <Lamina id="contacto" etapa={5} fin eyebrow="siguiente paso" title={<>Agendemos una <em className="text-lime-400">reunión</em> y se lo explicamos</>} alt>
           <ol className="grid gap-4 md:grid-cols-3">
             {[
-              ["Conversación", "Nos cuenta cómo venden y administran hoy, y elegimos el plan."],
+              ["Reunión", "Le explicamos cada plan y le mostramos la web y ZoDesk funcionando."],
               ["Instalación", "Activamos ZoDesk con su equipo y cargamos su inventario."],
               ["En marcha", "Publicamos la web y conectamos el chatbot a su WhatsApp."],
             ].map(([t, b], i) => (
@@ -259,13 +300,13 @@ export function DeckCarpoint() {
           </ol>
           <div className="mt-8 grid gap-6 rounded-3xl bg-lime-400 p-8 text-black md:grid-cols-[1fr_auto] md:items-center md:p-10">
             <div>
-              <p className="font-display text-3xl sm:text-4xl">Conversemos por WhatsApp</p>
-              <p className="mt-2 text-lg text-black/75">Le mostramos ZoDesk y la web funcionando, en vivo.</p>
+              <p className="font-display text-3xl sm:text-4xl">Agendemos una reunión</p>
+              <p className="mt-2 text-lg text-black/75">En persona o por videollamada: le mostramos todo en vivo y resolvemos sus dudas.</p>
               <a href={wa} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center gap-3 rounded-xl bg-black px-6 py-3.5 text-lg font-bold text-white transition hover:-translate-y-0.5">
-                Escribir al +507 6300-6579
+                Agendar por WhatsApp
                 <PixelArrow className="text-lime-400" />
               </a>
-              <p className="mt-4 text-sm text-black/70">codigofresco.com · hola@codigofresco.com</p>
+              <p className="mt-4 text-sm text-black/70">+507 6300-6579 · codigofresco.com · hola@codigofresco.com</p>
             </div>
             <div className="mx-auto w-40 rounded-3xl bg-black p-2 md:w-48">
               <Mascot variant="icono" decorative sizes="12rem" className="w-full rounded-2xl" />
