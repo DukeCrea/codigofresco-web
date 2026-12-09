@@ -13,7 +13,7 @@ export type Mercado = {
   precios: { web: string; google: string; plataforma: string; chatbot: string; campanas: string };
   notaPago: string;
   /** Formato numérico del mercado. */
-  n: { cpm: string; cpc: string; paginas: string; clics: string; conversaciones: string; btu: string };
+  n: { paginas: string; conversaciones: string; btu: string };
 };
 
 export const mercados: Record<Mercado["id"], Mercado> = {
@@ -30,7 +30,7 @@ export const mercados: Record<Mercado["id"], Mercado> = {
       campanas: "Desde USD 300 al mes",
     },
     notaPago: "",
-    n: { cpm: "USD 0.32", cpc: "USD 0.07", paginas: "2,283", clics: "4,646", conversaciones: "5,000", btu: "12,000" },
+    n: { paginas: "2,283", conversaciones: "5,000", btu: "12,000" },
   },
   // Precios indicados por Antonio el 27 de noviembre de 2026.
   venezuela: {
@@ -45,7 +45,7 @@ export const mercados: Record<Mercado["id"], Mercado> = {
       campanas: "Desde USD 250 al mes",
     },
     notaPago: "Se puede pagar en bolívares, dólares u otra divisa. ",
-    n: { cpm: "USD 0,32", cpc: "USD 0,07", paginas: "2.283", clics: "4.646", conversaciones: "5.000", btu: "12.000" },
+    n: { paginas: "2.283", conversaciones: "5.000", btu: "12.000" },
   },
 };
 
