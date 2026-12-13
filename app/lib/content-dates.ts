@@ -42,7 +42,7 @@ export function pageDates(path: string) {
     files.splice(0, 1, `${base}/industrias/[slug]/page.tsx`, "app/lib/industrias.ts");
   } else if (["/", "/nosotros", "/about", "/casos", "/cases", "/proyectos", "/projects", "/contacto", "/contact"].includes(route)) {
     files.push("app/components/portfolio/pages.tsx", "app/lib/about.ts");
-    if (route === "/") files.push("app/components/portfolio/home.tsx", "app/components/venezuela-offers.tsx");
+    if (route === "/") files.push("app/components/portfolio/home.tsx");
   } else if (route === "/recursos") files.push("app/lib/content.ts");
   else if (route === "/blog") files.push("app/lib/blog.ts");
   const sources = files.flatMap((file) => {

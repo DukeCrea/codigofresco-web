@@ -114,7 +114,8 @@ export default async function ResourcePage({ params }: Props) {
           </div>
         </article>
 
-        <VenezuelaOffers serviceSlugs={article.relatedServices} />
+        {/* Los precios de Venezuela solo se muestran en contenido para Venezuela: Panamá tiene otros precios. */}
+        {article.slug.includes("venezuela") ? <VenezuelaOffers serviceSlugs={article.relatedServices} /> : null}
 
         <section className="border-t border-gray-900 bg-gray-950 px-6 py-16 md:px-8">
           <div className="mx-auto max-w-7xl">

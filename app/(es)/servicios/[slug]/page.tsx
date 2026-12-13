@@ -7,7 +7,6 @@ import { Breadcrumbs, MarketingHeader, SiteFooter, SystemVisual } from "../../..
 import { breadcrumbJsonLd, buildMetadata, organizationId, serializeJsonLd } from "../../../lib/seo";
 import { getServiceBySlug, getWhatsAppUrl, services, siteConfig } from "../../../lib/site";
 import { industrias } from "../../../lib/industrias";
-import { VenezuelaOffers } from "../../../components/venezuela-offers";
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -234,8 +233,6 @@ export default async function ServicePage({ params }: Props) {
             </div>
           </div>
         </section>
-
-        <VenezuelaOffers serviceSlugs={[service.slug]} />
 
         {relatedIndustries.length > 0 ? (
           <section className="border-t border-gray-900 px-6 py-14 md:px-8">

@@ -8,7 +8,6 @@ import { MascotSwitch } from "../brand/mascot-switch";
 import { MascotCue, PixelArrow, Pixels } from "../brand/pixels";
 import { LeadLights } from "./demos/lead-lights";
 import { CaseGrid } from "./filters";
-import { VenezuelaOffers } from "../venezuela-offers";
 
 /**
  * Portada de Código Fresco.
@@ -270,8 +269,6 @@ export function PortfolioHome({ lang }: { lang: Locale }) {
           </ul>
         </div>
       </section>
-
-      {lang === "es" ? <VenezuelaOffers /> : null}
 
       {/* ---------- Soluciones ---------- */}
       <section id="soluciones" aria-labelledby="soluciones-titulo" className="border-t border-white/10 py-20">
