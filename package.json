@@ -9,7 +9,7 @@
     "lint": "eslint",
     "audit:seo": "node scripts/audit-public-pages.mjs",
     "indexnow": "node scripts/indexnow.mjs",
-    "prebuild": "node scripts/content-dates.mjs"
+    "prebuild": "node scripts/check-modern-polyfills.mjs && node scripts/content-dates.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.110.0",

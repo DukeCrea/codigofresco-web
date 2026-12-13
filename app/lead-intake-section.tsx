@@ -13,7 +13,7 @@ import {
   WhatsAppIcon,
   ZapIcon,
 } from "./icons";
-import { getWhatsAppUrl, siteConfig } from "./lib/site";
+import { getWhatsAppUrl, siteConfig } from "./lib/site-config";
 import type { Locale } from "./lib/i18n/config";
 import { getForm, type ProjectId } from "./lib/i18n/form";
 import { AnalyticsEvent, tagSession, track } from "./lib/analytics";

@@ -66,6 +66,19 @@ const securityHeaders = [
 const nextConfig: NextConfig = {
   allowedDevOrigins: ["127.0.0.1"],
   poweredByHeader: false,
+  experimental: {
+    // Los estilos llegan con el HTML: evita una ida adicional a la red en la
+    // primera visita. Revisar esta opción experimental al actualizar Next.
+    inlineCss: true,
+  },
+  turbopack: {
+    resolveAlias: {
+      // Next 16 admite Chrome/Edge/Firefox 111 y Safari 16.4: estos navegadores
+      // ya incorporan los métodos ES que Next sigue incluyendo como fallback.
+      // Conservamos URL.canParse y comprobamos el módulo original en prebuild.
+      "../build/polyfills/polyfill-module": "./app/lib/modern-polyfills.js",
+    },
+  },
   images: {
     // Evita saltar de 384 a 640 px para las mascotas y tarjetas intermedias.
     imageSizes: [32, 48, 64, 96, 128, 256, 384, 416, 512],

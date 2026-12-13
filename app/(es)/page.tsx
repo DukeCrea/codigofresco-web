@@ -1,4 +1,4 @@
-import { HomePageBody } from "../components/portfolio/pages";
+import { HomePageBody } from "../components/portfolio/home-page";
 import { buildMetadata } from "../lib/seo";
 
 export const metadata = buildMetadata({
