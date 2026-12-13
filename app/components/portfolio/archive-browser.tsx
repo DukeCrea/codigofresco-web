@@ -45,7 +45,7 @@ export function ArchiveBrowser({
         </label>
       </div>
       <p className="mt-4 text-sm text-gray-500" aria-live="polite">
-        {visible.length} {lang === "es" ? "proyectos" : "projects"}
+        {visible.length} {lang === "es" ? (visible.length === 1 ? "proyecto" : "proyectos") : (visible.length === 1 ? "project" : "projects")}
       </p>
 
       {groupOrder.map((group) => {
