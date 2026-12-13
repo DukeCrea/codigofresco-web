@@ -211,9 +211,21 @@
     "published": "2026-08-17",
     "modified": "2026-09-19"
   },
+  "app/(es)/venezuela/chatbot-whatsapp/page.tsx": {
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "app/(es)/venezuela/page.tsx": {
     "published": "2026-08-10",
-    "modified": "2026-11-15"
+    "modified": "2026-12-13"
+  },
+  "app/(es)/venezuela/pagina-web/page.tsx": {
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
+  "app/(es)/venezuela/producto-landing.tsx": {
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "app/analytics-scripts.tsx": {
     "published": "2026-07-31",
@@ -341,7 +353,7 @@
   },
   "app/lib/content-dates.ts": {
     "published": "2026-11-15",
-    "modified": "2026-11-15"
+    "modified": "2026-12-13"
   },
   "app/lib/content.ts": {
     "published": "2026-08-17",
@@ -443,6 +455,10 @@
     "published": "2026-08-06",
     "modified": "2026-08-06"
   },
+  "app/lib/venezuela-productos.ts": {
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "app/llms-full.txt/route.ts": {
     "published": "2026-11-15",
     "modified": "2026-11-16"
@@ -465,6 +481,6 @@
   },
   "app/sitemap.ts": {
     "published": "2026-07-01",
-    "modified": "2026-11-15"
+    "modified": "2026-12-13"
   }
 }
