@@ -6,6 +6,8 @@ import { CheckIcon, WhatsAppIcon } from "../../../icons";
 import { Breadcrumbs, MarketingHeader, SiteFooter, SystemVisual } from "../../../marketing-layout";
 import { breadcrumbJsonLd, buildMetadata, organizationId, serializeJsonLd } from "../../../lib/seo";
 import { getServiceBySlug, getWhatsAppUrl, services, siteConfig } from "../../../lib/site";
+import { industrias } from "../../../lib/industrias";
+import { VenezuelaOffers } from "../../../components/venezuela-offers";
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -42,6 +44,7 @@ export default async function ServicePage({ params }: Props) {
   if (!service) notFound();
 
   const relatedCases = getCases("es").filter((item) => item.services.includes(service.slug));
+  const relatedIndustries = industrias.filter((item) => item.serviciosRelacionados.includes(service.slug));
   const relatedServices = service.related
     .map((relatedSlug) => getServiceBySlug(relatedSlug))
     .filter((related): related is NonNullable<typeof related> => Boolean(related));
@@ -231,6 +234,25 @@ export default async function ServicePage({ params }: Props) {
             </div>
           </div>
         </section>
+
+        <VenezuelaOffers serviceSlugs={[service.slug]} />
+
+        {relatedIndustries.length > 0 ? (
+          <section className="border-t border-gray-900 px-6 py-14 md:px-8">
+            <div className="mx-auto max-w-7xl">
+              <h2 className="text-3xl font-bold text-white">Esta solución en tu industria</h2>
+              <div className="mt-7 grid gap-5 md:grid-cols-2">
+                {relatedIndustries.map((industry) => (
+                  <Link key={industry.slug} href={`/industrias/${industry.slug}`} className="rounded-2xl border border-gray-800 bg-gray-950 p-6 hover:border-lime-400">
+                    <h3 className="text-xl font-bold text-white">{industry.heroTitle}</h3>
+                    <p className="mt-3 leading-7 text-gray-300">{industry.metaDescription}</p>
+                    <span className="mt-4 inline-block font-semibold text-lime-400">Ver la solución para este sector →</span>
+                  </Link>
+                ))}
+              </div>
+            </div>
+          </section>
+        ) : null}
 
         {relatedCases.length > 0 && (
           <section className="border-t border-gray-900 px-6 py-20 md:px-8">

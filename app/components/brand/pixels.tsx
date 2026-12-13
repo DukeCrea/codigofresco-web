@@ -68,7 +68,7 @@ export function MascotCue({
         />
       </span>
       <p className="cf-eyebrow min-w-0">
-        <span className="text-gray-500">{`// ${step} · `}</span>
+        <span className="text-gray-400">{`// ${step} · `}</span>
         {children}
       </p>
       <span aria-hidden="true" className="hidden h-px flex-1 bg-white/10 sm:block" />

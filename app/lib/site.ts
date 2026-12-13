@@ -487,17 +487,17 @@ export const services: Service[] = [
     category: "automation",
     categoryLabel: "Automatizaciones",
     icon: "bot",
-    title: "Chatbot para WhatsApp o redes sociales con IA",
+    title: "Chatbots multicanal con IA",
     shortTitle: "Chatbot con IA",
-    metaTitle: "Chatbot de WhatsApp con IA en Panamá",
+    metaTitle: "Chatbots multicanal con IA para empresas",
     metaDescription:
-      "Chatbots con IA para WhatsApp y redes sociales en Panamá: atienden, califican y responden a tus clientes 24/7 sin que pierdas una venta.",
+      "Chatbots para WhatsApp, Instagram, TikTok, Telegram y web: califican prospectos, presentan productos y conectan señales de conversión según el alcance.",
     eyebrow: "Atención con IA",
     heroTitle: "Un chatbot con IA para responder sin dejar leads esperando",
     summary:
       "Automatiza respuestas frecuentes, calificación de clientes y derivación a tu equipo desde WhatsApp o redes.",
     description:
-      "Diseño chatbots que entienden preguntas frecuentes, capturan datos, orientan al cliente y entregan conversaciones listas para seguimiento humano.",
+      "Diseñamos chatbots inteligentes para WhatsApp, Instagram, TikTok, Telegram y web. Responden preguntas, califican prospectos, presentan productos y entregan el contexto al equipo. Los canales y las señales de conversión para Meta y Google se configuran según las cuentas, los permisos y el alcance acordado.",
     outcomes: [
       "Menos mensajes sin responder.",
       "Leads mejor calificados antes de hablar con ventas.",
@@ -511,7 +511,7 @@ export const services: Service[] = [
       "Integración con CRM o hojas",
     ],
     process: ["Casos de uso", "Guiones", "Entrenamiento", "Integración", "Pruebas reales"],
-    stack: ["WhatsApp", "Instagram", "IA", "Python", "APIs"],
+    stack: ["WhatsApp", "Instagram", "TikTok", "Telegram", "Web", "IA", "APIs"],
     faq: [
       {
         q: "¿Reemplaza al equipo humano?",
@@ -520,6 +520,14 @@ export const services: Service[] = [
       {
         q: "¿Puede usar información de mi empresa?",
         a: "Sí. Creo una base de conocimiento con soluciones, horarios, precios orientativos y reglas de atención.",
+      },
+      {
+        q: "¿Los cinco canales están incluidos en cualquier plan?",
+        a: "Los canales se acuerdan según tu necesidad y las conexiones disponibles para tus cuentas. Revisamos permisos, funciones y costos antes de contratar; no damos por incluidas todas las integraciones.",
+      },
+      {
+        q: "¿Puede enviar señales de conversión a Meta y Google?",
+        a: "Se pueden configurar eventos de prospectos calificados o ventas según la integración y los datos disponibles. Primero definimos qué representa cada evento y cómo se verificará; un clic a WhatsApp no equivale a una venta.",
       },
     ],
     related: ["control-gestion-atencion-leads", "respuestas-automatizadas-comentarios-redes-sociales", "software-automatizado-publicaciones-redes-sociales"],

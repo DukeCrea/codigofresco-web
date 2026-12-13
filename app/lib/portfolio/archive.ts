@@ -60,7 +60,7 @@ const sources: Source[] = [
     stack: "Laravel 10 · Filament 3 · MySQL · Go · SQL Server",
     status: t("En producción. Trabajo colaborativo; quedan pendientes documentados de SEO y datos.", "In production. Collaborative work; documented SEO and data items remain open."),
     caseId: "saint",
-    url: "https://camsmark.shop",
+    url: "https://camsmark.com/pa",
     visibility: "private",
   },
   {

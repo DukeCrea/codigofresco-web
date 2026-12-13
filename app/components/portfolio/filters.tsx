@@ -76,12 +76,12 @@ export function CaseGrid({ lang, cases }: { lang: Locale; cases: CaseCardData[] 
               href={c.href}
               className="group flex h-full flex-col rounded-3xl border border-white/10 bg-white/[0.02] p-6 transition hover:-translate-y-0.5 hover:border-lime-400/60 hover:bg-white/[0.04] sm:p-7"
             >
-              <div className="flex items-center justify-between gap-4 text-xs uppercase tracking-[0.2em] text-gray-500">
+              <div className="flex items-center justify-between gap-4 text-xs uppercase tracking-[0.2em] text-gray-400">
                 <span>{t.caseLabel} {String(c.order).padStart(2, "0")}</span>
                 <span className="text-right">{c.disciplines.map((d) => t.disciplines[d]).join(" · ")}</span>
               </div>
               <h3 className="font-display mt-6 text-3xl leading-tight text-white group-hover:text-lime-400 sm:text-4xl">{c.title}</h3>
-              <p className="mt-2 text-sm text-gray-500">{c.context}</p>
+              <p className="mt-2 text-sm text-gray-400">{c.context}</p>
               <p className="mt-4 flex-1 leading-7 text-gray-300">{c.hook}</p>
               <span className="mt-6 text-sm font-semibold text-lime-400">{t.readCase} →</span>
             </Link>

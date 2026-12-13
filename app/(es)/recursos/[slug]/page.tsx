@@ -8,6 +8,7 @@ import { Breadcrumbs, MarketingHeader, SiteFooter } from "../../../marketing-lay
 import { getResourceArticle, resourceArticles } from "../../../lib/content";
 import { breadcrumbJsonLd, buildMetadata, organizationId, personId, serializeJsonLd } from "../../../lib/seo";
 import { getServiceBySlug, siteConfig } from "../../../lib/site";
+import { VenezuelaOffers } from "../../../components/venezuela-offers";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -112,6 +113,8 @@ export default async function ResourcePage({ params }: Props) {
             </section>
           </div>
         </article>
+
+        <VenezuelaOffers serviceSlugs={article.relatedServices} />
 
         <section className="border-t border-gray-900 bg-gray-950 px-6 py-16 md:px-8">
           <div className="mx-auto max-w-7xl">

@@ -22,9 +22,11 @@ export function LangLink({
   children: React.ReactNode;
 }) {
   const pathname = usePathname() || "/";
-  const target = lang === "es" ? alternatePaths(pathname).en ?? "/en" : esPathFromEn(pathname) ?? "/";
+  const equivalent = lang === "es" ? alternatePaths(pathname).en : esPathFromEn(pathname);
+  const target = equivalent ?? (lang === "es" ? "/en" : "/");
+  const label = equivalent ? ariaLabel : lang === "es" ? "Ir al inicio en inglés" : "Go to the Spanish homepage";
   return (
-    <Link href={target} hrefLang={lang === "es" ? "en" : "es"} aria-label={ariaLabel} className={className}>
+    <Link href={target} hrefLang={lang === "es" ? "en" : "es"} aria-label={label} className={className}>
       {children}
     </Link>
   );

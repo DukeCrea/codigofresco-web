@@ -452,13 +452,13 @@ export const enServices: Service[] = [
     shortTitle: "AI chatbot",
     metaTitle: "AI Chatbots for WhatsApp and Social Messaging",
     metaDescription:
-      "AI chatbots that answer, qualify and route customers around the clock on WhatsApp, Instagram and Messenger, so no lead sits waiting.",
+      "AI chatbots for WhatsApp, Instagram, TikTok, Telegram and web: qualify leads, present products and connect conversion signals within the agreed scope.",
     eyebrow: "AI-assisted service",
     heroTitle: "An AI chatbot that answers before a lead gives up",
     summary:
       "Automate common questions, lead qualification and handoff to your team across messaging and social channels.",
     description:
-      "We design chatbots that understand common questions, capture details, guide the customer and hand your team conversations that are ready for follow-up.",
+      "We design intelligent chatbots for WhatsApp, Instagram, TikTok, Telegram and web. They answer questions, qualify leads, present products and hand context to your team. Channels and conversion signals for Meta and Google depend on the accounts, permissions and agreed scope.",
     outcomes: [
       "Fewer unanswered messages.",
       "Better-qualified leads before sales gets involved.",
@@ -472,7 +472,7 @@ export const enServices: Service[] = [
       "CRM or spreadsheet integration",
     ],
     process: ["Use cases", "Scripts", "Training", "Integration", "Live testing"],
-    stack: ["WhatsApp", "Instagram", "AI", "Python", "APIs"],
+    stack: ["WhatsApp", "Instagram", "TikTok", "Telegram", "Web", "AI", "APIs"],
     faq: [
       {
         q: "Does it replace our team?",

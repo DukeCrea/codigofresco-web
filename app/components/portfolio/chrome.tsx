@@ -171,7 +171,7 @@ export function PortfolioFooter({ lang }: { lang: Locale }) {
           </ul>
         </div>
       </div>
-      <p className="mx-auto mt-12 max-w-7xl border-t border-white/10 pt-6 text-xs text-gray-500">
+      <p className="mx-auto mt-12 max-w-7xl border-t border-white/10 pt-6 text-xs text-gray-400">
         © {new Date().getFullYear()} Código Fresco · Antonio Duque.{" "}
         {lang === "es"
           ? "Los casos describen trabajo real; las cifras de clientes no se publican."

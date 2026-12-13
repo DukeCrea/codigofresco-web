@@ -162,6 +162,104 @@ export type ResourceArticle = {
 
 export const resourceArticles: ResourceArticle[] = [
   {
+    slug: "cuanto-cuesta-chatbot-multicanal-venezuela",
+    title: "Cuánto cuesta un chatbot multicanal en Venezuela y qué debes comparar",
+    metaTitle: "Costo de un chatbot multicanal en Venezuela",
+    metaDescription: "Conoce la oferta de Código Fresco desde US$250 al mes más mensajes: canales, calificación de prospectos, productos y condiciones que debes revisar.",
+    excerpt: "La mensualidad y el consumo de mensajes son conceptos distintos. Esta guía explica nuestra oferta y las preguntas que conviene resolver antes de contratar.",
+    answer: "En Código Fresco, el chatbot multicanal para Venezuela parte de US$250 mensuales, más consumo variable de mensajes. Los canales, las integraciones y cualquier costo de implementación se detallan en la propuesta. El precio anunciado no implica mensajes ilimitados ni los cinco canales incluidos en todos los planes.",
+    publishedAt: "2026-12-13",
+    updatedAt: "2026-12-13",
+    readingTime: "3 min",
+    sections: [
+      {
+        heading: "Qué compone el costo",
+        paragraphs: [
+          "Para comparar propuestas, separa la mensualidad del servicio, el consumo de mensajes y los cargos de implementación o integraciones que se hayan acordado. Nuestra referencia inicial es US$250 al mes; el importe variable se calcula según el consumo y las condiciones de la propuesta.",
+          "Antes de empezar, pide que quede por escrito qué se considera un mensaje facturable, cómo se informa el consumo y qué ocurre si necesitas ampliar el alcance. No publicamos una tarifa única por mensaje porque depende de la configuración contratada.",
+        ],
+        bullets: ["Mensualidad del servicio", "Consumo variable de mensajes", "Implementación, si corresponde", "Integraciones o cambios adicionales acordados"],
+      },
+      {
+        heading: "Qué significa multicanal",
+        paragraphs: [
+          "La oferta contempla WhatsApp, Instagram, TikTok, Telegram y el chat de tu web. Durante el diagnóstico revisamos cuáles necesita tu negocio y qué conexiones están disponibles para tus cuentas. Las funciones y los formatos de productos pueden variar entre canales.",
+          "Conviene empezar por los canales que tu equipo puede atender y medir. La propuesta debe identificar los canales contratados, las cuentas necesarias y el momento en que una conversación pasa a una persona.",
+        ],
+      },
+      {
+        heading: "Qué debe hacer el chatbot para tu negocio",
+        paragraphs: [
+          "Además de responder preguntas, puede recoger necesidad, presupuesto o plazo para calificar un prospecto. También puede presentar información y enlaces de productos según el catálogo conectado, y entregar al asesor el contexto de la conversación.",
+          "La calidad depende de la información disponible y de las reglas acordadas. Preparamos escenarios de prueba para revisar respuestas, derivaciones y límites antes de activar el flujo. No prometemos ventas automáticas ni sustituir todas las decisiones de tu equipo.",
+        ],
+      },
+      {
+        heading: "Cómo evaluar una demostración",
+        paragraphs: [
+          "Prueba preguntas concretas de tu operación: un producto sin existencias, una consulta fuera del catálogo o una persona que pide hablar con un asesor. Revisa si el sistema reconoce sus límites y entrega la información necesaria al equipo.",
+          "Nuestro portafolio incluye una demostración de formulario conversacional de financiamiento con datos ficticios. Sirve para explorar preguntas condicionales y precalificación; no demuestra por sí sola una integración multicanal ni una aprobación de crédito.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "¿El plan incluye mensajes ilimitados?", a: "No. El consumo de mensajes es variable y se cobra aparte de la mensualidad; sus condiciones se especifican en la propuesta." },
+      { q: "¿Los US$250 incluyen implementación?", a: "No debe asumirse. Cualquier cargo de implementación y el alcance de las integraciones se detallan antes de contratar." },
+      { q: "¿Puedo contratarlo desde cualquier ciudad de Venezuela?", a: "Sí. Coordinamos el diagnóstico y el proyecto de forma remota. Revisamos tus cuentas, canales y proceso comercial antes de definir el alcance." },
+    ],
+    relatedServices: ["chatbot-whatsapp-redes-sociales-ia", "control-gestion-atencion-leads"],
+  },
+  {
+    slug: "chatbot-senales-conversion-meta-google",
+    title: "Del clic al prospecto: qué señales puede aportar un chatbot a Meta y Google",
+    metaTitle: "Chatbots y señales de conversión para Meta y Google",
+    metaDescription: "Distingue clics a WhatsApp, conversaciones, prospectos calificados y ventas. Cómo definir las señales de conversión de un chatbot según tu proceso.",
+    excerpt: "Medir un clic es útil, pero no demuestra que exista una conversación o una venta. El proceso comercial debe definir qué representa cada señal.",
+    answer: "Un chatbot puede aportar información para registrar eventos de prospectos calificados o ventas cuando las integraciones, los permisos y los datos lo permiten. Primero se definen las condiciones de cada evento. Un clic a WhatsApp mide intención de contacto; una venta necesita un cierre confirmado por el negocio.",
+    publishedAt: "2026-12-13",
+    updatedAt: "2026-12-13",
+    readingTime: "3 min",
+    sections: [
+      {
+        heading: "Cuatro pasos que conviene medir por separado",
+        paragraphs: ["Cada paso responde a una pregunta distinta. Mantenerlos separados permite ver dónde se pierden oportunidades y evita presentar todo contacto como una venta."],
+        bullets: [
+          "Clic a WhatsApp: la persona intentó abrir el canal de contacto.",
+          "Conversación: se recibió una consulta; el clic por sí solo no lo confirma.",
+          "Prospecto calificado: cumple los criterios que el negocio ha definido.",
+          "Venta: el equipo o sistema comercial confirmó el cierre.",
+        ],
+      },
+      {
+        heading: "Cómo definir un prospecto calificado",
+        paragraphs: [
+          "Una tienda puede necesitar saber qué producto busca la persona y en qué ciudad está. Una empresa de servicios puede preguntar por necesidad, presupuesto y fecha. No existe una lista universal: los criterios deben reflejar qué contactos puede atender tu equipo.",
+          "El chatbot recoge las respuestas y aplica las reglas acordadas. Si falta información o hay una excepción, la conversación se deriva a una persona. Calificar ayuda a priorizar; no garantiza que el contacto compre.",
+        ],
+      },
+      {
+        heading: "Qué acordamos antes de conectar señales",
+        paragraphs: [
+          "Revisamos las cuentas publicitarias, el canal, el CRM o registro comercial y los permisos disponibles. La propuesta define qué evento se enviará, qué condición lo activa y qué información está autorizada para ese fin.",
+          "También acordamos cómo evitar registros duplicados y cómo contrastar los eventos con el negocio. La recepción de una señal por una plataforma y su atribución a una campaña son comprobaciones distintas.",
+        ],
+      },
+      {
+        heading: "Un ejemplo de lectura comercial",
+        paragraphs: [
+          "Si una campaña consigue clics pero no conversaciones, conviene revisar el destino y el mensaje de contacto. Si hay conversaciones pero pocas cumplen los criterios, revisamos la oferta y las preguntas. Si existen prospectos calificados sin cierres, el equipo debe evaluar seguimiento, disponibilidad y propuesta.",
+          "En Código Fresco, estas conexiones se implementan según el alcance del chatbot. La mensualidad anunciada no confirma por sí sola que todas las cuentas o señales ya estén conectadas. La puesta en marcha incluye verificar las integraciones contratadas.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "¿Un clic a WhatsApp cuenta como una venta?", a: "No. Es una intención de contacto. Para medir ventas necesitas confirmar el cierre en el proceso comercial." },
+      { q: "¿Enviar señales garantiza mejores resultados publicitarios?", a: "No. Aporta información para medir y tomar decisiones; los resultados también dependen de la oferta, el tráfico y el seguimiento comercial." },
+      { q: "¿Debo enviar conversaciones completas?", a: "La propuesta debe definir los datos necesarios y autorizados para cada evento. No damos por necesario ni autorizado enviar el contenido completo de las conversaciones." },
+    ],
+    relatedServices: ["chatbot-whatsapp-redes-sociales-ia", "calculo-roi-publicitario", "gestion-control-ads"],
+  },
+  {
     slug: "wordpress-shopify-o-desarrollo-a-medida",
     title: "WordPress, Shopify o desarrollo a medida: cómo elegir",
     metaTitle: "WordPress vs. Shopify vs. desarrollo a medida",

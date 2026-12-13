@@ -4,9 +4,10 @@
 
 Antonio Duque trabaja en marketing y procesos comerciales desde 2016, principalmente en Champion Motors, un concesionario de autos usados en Panamá. De ese trabajo nació ZoDesk, su plataforma de CRM y operación para concesionarios, con una variante para talleres. Construye con agentes de IA bajo su dirección y revisa cada entrega. Idiomas: español nativo, inglés B1. Código Fresco es la marca con la que trabaja junto a Noe Rivas.
 
-Cada caso del portafolio separa lo que está en producción, lo construido, lo probado, lo pendiente y lo que es solo una propuesta. No se publican cifras comerciales de clientes ni tarifas.
+Cada caso del portafolio separa lo que está en producción, lo construido, lo probado, lo pendiente y lo que es solo una propuesta. No se publican cifras comerciales de clientes. Las ofertas para Venezuela sí publican precios iniciales; el alcance final se confirma por escrito.
 
-- Contacto: hola@codigofresco.com · WhatsApp +507 6300-6579
+- Contacto general: hola@codigofresco.com · WhatsApp +507 6300-6579
+- Contacto para las ofertas de Venezuela: WhatsApp +58 412 293 9184
 - Versión en inglés: https://codigofresco.com/en
 
 ## Casos
@@ -32,6 +33,11 @@ Cada caso del portafolio separa lo que está en producción, lo construido, lo p
 - [Integración de e-commerce con ERP](https://codigofresco.com/servicios/integracion-ecommerce-erp), con experiencia en SAINT.
 - [Sistemas para concesionarios y talleres](https://codigofresco.com/servicios/sistemas-concesionarios-talleres)
 - [Todos los servicios](https://codigofresco.com/servicios)
+
+## Ofertas para Venezuela
+
+- [Página web desde US$250](https://codigofresco.com/venezuela/pagina-web): hasta 3 secciones y SEO básico incluido. Revisiones, plazo, dominio y alojamiento se detallan en la cotización. Una tienda, pagos o integraciones se evalúan aparte.
+- [Chatbot multicanal desde US$250 al mes](https://codigofresco.com/venezuela/chatbot-whatsapp): mensualidad más consumo variable de mensajes. WhatsApp, Instagram, TikTok, Telegram y web, según cuentas, permisos y canales contratados. Calificación de prospectos, presentación de productos y señales de conversión para Meta y Google según el alcance. No incluye mensajes ilimitados ni garantiza ventas.
 
 ## Texto completo
 

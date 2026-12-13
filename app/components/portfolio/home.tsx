@@ -8,6 +8,7 @@ import { MascotSwitch } from "../brand/mascot-switch";
 import { MascotCue, PixelArrow, Pixels } from "../brand/pixels";
 import { LeadLights } from "./demos/lead-lights";
 import { CaseGrid } from "./filters";
+import { VenezuelaOffers } from "../venezuela-offers";
 
 /**
  * Portada de Código Fresco.
@@ -270,6 +271,8 @@ export function PortfolioHome({ lang }: { lang: Locale }) {
         </div>
       </section>
 
+      {lang === "es" ? <VenezuelaOffers /> : null}
+
       {/* ---------- Soluciones ---------- */}
       <section id="soluciones" aria-labelledby="soluciones-titulo" className="border-t border-white/10 py-20">
         <MascotCue lang={lang} step="02" variant="corporativa">{c.cueSolutions}</MascotCue>
@@ -284,12 +287,12 @@ export function PortfolioHome({ lang }: { lang: Locale }) {
                   <li key={id} className="cf-reveal">
                     <Link href={item ? caseHref(lang, item) : casesIndex} className="group grid gap-3 py-6 md:grid-cols-[minmax(0,1fr)_2rem_minmax(0,1fr)] md:items-center md:gap-6">
                       <div>
-                        <p className="font-mono text-xs text-gray-500">{c.problem}</p>
+                        <p className="font-mono text-xs text-gray-400">{c.problem}</p>
                         <p className="font-display mt-1 text-xl leading-snug text-white sm:text-2xl">{problem}</p>
                       </div>
                       <span className="hidden text-lime-400 md:block"><PixelArrow className="!h-5 !w-3 transition-transform group-hover:translate-x-1.5" /></span>
                       <div>
-                        <p className="font-mono text-xs text-gray-500">{c.built}</p>
+                        <p className="font-mono text-xs text-gray-400">{c.built}</p>
                         <p className="mt-1 leading-7 text-gray-300">{built}</p>
                         <p className="mt-2 text-sm font-semibold text-lime-400">{item?.title ?? ""} →</p>
                       </div>

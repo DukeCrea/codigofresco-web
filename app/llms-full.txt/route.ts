@@ -5,6 +5,7 @@ import { caseHref, getCases, getWorkshopVariant } from "../lib/portfolio";
 import { getPortfolioUi } from "../lib/portfolio/ui";
 import { services, siteConfig } from "../lib/site";
 import { personalProfiles } from "../lib/seo";
+import { productosVenezuela, venezuelaWhatsAppNumber } from "../lib/venezuela-productos";
 
 export const dynamic = "force-static";
 
@@ -42,6 +43,14 @@ export function GET() {
   for (const item of caseStudies) parts.push(`## ${item.client}`, `${siteConfig.url}/casos/${item.slug}`, section("Reto", [item.challenge]), section("Solución", [item.solution]), section("Resultado funcional", [item.result]), list(item.capabilities), `Herramientas: ${item.stack.join(", ")}`);
   for (const service of services) parts.push(`## ${service.title}`, `${siteConfig.url}/servicios/${service.slug}`, service.heroTitle, service.summary, service.description, section("Resultados previstos", [list(service.outcomes)]), section("Entregables", [list(service.deliverables)]), section("Proceso", [list(service.process)]), `Herramientas: ${service.stack.join(", ")}`, ...service.faq.map(({ q, a }) => section(q, [a])));
   for (const article of resourceArticles) parts.push(`## ${article.title}`, `${siteConfig.url}/recursos/${article.slug}`, article.excerpt, article.answer, ...article.sections.map((entry) => section(entry.heading, [...entry.paragraphs, ...(entry.bullets ? [list(entry.bullets)] : [])])), ...article.faq.map(({ q, a }) => section(q, [a])));
+  parts.push("## Ofertas para Venezuela", `Contacto para estas ofertas: WhatsApp +${venezuelaWhatsAppNumber}`);
+  for (const product of productosVenezuela) {
+    parts.push(`## ${product.breadcrumb}`, `${siteConfig.url}${product.path}`, product.bajada, product.precioNota,
+      section(product.incluyeTitulo ?? "Alcance", product.incluye.map((item) => `${item.titulo}: ${item.detalle}`)),
+      ...product.faq.map(({ q, a }) => section(q, [a])),
+      ...(product.prueba ? [section(product.prueba.titulo, [product.prueba.texto, `${siteConfig.url}${product.prueba.href}`])] : []),
+    );
+  }
   for (const post of getBlogPosts()) {
     parts.push(`## ${post.title}`, `${siteConfig.url}/blog/${post.slug}`, `Autor: ${post.author} · Publicado: ${post.publishedAt} · Actualizado: ${post.updatedAt}`, post.excerpt, ...(post.disclaimer ? [post.disclaimer] : []), ...(post.video ? [`Video: ${post.video.description}\n${siteConfig.url}${post.video.src}`] : []));
     for (const block of post.body) {

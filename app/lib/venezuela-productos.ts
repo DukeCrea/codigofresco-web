@@ -56,7 +56,7 @@ export const productosVenezuela: ProductoVenezuela[] = [
     "path": "/venezuela/pagina-web",
     "codigo": "VE-WEB",
     "metaTitle": "Páginas web en Venezuela desde US$250",
-    "metaDescription": "Páginas web básicas para negocios en Venezuela desde US$250. Presenta tus productos y servicios y facilita el contacto por WhatsApp. Consulta el alcance.",
+    "metaDescription": "Página web para tu negocio en Venezuela desde US$250: hasta 3 secciones, SEO básico y contacto por WhatsApp. Revisa el alcance y solicita tu cotización.",
     "breadcrumb": "Páginas web",
     "etiqueta": "Venezuela · Páginas web para negocios",
     "titulo": "Tu negocio en Venezuela merece",
@@ -64,7 +64,7 @@ export const productosVenezuela: ProductoVenezuela[] = [
     "bajada": "Presenta lo que haces, muestra tus productos o servicios y facilita que tus clientes te contacten. Creamos páginas web para negocios en Venezuela, con una propuesta ajustada a lo que necesitas.",
     "precio": "$250",
     "precioUnidad": "",
-    "precioNota": "Desde US$250 por una página web básica. El alcance, el plazo, el dominio, el alojamiento y cualquier servicio adicional se detallan en la cotización antes de contratar.",
+    "precioNota": "Desde US$250 por una página web de hasta 3 secciones, con SEO básico incluido. Las revisiones, el plazo, el dominio, el alojamiento y cualquier servicio adicional se detallan en la cotización antes de contratar.",
     "ctaPrincipal": "Cotizar mi página web",
     "whatsappMensaje": "Hola Código Fresco, tengo un negocio en Venezuela y quiero información sobre la página web básica desde US$250 (VE-WEB).",
     "dolor": {
@@ -81,8 +81,8 @@ export const productosVenezuela: ProductoVenezuela[] = [
     "incluyeTitulo": "Una página pensada para tu negocio",
     "incluye": [
       {
-        "titulo": "Presentación clara",
-        "detalle": "Organizamos la información de tu negocio para que el visitante entienda qué ofreces y cómo contactarte."
+        "titulo": "Hasta 3 secciones",
+        "detalle": "Organizamos la información de tu negocio en una página de hasta 3 secciones, por ejemplo: presentación, servicios y contacto."
       },
       {
         "titulo": "Experiencia en celular",
@@ -93,8 +93,8 @@ export const productosVenezuela: ProductoVenezuela[] = [
         "detalle": "Facilitamos que las personas interesadas te escriban desde la página."
       },
       {
-        "titulo": "Base para buscadores",
-        "detalle": "Revisamos títulos, descripciones y estructura. El posicionamiento depende de varios factores y no se garantizan posiciones."
+        "titulo": "SEO básico incluido",
+        "detalle": "Configuramos títulos, descripciones y una estructura clara de encabezados. El posicionamiento depende de varios factores y no se garantizan posiciones."
       },
       {
         "titulo": "Alcance por escrito",
@@ -142,7 +142,7 @@ export const productosVenezuela: ProductoVenezuela[] = [
       },
       {
         "q": "¿Qué incluye el precio inicial?",
-        "a": "Preparamos una propuesta para una página web básica según la información de tu negocio. El número de secciones, los textos e imágenes, las revisiones y la entrega se acuerdan por escrito. Una tienda, pagos, reservas o integraciones requieren evaluar un alcance adicional."
+        "a": "Incluye una página web de hasta 3 secciones y SEO básico: títulos, descripciones y estructura de encabezados. Los textos e imágenes, las revisiones y la entrega se acuerdan por escrito. Más secciones, una tienda, pagos, reservas o integraciones requieren evaluar un alcance adicional."
       },
       {
         "q": "¿El dominio y el alojamiento están incluidos?",
@@ -175,7 +175,7 @@ export const productosVenezuela: ProductoVenezuela[] = [
     "slug": "chatbot-whatsapp",
     "path": "/venezuela/chatbot-whatsapp",
     "codigo": "VE-BOT",
-    "metaTitle": "Chatbots multicanal con IA en Venezuela desde US$250/mes",
+    "metaTitle": "Chatbots con IA en Venezuela desde US$250/mes",
     "metaDescription": "Chatbots de ventas con IA para WhatsApp, Instagram, TikTok, Telegram y web en Venezuela. Desde US$250/mes más mensajes: califican prospectos y presentan productos.",
     "breadcrumb": "Chatbots multicanal",
     "etiqueta": "Venezuela · Chatbots inteligentes de ventas",
@@ -243,6 +243,12 @@ export const productosVenezuela: ProductoVenezuela[] = [
         "detalle": "Revisamos las conversaciones y las señales de conversión para ajustar el funcionamiento."
       }
     ],
+    "prueba": {
+      "titulo": "Prueba una demostración de calificación",
+      "texto": "El caso del chatform de financiamiento muestra preguntas condicionales y una precalificación orientativa con datos ficticios. Es una demostración web de ese proceso; no representa un chatbot conectado a los cinco canales ni aprueba créditos.",
+      "href": "/casos/chatform-financiamiento-vehiculos",
+      "enlace": "Ver el caso y probar la demostración"
+    },
     "ejemplo": {
       "titulo": "Una consulta calificada, paso a paso",
       "mensajes": [

@@ -88,8 +88,23 @@ for (const path of ['/robots.txt', '/sitemap.xml', '/llms.txt', '/llms-full.txt'
     assert.equal(meta.width, path.includes('apple') ? 180 : 512);
     assert.equal(meta.height, meta.width);
   } else {
-    assert.equal(buffer.readUInt16LE(4), 2);
-    assert.deepEqual([buffer[6], buffer[22]], [32, 48]);
+    assert.ok(buffer.length >= 6, 'favicon: cabecera incompleta');
+    assert.equal(buffer.readUInt16LE(0), 0, 'favicon: cabecera inválida');
+    assert.equal(buffer.readUInt16LE(2), 1, 'favicon: el archivo no es ICO');
+    const count = buffer.readUInt16LE(4);
+    assert.ok(count > 0 && buffer.length >= 6 + count * 16, 'favicon: directorio incompleto');
+    const sizes = [];
+    for (let i = 0; i < count; i++) {
+      const entry = 6 + i * 16;
+      const width = buffer[entry] || 256;
+      const height = buffer[entry + 1] || 256;
+      const size = buffer.readUInt32LE(entry + 8);
+      const offset = buffer.readUInt32LE(entry + 12);
+      assert.equal(width, height, 'favicon: imagen no cuadrada');
+      assert.ok(size > 0 && offset >= 6 + count * 16 && offset + size <= buffer.length, 'favicon: imagen fuera del archivo');
+      sizes.push(width);
+    }
+    for (const size of [32, 48]) assert.ok(sizes.includes(size), `favicon: falta tamaño ${size}`);
   }
   report.assets.push({ path, status: 200, contentType: type });
 }

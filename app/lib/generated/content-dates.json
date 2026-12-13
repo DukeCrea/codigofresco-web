@@ -229,7 +229,7 @@
   },
   "app/analytics-scripts.tsx": {
     "published": "2026-07-31",
-    "modified": "2026-11-14"
+    "modified": "2026-12-13"
   },
   "app/api/keep-alive/route.ts": {
     "published": "2026-08-02",
@@ -341,7 +341,7 @@
   },
   "app/lib/analytics.ts": {
     "published": "2026-07-31",
-    "modified": "2026-07-31"
+    "modified": "2026-12-13"
   },
   "app/lib/blog.ts": {
     "published": "2026-11-14",
