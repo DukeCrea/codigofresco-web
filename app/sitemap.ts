@@ -3,6 +3,7 @@ import type { MetadataRoute } from "next";
 import { getBlogPosts } from "./lib/blog";
 import { caseStudies, resourceArticles, solutionHubs } from "./lib/content";
 import { industrias } from "./lib/industrias";
+import { productosVenezuela } from "./lib/venezuela-productos";
 import { alternatePaths } from "./lib/i18n/config";
 import { enCaseStudies } from "./lib/i18n/en/content";
 import { enServices } from "./lib/i18n/en/services";
@@ -33,6 +34,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entry("/nosotros", 0.85, "monthly"),
     entry("/contacto", 0.85, "monthly"),
     entry("/venezuela", 0.95),
+    ...productosVenezuela.map((producto) => entry(producto.path, 0.95)),
     ...solutionHubs.map((hub) => entry(`/soluciones/${hub.slug}`, 0.9)),
     ...industrias.map((industria) => entry(`/industrias/${industria.slug}`, 0.95)),
     ...services.map((service) => entry(`/servicios/${service.slug}`, service.category === "dev" ? 0.9 : 0.85)),

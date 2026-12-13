@@ -3,7 +3,8 @@ import Link from "next/link";
 import { CheckIcon, WhatsAppIcon } from "../../icons";
 import { Breadcrumbs, MarketingHeader, SiteFooter, SystemVisual } from "../../marketing-layout";
 import { breadcrumbJsonLd, buildMetadata, organizationId, serializeJsonLd } from "../../lib/seo";
-import { getWhatsAppUrl, services, siteConfig } from "../../lib/site";
+import { services, siteConfig } from "../../lib/site";
+import { getVenezuelaWhatsAppUrl as getWhatsAppUrl, productosVenezuela } from "../../lib/venezuela-productos";
 
 const metaTitle = "Software e IA para empresas en Venezuela";
 const metaDescription =
@@ -130,6 +131,33 @@ export default function VenezuelaPage() {
               </div>
             </div>
             <SystemVisual labels={["Operación remota", "Multi-país", "Automatización", "Soporte"]} />
+          </div>
+        </section>
+
+        <section className="px-6 py-20 md:px-8">
+          <div className="mx-auto max-w-7xl">
+            <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-lime-400">
+              Para empezar ya
+            </p>
+            <h2 className="text-3xl font-bold text-white">Dos soluciones con precio claro en dólares</h2>
+            <div className="mt-10 grid gap-5 md:grid-cols-2">
+              {productosVenezuela.map((producto) => (
+                <Link
+                  key={producto.slug}
+                  href={producto.path}
+                  className="rounded-xl border border-lime-400/40 bg-gray-950 p-6 transition hover:border-lime-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-lime-400 motion-safe:hover:-translate-y-1"
+                >
+                  <p className="text-sm font-semibold text-lime-400">{producto.etiqueta.replace("Venezuela · ", "")}</p>
+                  <p className="mt-2 text-3xl font-bold text-white">
+                    Desde {producto.precio}
+                    {producto.precioUnidad ? <span className="ml-2 text-lg font-semibold text-gray-300">{producto.precioUnidad}</span> : null}
+                  </p>
+                  <p className="mt-3 leading-7 text-gray-400">{producto.metaDescription}</p>
+                  <p className="mt-3 text-sm leading-6 text-gray-400">{producto.precioNota}</p>
+                  <span className="mt-4 inline-block font-semibold text-lime-400 underline underline-offset-4">Ver detalles</span>
+                </Link>
+              ))}
+            </div>
           </div>
         </section>
 

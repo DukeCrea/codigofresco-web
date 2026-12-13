@@ -36,6 +36,8 @@ export function pageDates(path: string) {
     files.splice(0, 1, `${base}/${en ? "services" : "servicios"}/[slug]/page.tsx`, en ? "app/lib/i18n/en/services.ts" : "app/lib/site.ts", "app/lib/portfolio/services.ts");
   } else if (route.startsWith("/soluciones/")) {
     files.splice(0, 1, `${base}/soluciones/[slug]/page.tsx`, "app/lib/content.ts");
+  } else if (route.startsWith("/venezuela/")) {
+    files.push("app/(es)/venezuela/producto-landing.tsx", "app/lib/venezuela-productos.ts");
   } else if (route.startsWith("/industrias/")) {
     files.splice(0, 1, `${base}/industrias/[slug]/page.tsx`, "app/lib/industrias.ts");
   } else if (["/", "/nosotros", "/about", "/casos", "/cases", "/proyectos", "/projects", "/contacto", "/contact"].includes(route)) {
