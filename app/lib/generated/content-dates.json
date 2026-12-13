@@ -189,7 +189,7 @@
   },
   "app/(es)/recursos/[slug]/page.tsx": {
     "published": "2026-08-17",
-    "modified": "2026-11-15"
+    "modified": "2026-12-13"
   },
   "app/(es)/recursos/page.tsx": {
     "published": "2026-08-17",
@@ -197,7 +197,7 @@
   },
   "app/(es)/servicios/[slug]/page.tsx": {
     "published": "2026-07-02",
-    "modified": "2026-11-16"
+    "modified": "2026-12-13"
   },
   "app/(es)/servicios/page.tsx": {
     "published": "2026-08-17",
@@ -253,7 +253,7 @@
   },
   "app/components/brand/pixels.tsx": {
     "published": "2026-11-27",
-    "modified": "2026-11-27"
+    "modified": "2026-12-13"
   },
   "app/components/portfolio/blocks.tsx": {
     "published": "2026-11-14",
@@ -273,7 +273,7 @@
   },
   "app/components/portfolio/chrome.tsx": {
     "published": "2026-11-14",
-    "modified": "2026-11-27"
+    "modified": "2026-12-13"
   },
   "app/components/portfolio/demos/chatform-demo.tsx": {
     "published": "2026-11-14",
@@ -293,15 +293,15 @@
   },
   "app/components/portfolio/filters.tsx": {
     "published": "2026-11-14",
-    "modified": "2026-11-14"
+    "modified": "2026-12-13"
   },
   "app/components/portfolio/home.tsx": {
     "published": "2026-11-14",
-    "modified": "2026-11-27"
+    "modified": "2026-12-13"
   },
   "app/components/portfolio/lang-link.tsx": {
     "published": "2026-11-14",
-    "modified": "2026-11-14"
+    "modified": "2026-12-13"
   },
   "app/components/portfolio/pages.tsx": {
     "published": "2026-11-14",
@@ -318,6 +318,10 @@
   "app/components/presentacion/deck.tsx": {
     "published": "2026-11-27",
     "modified": "2026-11-27"
+  },
+  "app/components/venezuela-offers.tsx": {
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
   },
   "app/fonts.ts": {
     "published": "2026-11-14",
@@ -357,7 +361,7 @@
   },
   "app/lib/content.ts": {
     "published": "2026-08-17",
-    "modified": "2026-11-15"
+    "modified": "2026-12-13"
   },
   "app/lib/entities.ts": {
     "published": "2026-11-15",
@@ -373,7 +377,7 @@
   },
   "app/lib/i18n/en/services.ts": {
     "published": "2026-09-19",
-    "modified": "2026-11-14"
+    "modified": "2026-12-13"
   },
   "app/lib/i18n/form.ts": {
     "published": "2026-09-19",
@@ -405,7 +409,7 @@
   },
   "app/lib/portfolio/archive.ts": {
     "published": "2026-11-14",
-    "modified": "2026-11-14"
+    "modified": "2026-12-13"
   },
   "app/lib/portfolio/cases-en.ts": {
     "published": "2026-11-14",
@@ -449,7 +453,7 @@
   },
   "app/lib/site.ts": {
     "published": "2026-07-02",
-    "modified": "2026-11-15"
+    "modified": "2026-12-13"
   },
   "app/lib/trabajos.ts": {
     "published": "2026-08-06",
@@ -461,7 +465,7 @@
   },
   "app/llms-full.txt/route.ts": {
     "published": "2026-11-15",
-    "modified": "2026-11-16"
+    "modified": "2026-12-13"
   },
   "app/logo.tsx": {
     "published": "2026-07-06",
