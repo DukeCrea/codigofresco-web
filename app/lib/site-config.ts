@@ -11,4 +11,3 @@ export const siteConfig = {
 export function getWhatsAppUrl(message = siteConfig.defaultWhatsAppMessage) {
   return `https://wa.me/${siteConfig.whatsappNumber}?text=${encodeURIComponent(message)}`;
 }
-
