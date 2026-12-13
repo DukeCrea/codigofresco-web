@@ -41,7 +41,10 @@ export type ProductoVenezuela = {
   porNegocio?: Array<{ negocio: string; solucion: string }>;
   faq: Array<{ q: string; a: string }>;
   servicioRelacionado: { slug: string; titulo: string };
-  otroProducto: { path: string; titulo: string; texto: string };
+  /** Enlace al otro producto de Venezuela: en el hero (enlaceCorto) y en su bloque propio (boton). */
+  otroProducto: { path: string; titulo: string; texto: string; boton: string; enlaceCorto: string };
+  /** Otras páginas del sitio que continúan el recorrido del cliente: servicios, casos y guías. */
+  conexiones: Array<{ href: string; etiqueta: string; titulo: string; texto: string }>;
 };
 
 export const venezuelaWhatsAppNumber = "584122939184";
@@ -172,7 +175,9 @@ export const productosVenezuela: ProductoVenezuela[] = [
     "otroProducto": {
       "path": "/venezuela/chatbot-whatsapp",
       "titulo": "¿Quieres atender y calificar consultas?",
-      "texto": "Conoce nuestros chatbots inteligentes multicanal desde US$250 al mes, más consumo variable de mensajes."
+      "texto": "Conoce nuestros chatbots inteligentes multicanal desde US$250 al mes, más consumo variable de mensajes.",
+      "boton": "Ver el chatbot para Venezuela",
+      "enlaceCorto": "¿Te escriben muchos clientes? Mira el chatbot multicanal →"
     },
     "escalera": {
       "titulo": "Empieza por estar. Crece hasta vender solo.",
@@ -246,6 +251,44 @@ export const productosVenezuela: ProductoVenezuela[] = [
       {
         "negocio": "Negocios con inventario",
         "solucion": "Un sistema de pedidos con panel cuando el volumen ya no cabe en el chat."
+      }
+    ],
+    "conexiones": [
+      {
+        "href": "/venezuela/chatbot-whatsapp",
+        "etiqueta": "Atención",
+        "titulo": "Chatbot multicanal con IA",
+        "texto": "Responde y califica a tus clientes por WhatsApp, Instagram, TikTok, Telegram y tu web."
+      },
+      {
+        "href": "/servicios/e-commerce",
+        "etiqueta": "Ventas en línea",
+        "titulo": "Tienda en línea",
+        "texto": "Cuando el catálogo ya necesita carrito, pagos y gestión de pedidos."
+      },
+      {
+        "href": "/casos/integracion-erp-saint-ecommerce-venezuela",
+        "etiqueta": "Caso en Venezuela",
+        "titulo": "SAINT conectado con la web",
+        "texto": "Un agente lee SAINT en cada sede y publica precio y existencias en la web."
+      },
+      {
+        "href": "/servicios/implementacion-crm-seguimiento-comercial",
+        "etiqueta": "CRM",
+        "titulo": "CRM y seguimiento comercial",
+        "texto": "Cada contacto que llega desde la web queda con su origen, un responsable y el siguiente paso."
+      },
+      {
+        "href": "/recursos/wordpress-shopify-o-desarrollo-a-medida",
+        "etiqueta": "Guía",
+        "titulo": "¿WordPress, Shopify o a medida?",
+        "texto": "Compara las opciones según el contenido, las ventas y las integraciones que necesitas."
+      },
+      {
+        "href": "/venezuela",
+        "etiqueta": "Venezuela",
+        "titulo": "Todo para empresas en Venezuela",
+        "texto": "Software, automatización, integraciones y Ads para negocios que operan en Venezuela."
       }
     ]
   },
@@ -391,7 +434,9 @@ export const productosVenezuela: ProductoVenezuela[] = [
     "otroProducto": {
       "path": "/venezuela/pagina-web",
       "titulo": "¿Tu negocio necesita una página web?",
-      "texto": "Presenta tus productos y servicios con una página web básica desde US$250 para Venezuela."
+      "texto": "Presenta tus productos y servicios con una página web básica desde US$250 para Venezuela.",
+      "boton": "Ver la página web para Venezuela",
+      "enlaceCorto": "¿Aún no tienes página web? Mira la propuesta desde US$250 →"
     },
     "porNegocio": [
       {
@@ -417,6 +462,44 @@ export const productosVenezuela: ProductoVenezuela[] = [
       {
         "negocio": "Tiendas en Instagram y TikTok",
         "solucion": "Contesta los mensajes directos al instante para que no pierdas ventas por responder tarde."
+      }
+    ],
+    "conexiones": [
+      {
+        "href": "/venezuela/pagina-web",
+        "etiqueta": "Presencia",
+        "titulo": "Página web para tu negocio",
+        "texto": "Una página propia para que te encuentren en Google y te escriban desde ahí."
+      },
+      {
+        "href": "/servicios/implementacion-crm-seguimiento-comercial",
+        "etiqueta": "CRM",
+        "titulo": "CRM y seguimiento comercial",
+        "texto": "Conecta los contactos calificados con un CRM para que cada uno tenga responsable y siguiente paso."
+      },
+      {
+        "href": "/recursos/automatizar-leads-whatsapp-crm",
+        "etiqueta": "Guía",
+        "titulo": "Leads de WhatsApp al CRM",
+        "texto": "Cómo capturar, asignar y dar seguimiento a los contactos sin perder de dónde vinieron."
+      },
+      {
+        "href": "/recursos/cuanto-cuesta-chatbot-multicanal-venezuela",
+        "etiqueta": "Guía",
+        "titulo": "Cuánto cuesta un chatbot en Venezuela",
+        "texto": "Qué cubre la mensualidad, cómo se cobra el consumo de mensajes y qué conviene comparar."
+      },
+      {
+        "href": "/casos/zodesk-ecosistema-full-funnel",
+        "etiqueta": "Caso",
+        "titulo": "ZoDesk: CRM y operación",
+        "texto": "El sistema que creamos para concesionarios: captación, calificación, ventas y operación en un solo recorrido."
+      },
+      {
+        "href": "/venezuela",
+        "etiqueta": "Venezuela",
+        "titulo": "Todo para empresas en Venezuela",
+        "texto": "Software, automatización, integraciones y Ads para negocios que operan en Venezuela."
       }
     ]
   }

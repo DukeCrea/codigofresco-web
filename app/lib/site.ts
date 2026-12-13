@@ -117,7 +117,7 @@ export const services: Service[] = [
         a: "Sí. Puedo desarrollar, optimizar o migrar sitios en WordPress y Shopify cuando conviene tener una base administrable o una tienda con operación rápida.",
       },
     ],
-    related: ["landing-pages", "seo-y-geo", "gestion-control-ads"],
+    related: ["landing-pages", "seo-y-geo", "gestion-control-ads", "desarrollo-wordpress", "chatbot-whatsapp-redes-sociales-ia"],
   },
   {
     slug: "e-commerce",
@@ -164,7 +164,7 @@ export const services: Service[] = [
         a: "Shopify conviene cuando necesitas salir rápido y operar con herramientas maduras. Un desarrollo a medida conviene cuando hay reglas, integraciones o flujos propios que Shopify no cubre bien.",
       },
     ],
-    related: ["panel-monitor-administrativo-inteligente", "gestion-control-ads", "seo-y-geo"],
+    related: ["panel-monitor-administrativo-inteligente", "gestion-control-ads", "seo-y-geo", "integracion-ecommerce-erp"],
   },
   {
     slug: "desarrollo-wordpress",
@@ -211,7 +211,7 @@ export const services: Service[] = [
         a: "Puedo incluir actualizaciones, copias de seguridad, monitoreo y mejoras continuas después del lanzamiento.",
       },
     ],
-    related: ["paginas-web-corporativas", "e-commerce", "seo-y-geo"],
+    related: ["paginas-web-corporativas", "e-commerce", "seo-y-geo", "chatbot-whatsapp-redes-sociales-ia"],
   },
   {
     slug: "desarrollo-shopify",
@@ -258,7 +258,7 @@ export const services: Service[] = [
         a: "Cuando la operación depende de reglas muy particulares, flujos internos complejos o integraciones que harían la tienda difícil de mantener. En esos casos comparo una solución a medida.",
       },
     ],
-    related: ["e-commerce", "gestion-control-ads", "calculo-roi-publicitario"],
+    related: ["e-commerce", "gestion-control-ads", "calculo-roi-publicitario", "integracion-ecommerce-erp"],
   },
   {
     slug: "landing-pages",
@@ -300,7 +300,7 @@ export const services: Service[] = [
         a: "Sí. Puedo crear variantes para diferentes públicos, ciudades, soluciones o anuncios.",
       },
     ],
-    related: ["gestion-control-ads", "calculo-roi-publicitario", "paginas-web-corporativas"],
+    related: ["gestion-control-ads", "calculo-roi-publicitario", "paginas-web-corporativas", "chatbot-whatsapp-redes-sociales-ia"],
   },
   {
     slug: "desarrollo-de-software",
@@ -342,7 +342,7 @@ export const services: Service[] = [
         a: "Sí. Reviso APIs, archivos, CRM, Drive, WhatsApp u otros sistemas para conectar lo que ya usas.",
       },
     ],
-    related: ["panel-monitor-administrativo-inteligente", "control-gestion-atencion-leads", "software-automatizado-publicaciones-redes-sociales"],
+    related: ["panel-monitor-administrativo-inteligente", "control-gestion-atencion-leads", "software-automatizado-publicaciones-redes-sociales", "integracion-ecommerce-erp", "sistemas-concesionarios-talleres"],
   },
   {
     slug: "seo-y-geo",
@@ -426,7 +426,7 @@ export const services: Service[] = [
         a: "Puedo coordinar piezas y textos comerciales, o integrarlo con la solución de creación de contenido y video.",
       },
     ],
-    related: ["landing-pages", "evaluacion-inversion-ads", "calculo-roi-publicitario"],
+    related: ["landing-pages", "evaluacion-inversion-ads", "calculo-roi-publicitario", "automatizacion-marketing-procesos-comerciales"],
   },
   {
     slug: "panel-monitor-administrativo-inteligente",
@@ -468,7 +468,7 @@ export const services: Service[] = [
         a: "Puede ser solo monitor, panel administrativo completo o una mezcla según el flujo.",
       },
     ],
-    related: ["desarrollo-de-software", "calculo-roi-publicitario", "control-gestion-atencion-leads"],
+    related: ["desarrollo-de-software", "calculo-roi-publicitario", "control-gestion-atencion-leads", "implementacion-crm-seguimiento-comercial"],
   },
   {
     slug: "chatbot-whatsapp-redes-sociales-ia",
@@ -518,7 +518,7 @@ export const services: Service[] = [
         a: "Se pueden configurar eventos de prospectos calificados o ventas según la integración y los datos disponibles. Primero definimos qué representa cada evento y cómo se verificará; un clic a WhatsApp no equivale a una venta.",
       },
     ],
-    related: ["control-gestion-atencion-leads", "respuestas-automatizadas-comentarios-redes-sociales", "software-automatizado-publicaciones-redes-sociales"],
+    related: ["control-gestion-atencion-leads", "respuestas-automatizadas-comentarios-redes-sociales", "software-automatizado-publicaciones-redes-sociales", "implementacion-crm-seguimiento-comercial"],
   },
   {
     slug: "control-gestion-atencion-leads",
@@ -560,7 +560,7 @@ export const services: Service[] = [
         a: "Sí. Puedo empezar con WhatsApp y luego sumar formularios, Ads o redes.",
       },
     ],
-    related: ["chatbot-whatsapp-redes-sociales-ia", "gestion-control-ads", "panel-monitor-administrativo-inteligente"],
+    related: ["chatbot-whatsapp-redes-sociales-ia", "gestion-control-ads", "panel-monitor-administrativo-inteligente", "implementacion-crm-seguimiento-comercial"],
   },
   {
     slug: "respuestas-automatizadas-comentarios-redes-sociales",
@@ -812,7 +812,7 @@ export const services: Service[] = [
         a: "Sí. Puedo convertirlo en panel conectado a fuentes de datos para reducir carga manual.",
       },
     ],
-    related: ["panel-monitor-administrativo-inteligente", "evaluacion-inversion-ads", "gestion-control-ads"],
+    related: ["panel-monitor-administrativo-inteligente", "evaluacion-inversion-ads", "gestion-control-ads", "automatizacion-marketing-procesos-comerciales"],
   },
   {
     slug: "software-automatizado-publicaciones-redes-sociales",

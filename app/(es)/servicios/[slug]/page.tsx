@@ -5,14 +5,22 @@ import { notFound } from "next/navigation";
 import { CheckIcon, WhatsAppIcon } from "../../../icons";
 import { Breadcrumbs, MarketingHeader, SiteFooter, SystemVisual } from "../../../marketing-layout";
 import { breadcrumbJsonLd, buildMetadata, organizationId, serializeJsonLd } from "../../../lib/seo";
-import { getServiceBySlug, getWhatsAppUrl, services, siteConfig } from "../../../lib/site";
+import { getServiceBySlug, getWhatsAppUrl, services, siteConfig, type ServiceCategory } from "../../../lib/site";
 import { industrias } from "../../../lib/industrias";
+import { resourceArticles } from "../../../lib/content";
+import { productosVenezuela } from "../../../lib/venezuela-productos";
 
 type Props = {
   params: Promise<{ slug: string }>;
 };
 
 export const dynamicParams = false;
+
+const nombreCategoria: Record<ServiceCategory, string> = {
+  dev: "desarrollo web y software",
+  automation: "automatización con IA",
+  marketing: "marketing, Ads y analítica",
+};
 
 export function generateStaticParams() {
   return services.map((service) => ({ slug: service.slug }));
@@ -44,6 +52,9 @@ export default async function ServicePage({ params }: Props) {
 
   const relatedCases = getCases("es").filter((item) => item.services.includes(service.slug));
   const relatedIndustries = industrias.filter((item) => item.serviciosRelacionados.includes(service.slug));
+  const relatedArticles = resourceArticles.filter((article) => article.relatedServices.includes(service.slug));
+  // Sin precio a propósito: Panamá y Venezuela tienen precios distintos y esta página no es solo para Venezuela.
+  const ofertaVenezuela = productosVenezuela.find((producto) => producto.servicioRelacionado.slug === service.slug);
   const relatedServices = service.related
     .map((relatedSlug) => getServiceBySlug(relatedSlug))
     .filter((related): related is NonNullable<typeof related> => Boolean(related));
@@ -254,7 +265,13 @@ export default async function ServicePage({ params }: Props) {
         {relatedCases.length > 0 && (
           <section className="border-t border-gray-900 px-6 py-20 md:px-8">
             <div className="mx-auto max-w-7xl">
-              <h2 className="font-display text-4xl text-white">Casos donde lo apliqué</h2>
+              <div className="flex flex-wrap items-end justify-between gap-4">
+                <h2 className="font-display text-4xl text-white">Casos donde lo apliqué</h2>
+                <div className="flex flex-wrap gap-5 font-semibold">
+                  <Link href="/casos" className="text-lime-400 hover:text-lime-300">Ver todos los casos →</Link>
+                  <Link href="/nosotros" className="text-lime-400 hover:text-lime-300">Quién está detrás →</Link>
+                </div>
+              </div>
               <div className="mt-8 grid gap-5 md:grid-cols-3">
                 {relatedCases.map((item) => (
                   <Link key={item.id} href={`/casos/${item.slug}`} className="rounded-2xl border border-gray-800 bg-gray-950 p-6 transition hover:border-lime-400/70">
@@ -272,8 +289,13 @@ export default async function ServicePage({ params }: Props) {
         {relatedServices.length > 0 && (
           <section className="border-t border-gray-900 bg-black px-6 py-20 md:px-8">
             <div className="mx-auto max-w-7xl">
-              <h2 className="text-3xl font-bold text-white">Soluciones relacionadas</h2>
-              <div className="mt-8 grid gap-5 md:grid-cols-3">
+              <div className="flex flex-wrap items-end justify-between gap-4">
+                <h2 className="text-3xl font-bold text-white">Soluciones relacionadas</h2>
+                <Link href={`/soluciones/${service.category}`} className="font-semibold text-lime-400 hover:text-lime-300">
+                  Ver todo en {nombreCategoria[service.category]} →
+                </Link>
+              </div>
+              <div className="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
                 {relatedServices.map((related) => (
                   <Link
                     key={related.slug}
@@ -290,6 +312,26 @@ export default async function ServicePage({ params }: Props) {
           </section>
         )}
 
+        {relatedArticles.length > 0 ? (
+          <section className="border-t border-gray-900 px-6 py-16 md:px-8">
+            <div className="mx-auto max-w-7xl">
+              <div className="flex flex-wrap items-end justify-between gap-4">
+                <h2 className="text-3xl font-bold text-white">Guías para decidir</h2>
+                <Link href="/recursos" className="font-semibold text-lime-400 hover:text-lime-300">Ver todas las guías →</Link>
+              </div>
+              <div className="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+                {relatedArticles.map((article) => (
+                  <Link key={article.slug} href={`/recursos/${article.slug}`} className="rounded-xl border border-gray-800 bg-gray-950 p-6 transition hover:border-lime-400/70">
+                    <h3 className="text-lg font-bold text-white">{article.title}</h3>
+                    <p className="mt-3 text-sm leading-6 text-gray-400">{article.excerpt}</p>
+                    <span className="mt-4 inline-block text-sm font-semibold text-lime-400">Leer la guía →</span>
+                  </Link>
+                ))}
+              </div>
+            </div>
+          </section>
+        ) : null}
+
         <section className="border-t border-gray-900 px-6 py-12 md:px-8">
           <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 rounded-xl border border-gray-800 bg-gray-950 p-6">
             <div>
@@ -299,12 +341,22 @@ export default async function ServicePage({ params }: Props) {
                 operan con Venezuela y Panamá a la vez.
               </p>
             </div>
-            <Link
-              href="/venezuela"
-              className="rounded-lg border-2 border-gray-700 px-6 py-2.5 font-bold text-white transition hover:border-lime-400 hover:text-lime-400"
-            >
-              Ver soluciones para Venezuela
-            </Link>
+            <div className="flex flex-wrap gap-3">
+              {ofertaVenezuela ? (
+                <Link
+                  href={ofertaVenezuela.path}
+                  className="rounded-lg bg-lime-400 px-6 py-2.5 font-bold text-gray-950 transition hover:bg-lime-300"
+                >
+                  Ver la oferta de {ofertaVenezuela.breadcrumb.toLowerCase()} para Venezuela
+                </Link>
+              ) : null}
+              <Link
+                href="/venezuela"
+                className="rounded-lg border-2 border-gray-700 px-6 py-2.5 font-bold text-white transition hover:border-lime-400 hover:text-lime-400"
+              >
+                Ver soluciones para Venezuela
+              </Link>
+            </div>
           </div>
         </section>
 

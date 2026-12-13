@@ -207,7 +207,7 @@ export const resourceArticles: ResourceArticle[] = [
       { q: "¿Los US$250 incluyen implementación?", a: "No debe asumirse. Cualquier cargo de implementación y el alcance de las integraciones se detallan antes de contratar." },
       { q: "¿Puedo contratarlo desde cualquier ciudad de Venezuela?", a: "Sí. Coordinamos el diagnóstico y el proyecto de forma remota. Revisamos tus cuentas, canales y proceso comercial antes de definir el alcance." },
     ],
-    relatedServices: ["chatbot-whatsapp-redes-sociales-ia", "control-gestion-atencion-leads"],
+    relatedServices: ["chatbot-whatsapp-redes-sociales-ia", "control-gestion-atencion-leads", "implementacion-crm-seguimiento-comercial"],
   },
   {
     slug: "chatbot-senales-conversion-meta-google",
@@ -257,7 +257,7 @@ export const resourceArticles: ResourceArticle[] = [
       { q: "¿Enviar señales garantiza mejores resultados publicitarios?", a: "No. Aporta información para medir y tomar decisiones; los resultados también dependen de la oferta, el tráfico y el seguimiento comercial." },
       { q: "¿Debo enviar conversaciones completas?", a: "La propuesta debe definir los datos necesarios y autorizados para cada evento. No damos por necesario ni autorizado enviar el contenido completo de las conversaciones." },
     ],
-    relatedServices: ["chatbot-whatsapp-redes-sociales-ia", "calculo-roi-publicitario", "gestion-control-ads"],
+    relatedServices: ["chatbot-whatsapp-redes-sociales-ia", "calculo-roi-publicitario", "gestion-control-ads", "implementacion-crm-seguimiento-comercial"],
   },
   {
     slug: "wordpress-shopify-o-desarrollo-a-medida",
@@ -306,7 +306,7 @@ export const resourceArticles: ResourceArticle[] = [
       { q: "¿Se puede migrar más adelante?", a: "Sí, pero toda migración tiene costo. Conviene ordenar datos, URLs, contenido y redirecciones desde el inicio para reducir riesgo." },
       { q: "¿Cuál opción posiciona mejor en Google?", a: "Las tres pueden posicionar. La diferencia está en rendimiento, arquitectura, contenido, enlaces y mantenimiento, no únicamente en el nombre de la plataforma." },
     ],
-    relatedServices: ["paginas-web-corporativas", "desarrollo-wordpress", "desarrollo-shopify"],
+    relatedServices: ["paginas-web-corporativas", "desarrollo-wordpress", "desarrollo-shopify", "integracion-ecommerce-erp"],
   },
   {
     slug: "como-medir-roi-publicitario",
@@ -399,7 +399,7 @@ export const resourceArticles: ResourceArticle[] = [
       { q: "¿Un chatbot debe responder todo?", a: "No. Debe resolver consultas previsibles y entregar a una persona cuando detecta intención de compra, una excepción o baja confianza." },
       { q: "¿Hace falta cambiar de CRM?", a: "No siempre. Primero reviso las APIs y posibilidades del sistema actual; muchas veces conviene integrar antes que reemplazar." },
     ],
-    relatedServices: ["control-gestion-atencion-leads", "chatbot-whatsapp-redes-sociales-ia", "desarrollo-de-software"],
+    relatedServices: ["control-gestion-atencion-leads", "chatbot-whatsapp-redes-sociales-ia", "desarrollo-de-software", "implementacion-crm-seguimiento-comercial"],
   },
 ];
 

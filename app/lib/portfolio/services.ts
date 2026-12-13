@@ -54,7 +54,7 @@ export const portfolioServicesEs: Service[] = [
         a: "Sí, en remoto. Mi experiencia directa está en Panamá y Venezuela, y estoy disponible para empresas en España.",
       },
     ],
-    related: ["control-gestion-atencion-leads", "automatizacion-marketing-procesos-comerciales", "panel-monitor-administrativo-inteligente"],
+    related: ["control-gestion-atencion-leads", "automatizacion-marketing-procesos-comerciales", "panel-monitor-administrativo-inteligente", "chatbot-whatsapp-redes-sociales-ia"],
   },
   {
     slug: "automatizacion-marketing-procesos-comerciales",
@@ -101,7 +101,7 @@ export const portfolioServicesEs: Service[] = [
         a: "Sí, como herramienta de construcción y para tareas concretas como redactar borradores o leer documentos. Las reglas de negocio y la revisión final son humanas.",
       },
     ],
-    related: ["implementacion-crm-seguimiento-comercial", "gestion-control-ads", "calculo-roi-publicitario"],
+    related: ["implementacion-crm-seguimiento-comercial", "gestion-control-ads", "calculo-roi-publicitario", "chatbot-whatsapp-redes-sociales-ia"],
   },
   {
     slug: "integracion-ecommerce-erp",
@@ -152,7 +152,7 @@ export const portfolioServicesEs: Service[] = [
         a: "El lector es intercambiable (SQL directo, servicio REST o archivo CSV). Cada ERP exige revisar su esquema en sitio antes de prometer nada.",
       },
     ],
-    related: ["e-commerce", "desarrollo-de-software", "panel-monitor-administrativo-inteligente"],
+    related: ["e-commerce", "desarrollo-de-software", "panel-monitor-administrativo-inteligente", "implementacion-crm-seguimiento-comercial"],
   },
   {
     slug: "sistemas-concesionarios-talleres",
@@ -199,7 +199,7 @@ export const portfolioServicesEs: Service[] = [
         a: "No. Orienta sobre un camino posible por banco o financiera; la aprobación la da la entidad.",
       },
     ],
-    related: ["implementacion-crm-seguimiento-comercial", "control-gestion-atencion-leads", "desarrollo-de-software"],
+    related: ["implementacion-crm-seguimiento-comercial", "control-gestion-atencion-leads", "desarrollo-de-software", "integracion-ecommerce-erp"],
   },
 ];
 

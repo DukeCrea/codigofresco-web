@@ -111,6 +111,9 @@ export function ProductoLanding({ producto }: { producto: ProductoVenezuela }) {
                   Conocer la propuesta
                 </a>
               </div>
+              <Link href={producto.otroProducto.path} className="mt-6 inline-block font-semibold text-lime-400 underline-offset-4 hover:underline">
+                {producto.otroProducto.enlaceCorto}
+              </Link>
             </div>
 
             <div className="rounded-2xl border border-lime-400/40 bg-black p-8">
@@ -302,14 +305,30 @@ export function ProductoLanding({ producto }: { producto: ProductoVenezuela }) {
           </div>
         </section>
 
+        <section className="border-t border-gray-900 px-6 py-16 md:px-8" aria-labelledby="todo-se-conecta">
+          <div className="mx-auto max-w-7xl">
+            <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-lime-400">Todo se conecta</p>
+            <h2 id="todo-se-conecta" className="text-3xl font-bold text-white">Lo que puedes sumar después</h2>
+            <div className="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+              {producto.conexiones.map((conexion) => (
+                <Link key={conexion.href} href={conexion.href} className="rounded-xl border border-gray-800 bg-gray-950 p-6 transition hover:border-lime-400/70">
+                  <p className="text-sm font-semibold text-lime-400">{conexion.etiqueta}</p>
+                  <h3 className="mt-2 text-lg font-bold text-white">{conexion.titulo}</h3>
+                  <p className="mt-3 text-sm leading-6 text-gray-400">{conexion.texto}</p>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+
         <section className="border-t border-gray-900 px-6 py-12 md:px-8">
-          <div className="mx-auto flex max-w-7xl flex-col gap-4 rounded-2xl border border-gray-800 bg-gray-950 p-8 md:flex-row md:items-center md:justify-between">
+          <div className="mx-auto flex max-w-7xl flex-col gap-4 rounded-2xl border border-lime-400/40 bg-gray-950 p-8 md:flex-row md:items-center md:justify-between">
             <div>
               <h2 className="text-2xl font-bold text-white">{producto.otroProducto.titulo}</h2>
               <p className="mt-2 text-gray-400">{producto.otroProducto.texto}</p>
             </div>
-            <Link href={producto.otroProducto.path} className="shrink-0 rounded-lg border-2 border-gray-700 px-6 py-3 text-center font-bold text-white transition hover:border-lime-400 hover:text-lime-400">
-              Conocer más
+            <Link href={producto.otroProducto.path} className="shrink-0 rounded-lg bg-lime-400 px-6 py-3 text-center font-bold text-gray-950 transition hover:bg-lime-300">
+              {producto.otroProducto.boton}
             </Link>
           </div>
         </section>
