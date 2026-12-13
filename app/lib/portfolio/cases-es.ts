@@ -1,3 +1,4 @@
+import { portfolioCaseSlugs } from "./case-slugs";
 import type { PortfolioCase } from "./types";
 
 /**
@@ -15,7 +16,7 @@ const REVIEWED = "2026-11-14";
 export const casesEs: PortfolioCase[] = [
   {
     id: "marketing-dinamico",
-    slug: "marketing-dinamico-inventario-remarketing",
+    slug: portfolioCaseSlugs["marketing-dinamico"].es,
     order: 1,
     disciplines: ["marketing", "automation", "crm"],
     title: "Marketing dinámico desde el inventario",
@@ -106,7 +107,7 @@ export const casesEs: PortfolioCase[] = [
   },
   {
     id: "chatform",
-    slug: "chatform-financiamiento-vehiculos",
+    slug: portfolioCaseSlugs["chatform"].es,
     order: 2,
     disciplines: ["marketing", "crm", "product"],
     title: "Chatform de financiamiento",
@@ -193,7 +194,7 @@ export const casesEs: PortfolioCase[] = [
   },
   {
     id: "correo",
-    slug: "email-marketing-envios-segmentados",
+    slug: portfolioCaseSlugs["correo"].es,
     order: 3,
     disciplines: ["marketing", "automation", "crm"],
     title: "Correo: seguimiento, envíos segmentados y operación",
@@ -277,7 +278,7 @@ export const casesEs: PortfolioCase[] = [
   },
   {
     id: "contenido",
-    slug: "guiones-contenido-basado-en-metricas",
+    slug: portfolioCaseSlugs["contenido"].es,
     order: 4,
     disciplines: ["marketing"],
     title: "Guiones y contenido basados en métricas",
@@ -355,7 +356,7 @@ export const casesEs: PortfolioCase[] = [
   },
   {
     id: "paneles",
-    slug: "paneles-monitoreo-leads-ventas",
+    slug: portfolioCaseSlugs["paneles"].es,
     order: 5,
     disciplines: ["crm", "product", "operations"],
     title: "Paneles de monitoreo y acción",
@@ -433,7 +434,7 @@ export const casesEs: PortfolioCase[] = [
   },
   {
     id: "reportes",
-    slug: "reportes-automatizados-por-correo",
+    slug: portfolioCaseSlugs["reportes"].es,
     order: 6,
     disciplines: ["automation", "operations", "marketing"],
     title: "Reportes y alertas automáticas por correo",
@@ -512,7 +513,7 @@ export const casesEs: PortfolioCase[] = [
   },
   {
     id: "saint",
-    slug: "integracion-erp-saint-ecommerce-venezuela",
+    slug: portfolioCaseSlugs["saint"].es,
     order: 7,
     disciplines: ["automation", "operations", "product"],
     title: "Agentes de integración con SAINT",
@@ -601,7 +602,7 @@ export const casesEs: PortfolioCase[] = [
   },
   {
     id: "zodesk",
-    slug: "zodesk-ecosistema-full-funnel",
+    slug: portfolioCaseSlugs["zodesk"].es,
     order: 8,
     disciplines: ["product", "crm", "operations", "automation"],
     title: "ZoDesk, ecosistema full funnel",

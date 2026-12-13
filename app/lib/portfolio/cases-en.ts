@@ -1,3 +1,4 @@
+import { portfolioCaseSlugs } from "./case-slugs";
 import type { PortfolioCase } from "./types";
 
 /**
@@ -10,7 +11,7 @@ const REVIEWED = "2026-11-14";
 export const casesEn: PortfolioCase[] = [
   {
     id: "marketing-dinamico",
-    slug: "dynamic-inventory-marketing-remarketing",
+    slug: portfolioCaseSlugs["marketing-dinamico"].en,
     order: 1,
     disciplines: ["marketing", "automation", "crm"],
     title: "Inventory-driven dynamic marketing",
@@ -101,7 +102,7 @@ export const casesEn: PortfolioCase[] = [
   },
   {
     id: "chatform",
-    slug: "vehicle-financing-chatform",
+    slug: portfolioCaseSlugs["chatform"].en,
     order: 2,
     disciplines: ["marketing", "crm", "product"],
     title: "Financing chatform",
@@ -188,7 +189,7 @@ export const casesEn: PortfolioCase[] = [
   },
   {
     id: "correo",
-    slug: "segmented-email-marketing",
+    slug: portfolioCaseSlugs["correo"].en,
     order: 3,
     disciplines: ["marketing", "automation", "crm"],
     title: "Email: follow-up, segmented sends and operations",
@@ -270,7 +271,7 @@ export const casesEn: PortfolioCase[] = [
   },
   {
     id: "contenido",
-    slug: "data-driven-content-scripts",
+    slug: portfolioCaseSlugs["contenido"].en,
     order: 4,
     disciplines: ["marketing"],
     title: "Data-driven scripts and content",
@@ -348,7 +349,7 @@ export const casesEn: PortfolioCase[] = [
   },
   {
     id: "paneles",
-    slug: "lead-sales-monitoring-dashboards",
+    slug: portfolioCaseSlugs["paneles"].en,
     order: 5,
     disciplines: ["crm", "product", "operations"],
     title: "Monitoring and action dashboards",
@@ -426,7 +427,7 @@ export const casesEn: PortfolioCase[] = [
   },
   {
     id: "reportes",
-    slug: "automated-email-reporting",
+    slug: portfolioCaseSlugs["reportes"].en,
     order: 6,
     disciplines: ["automation", "operations", "marketing"],
     title: "Automated email reports and alerts",
@@ -505,7 +506,7 @@ export const casesEn: PortfolioCase[] = [
   },
   {
     id: "saint",
-    slug: "saint-erp-ecommerce-integration",
+    slug: portfolioCaseSlugs["saint"].en,
     order: 7,
     disciplines: ["automation", "operations", "product"],
     title: "SAINT ERP integration agents",
@@ -594,7 +595,7 @@ export const casesEn: PortfolioCase[] = [
   },
   {
     id: "zodesk",
-    slug: "zodesk-full-funnel-ecosystem",
+    slug: portfolioCaseSlugs["zodesk"].en,
     order: 8,
     disciplines: ["product", "crm", "operations", "automation"],
     title: "ZoDesk, a full-funnel ecosystem",

@@ -131,7 +131,7 @@ export function MascotSwitch({ labels }: { labels: MascotSwitchLabels }) {
           height={900}
           alt={mode === "corporativo" ? labels.altCorporate : ""}
           aria-hidden={mode !== "corporativo" || undefined}
-          sizes="(min-width: 1024px) 26rem, 15rem"
+          sizes="(min-width: 1024px) 26rem, (min-width: 640px) 17.75rem, 14.05rem"
           className={`cf-swap absolute inset-0 mx-auto h-full w-auto ${mode === "corporativo" ? "opacity-100" : "opacity-0"} ${phase === "chew" ? "cf-chew" : ""}`}
         />
 

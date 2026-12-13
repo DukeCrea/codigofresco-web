@@ -29,9 +29,7 @@ export function caseAlternate(lang: Locale, id: CaseId) {
 }
 
 /** Pares de slug español -> inglés, consumidos por el mapa de hreflang del sitio. */
-export const portfolioCaseSlugPairs: Record<string, string> = Object.fromEntries(
-  casesEs.map((item) => [item.slug, casesEn.find((en) => en.id === item.id)!.slug]),
-);
+export { portfolioCaseSlugPairs } from "./case-slugs";
 
 export function getWorkshopVariant(lang: Locale) {
   return lang === "en" ? workshopVariantEn : workshopVariantEs;

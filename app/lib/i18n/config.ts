@@ -13,7 +13,7 @@
  * selector de idioma lleve a la página equivalente en vez de a la portada.
  */
 
-import { portfolioCaseSlugPairs } from "../portfolio";
+import { portfolioCaseSlugPairs } from "../portfolio/case-slugs";
 
 export const locales = ["es", "en"] as const;
 export type Locale = (typeof locales)[number];

@@ -66,6 +66,10 @@ const securityHeaders = [
 const nextConfig: NextConfig = {
   allowedDevOrigins: ["127.0.0.1"],
   poweredByHeader: false,
+  images: {
+    // Evita saltar de 384 a 640 px para las mascotas y tarjetas intermedias.
+    imageSizes: [32, 48, 64, 96, 128, 256, 384, 416, 512],
+  },
   /**
    * `www` servía la web con estado 200 igual que el dominio raíz, así que el
    * sitio existía en dos direcciones a la vez. Los canonical apuntan al raíz,
