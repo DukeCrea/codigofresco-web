@@ -13,6 +13,17 @@ import { track as vercelTrack } from "@vercel/analytics";
 
 type EventParams = Record<string, string | number | boolean | undefined>;
 
+export const consentStorageKey = "codigofresco_analytics_consent_v1";
+
+function hasAnalyticsConsent() {
+  if (typeof window === "undefined") return false;
+  try {
+    return window.localStorage.getItem(consentStorageKey) === "accepted";
+  } catch {
+    return false;
+  }
+}
+
 type GtagWindow = Window & {
   gtag?: (...args: unknown[]) => void;
   clarity?: (...args: unknown[]) => void;
@@ -41,7 +52,7 @@ function cleanParams(params?: EventParams) {
 }
 
 export function track(name: AnalyticsEventName | string, params?: EventParams) {
-  if (typeof window === "undefined") return;
+  if (!hasAnalyticsConsent()) return;
 
   const payload = cleanParams(params);
   const win = window as GtagWindow;
@@ -67,7 +78,7 @@ export function track(name: AnalyticsEventName | string, params?: EventParams) {
 
 /** Marca al visitante en Clarity para poder filtrar grabaciones por segmento. */
 export function tagSession(key: string, value: string) {
-  if (typeof window === "undefined") return;
+  if (!hasAnalyticsConsent()) return;
   try {
     (window as GtagWindow).clarity?.("set", key, value);
   } catch {

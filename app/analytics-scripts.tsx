@@ -8,18 +8,17 @@ import Link from "next/link";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Suspense, useEffect, useState } from "react";
-import { AnalyticsEvent, track } from "./lib/analytics";
+import { AnalyticsEvent, consentStorageKey, track } from "./lib/analytics";
 
 const gaId = process.env.NEXT_PUBLIC_GA_ID;
 const clarityId = process.env.NEXT_PUBLIC_CLARITY_ID;
-
-const consentStorageKey = "codigofresco_analytics_consent_v1";
 
 type ConsentStatus = "accepted" | "rejected";
 
 type GtagWindow = Window & {
   dataLayer?: unknown[];
   gtag?: (...args: unknown[]) => void;
+  codigoFrescoGaInitialized?: boolean;
 };
 
 /**
@@ -123,19 +122,33 @@ export function AnalyticsScripts({ lang = "es" }: { lang?: Locale }) {
     if (!gaId) return;
 
     const win = window as GtagWindow;
+    if (win.codigoFrescoGaInitialized) {
+      setGaReady(true);
+      return;
+    }
     win.dataLayer = win.dataLayer || [];
-    win.gtag = (...args: unknown[]) => win.dataLayer?.push(args);
+    // gtag.js reconoce comandos como Arguments; un array de rest no se procesa.
+    win.gtag = function () {
+      // eslint-disable-next-line prefer-rest-params
+      win.dataLayer?.push(arguments);
+    };
+    win.gtag("consent", "default", {
+      analytics_storage: "denied",
+      ad_storage: "denied",
+      ad_user_data: "denied",
+      ad_personalization: "denied",
+    });
     win.gtag("js", new Date());
+    // El banner permite analítica, no consentimiento para publicidad personalizada.
     win.gtag("consent", "update", {
       analytics_storage: "granted",
-      ad_storage: "granted",
-      ad_user_data: "granted",
-      ad_personalization: "granted",
     });
     win.gtag("config", gaId, {
       send_page_view: false,
-      anonymize_ip: true,
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false,
     });
+    win.codigoFrescoGaInitialized = true;
     setGaReady(true);
   };
 
@@ -147,7 +160,7 @@ export function AnalyticsScripts({ lang = "es" }: { lang?: Locale }) {
           <Script
             src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`}
             strategy="lazyOnload"
-            onLoad={initializeGoogleAnalytics}
+            onReady={initializeGoogleAnalytics}
           />
           {gaReady ? (
             <Suspense fallback={null}>
