@@ -245,7 +245,7 @@
   },
   "app/components/brand/mascot-switch.tsx": {
     "published": "2026-11-27",
-    "modified": "2026-11-27"
+    "modified": "2026-12-13"
   },
   "app/components/brand/mascot.tsx": {
     "published": "2026-11-27",
@@ -369,7 +369,7 @@
   },
   "app/lib/i18n/config.ts": {
     "published": "2026-09-19",
-    "modified": "2026-11-14"
+    "modified": "2026-12-13"
   },
   "app/lib/i18n/en/content.ts": {
     "published": "2026-09-19",
@@ -411,13 +411,17 @@
     "published": "2026-11-14",
     "modified": "2026-12-13"
   },
+  "app/lib/portfolio/case-slugs.ts": {
+    "published": "2026-12-13",
+    "modified": "2026-12-13"
+  },
   "app/lib/portfolio/cases-en.ts": {
     "published": "2026-11-14",
-    "modified": "2026-11-15"
+    "modified": "2026-12-13"
   },
   "app/lib/portfolio/cases-es.ts": {
     "published": "2026-11-14",
-    "modified": "2026-11-15"
+    "modified": "2026-12-13"
   },
   "app/lib/portfolio/flow-actors.ts": {
     "published": "2026-11-14",
@@ -425,7 +429,7 @@
   },
   "app/lib/portfolio/index.ts": {
     "published": "2026-11-14",
-    "modified": "2026-11-14"
+    "modified": "2026-12-13"
   },
   "app/lib/portfolio/services.ts": {
     "published": "2026-11-14",
