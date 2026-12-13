@@ -82,7 +82,7 @@ export function ProductoLanding({ producto }: { producto: ProductoVenezuela }) {
   ];
 
   return (
-    <div className="min-h-screen bg-black pb-20 text-white md:pb-0">
+    <div className="min-h-screen bg-black pb-24 text-white md:pb-0">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(jsonLd) }} />
 
       <MarketingHeader />
@@ -317,6 +317,7 @@ export function ProductoLanding({ producto }: { producto: ProductoVenezuela }) {
         <section data-track-section={`ve-${producto.slug}-cierre`} className="bg-lime-400 px-6 py-16 md:px-8 md:py-20">
           <div className="mx-auto max-w-3xl text-center">
             <h2 className="text-4xl font-bold text-gray-950">{precioTexto(producto)}. ¿Empezamos?</h2>
+            <p className="mt-4 leading-7 text-gray-900">{producto.precioNota}</p>
             <p className="mt-5 text-xl leading-8 text-gray-900">
               Escríbenos por WhatsApp, cuéntanos de tu negocio y recibe una cotización con el alcance y los costos.
             </p>
@@ -340,7 +341,12 @@ export function ProductoLanding({ producto }: { producto: ProductoVenezuela }) {
           className="flex items-center justify-center gap-2 rounded-lg bg-lime-400 px-3 py-3 text-sm font-bold text-gray-950 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-lime-400"
         >
           <WhatsAppIcon className="h-5 w-5" />
-          Escribir por WhatsApp · {precioTexto(producto)}
+          <span>
+            <span className="block">Escribir por WhatsApp</span>
+            <span className="block text-xs font-medium">
+              {precioTexto(producto)}{producto.precioUnidad ? " + mensajes a costo variable" : ""}
+            </span>
+          </span>
         </a>
       </div>
     </div>
