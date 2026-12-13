@@ -16,6 +16,12 @@ type Props = {
 
 export const dynamicParams = false;
 
+// Servicios desde los que tiene sentido ofrecer cada producto de Venezuela.
+const serviciosPorOfertaVenezuela: Record<string, string[]> = {
+  "pagina-web": ["paginas-web-corporativas", "desarrollo-wordpress", "landing-pages", "seo-y-geo"],
+  "chatbot-whatsapp": ["chatbot-whatsapp-redes-sociales-ia", "control-gestion-atencion-leads", "respuestas-automatizadas-comentarios-redes-sociales"],
+};
+
 const nombreCategoria: Record<ServiceCategory, string> = {
   dev: "desarrollo web y software",
   automation: "automatización con IA",
@@ -54,7 +60,7 @@ export default async function ServicePage({ params }: Props) {
   const relatedIndustries = industrias.filter((item) => item.serviciosRelacionados.includes(service.slug));
   const relatedArticles = resourceArticles.filter((article) => article.relatedServices.includes(service.slug));
   // Sin precio a propósito: Panamá y Venezuela tienen precios distintos y esta página no es solo para Venezuela.
-  const ofertaVenezuela = productosVenezuela.find((producto) => producto.servicioRelacionado.slug === service.slug);
+  const ofertaVenezuela = productosVenezuela.find((producto) => serviciosPorOfertaVenezuela[producto.slug]?.includes(service.slug));
   const relatedServices = service.related
     .map((relatedSlug) => getServiceBySlug(relatedSlug))
     .filter((related): related is NonNullable<typeof related> => Boolean(related));
