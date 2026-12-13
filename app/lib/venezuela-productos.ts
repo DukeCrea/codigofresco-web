@@ -59,22 +59,22 @@ export const productosVenezuela: ProductoVenezuela[] = [
     "metaDescription": "Página web para tu negocio en Venezuela desde US$250: hasta 3 secciones, SEO básico y contacto por WhatsApp. Revisa el alcance y solicita tu cotización.",
     "breadcrumb": "Páginas web",
     "etiqueta": "Venezuela · Páginas web para negocios",
-    "titulo": "Tu negocio en Venezuela merece",
-    "tituloResaltado": "su propia página web.",
-    "bajada": "Presenta lo que haces, muestra tus productos o servicios y facilita que tus clientes te contacten. Creamos páginas web para negocios en Venezuela, con una propuesta ajustada a lo que necesitas.",
+    "titulo": "Venezuela está creciendo. ¿Tu negocio",
+    "tituloResaltado": "aparece cuando te buscan?",
+    "bajada": "Tener presencia en internet es que te encuentren, que te reconozcan y que te compren. Empieza con una página web propia desde US$250 y crece paso a paso, solo cuando tu negocio lo necesite.",
     "precio": "$250",
     "precioUnidad": "",
     "precioNota": "Desde US$250 por una página web de hasta 3 secciones, con SEO básico incluido. Las revisiones, el plazo, el dominio, el alojamiento y cualquier servicio adicional se detallan en la cotización antes de contratar.",
     "ctaPrincipal": "Cotizar mi página web",
     "whatsappMensaje": "Hola Código Fresco, tengo un negocio en Venezuela y quiero información sobre la página web básica desde US$250 (VE-WEB).",
     "dolor": {
-      "eyebrow": "Una presencia propia",
-      "titulo": "Dale a tus clientes un lugar donde conocerte.",
+      "eyebrow": "Por qué ahora",
+      "titulo": "Hoy aparecer en Google cuesta poco. Mañana costará más.",
       "puntos": [
-        "Reúne tu propuesta, tus productos o servicios y tus datos de contacto en una página que puedas compartir.",
-        "Ofrece información clara a quienes llegan desde Google, tus redes sociales o una recomendación.",
-        "Facilita el siguiente paso con una llamada a la acción para consultar o pedir una cotización.",
-        "Empieza con una página básica y evalúa nuevas funciones cuando tu negocio las necesite."
+        "Cada vez más clientes en Venezuela buscan en Google antes de comprar, llamar o visitar un negocio.",
+        "Hoy hay pocos negocios con página propia en muchas búsquedas locales: quien llega primero se queda con ese espacio.",
+        "Un perfil de Instagram no basta: no aparece igual en Google y, si la cuenta falla, te quedas sin vitrina.",
+        "Empezar con una página básica sale más barato que llegar tarde, cuando tus competidores ya ocupan esas búsquedas."
       ]
     },
     "incluyeEyebrow": "La propuesta",
@@ -145,6 +145,10 @@ export const productosVenezuela: ProductoVenezuela[] = [
         "a": "Incluye una página web de hasta 3 secciones y SEO básico: títulos, descripciones y estructura de encabezados. Los textos e imágenes, las revisiones y la entrega se acuerdan por escrito. Más secciones, una tienda, pagos, reservas o integraciones requieren evaluar un alcance adicional."
       },
       {
+        "q": "¿Tengo que contratar todo de una vez?",
+        "a": "No. Puedes empezar con la página básica desde US$250 y sumar catálogo, pedidos, pagos o un sistema de órdenes después. Cada paso se cotiza por separado antes de empezar."
+      },
+      {
         "q": "¿El dominio y el alojamiento están incluidos?",
         "a": "No los damos por incluidos en el precio anunciado. Revisamos si ya los tienes y detallamos su contratación o renovación en la cotización."
       },
@@ -169,7 +173,81 @@ export const productosVenezuela: ProductoVenezuela[] = [
       "path": "/venezuela/chatbot-whatsapp",
       "titulo": "¿Quieres atender y calificar consultas?",
       "texto": "Conoce nuestros chatbots inteligentes multicanal desde US$250 al mes, más consumo variable de mensajes."
-    }
+    },
+    "escalera": {
+      "titulo": "Empieza por estar. Crece hasta vender solo.",
+      "bajada": "No tienes que contratar todo de una vez. Cada paso se suma al anterior cuando tu negocio lo necesite, y cada uno se cotiza antes de empezar.",
+      "escalones": [
+        {
+          "etapa": "1 · Presencia",
+          "titulo": "Que te encuentren",
+          "precio": "Desde US$250",
+          "puntos": [
+            "Página web de hasta 3 secciones",
+            "Diseño adaptado al celular",
+            "Contacto por WhatsApp",
+            "SEO básico incluido"
+          ]
+        },
+        {
+          "etapa": "2 · Reconocimiento",
+          "titulo": "Que te prefieran",
+          "precio": "Por cotización",
+          "puntos": [
+            "Más secciones, fotos y textos que venden",
+            "Menú o catálogo con código QR",
+            "Precios en $ y Bs",
+            "Alta en Google Maps"
+          ]
+        },
+        {
+          "etapa": "3 · Ventas",
+          "titulo": "Que te compren sin llamarte",
+          "precio": "Por cotización",
+          "puntos": [
+            "Pedidos que llegan a tu WhatsApp",
+            "Reporte de pagos: Pago Móvil, Zelle, Binance o efectivo",
+            "Reservas y agenda de citas"
+          ]
+        },
+        {
+          "etapa": "4 · Operación",
+          "titulo": "Que crezcas ordenado",
+          "precio": "Desde US$1.500",
+          "puntos": [
+            "Sistema de pedidos con panel de administración",
+            "Inventario y precios",
+            "Integraciones con tus sistemas"
+          ]
+        }
+      ]
+    },
+    "porNegocio": [
+      {
+        "negocio": "Restaurantes y comida",
+        "solucion": "Tu menú en línea con código QR, precios en $ y Bs y pedidos que llegan a tu WhatsApp."
+      },
+      {
+        "negocio": "Bodegones y distribuidoras",
+        "solucion": "Catálogo con precios actualizados y pedidos por WhatsApp para clientes y revendedores."
+      },
+      {
+        "negocio": "Clínicas, consultorios, estética y barberías",
+        "solucion": "Servicios, precios, ubicación y un botón para pedir tu cita."
+      },
+      {
+        "negocio": "Inmobiliarias",
+        "solucion": "Fichas de inmuebles con fotos, ubicación y contacto directo con el asesor."
+      },
+      {
+        "negocio": "Posadas y turismo",
+        "solucion": "Habitaciones, fotos, temporadas y reservas por WhatsApp."
+      },
+      {
+        "negocio": "Negocios con inventario",
+        "solucion": "Un sistema de pedidos con panel cuando el volumen ya no cabe en el chat."
+      }
+    ]
   },
   {
     "slug": "chatbot-whatsapp",
@@ -179,22 +257,22 @@ export const productosVenezuela: ProductoVenezuela[] = [
     "metaDescription": "Chatbots de ventas con IA para WhatsApp, Instagram, TikTok, Telegram y web en Venezuela. Desde US$250/mes más mensajes: califican prospectos y presentan productos.",
     "breadcrumb": "Chatbots multicanal",
     "etiqueta": "Venezuela · Chatbots inteligentes de ventas",
-    "titulo": "Chatbots multicanal con IA",
-    "tituloResaltado": "para atender y vender.",
-    "bajada": "Conecta WhatsApp, Instagram, TikTok, Telegram y tu web con un chatbot inteligente que atiende consultas, califica clientes potenciales y presenta productos. Integra señales de conversión con Meta y Google según el alcance de tu proyecto.",
+    "titulo": "En Venezuela se vende por mensaje.",
+    "tituloResaltado": "¿Quién responde cuando tú no puedes?",
+    "bajada": "Un chatbot con inteligencia artificial atiende a tus clientes por WhatsApp, Instagram, TikTok, Telegram y tu web: responde consultas, califica a los interesados y presenta tus productos, y te pasa la conversación cuando hace falta una persona.",
     "precio": "$250",
     "precioUnidad": "al mes",
     "precioNota": "Desde US$250 mensuales, más consumo variable de mensajes. Los canales, las integraciones y cualquier costo de implementación se detallan antes de contratar.",
     "ctaPrincipal": "Consultar mi plan de chatbot",
     "whatsappMensaje": "Hola Código Fresco, tengo un negocio en Venezuela y quiero un chatbot multicanal desde US$250 al mes más consumo de mensajes (VE-BOT).",
     "dolor": {
-      "eyebrow": "Atención y seguimiento",
-      "titulo": "Convierte las consultas en oportunidades de venta.",
+      "eyebrow": "Por qué importa",
+      "titulo": "Cada mensaje sin responder es una venta que se va a otro negocio.",
       "puntos": [
-        "Responde preguntas frecuentes con información de tu negocio y deja a tu equipo las conversaciones que requieren atención personal.",
-        "Recoge necesidades, presupuesto e intención de compra para ayudar a priorizar los contactos.",
-        "Presenta productos, precios o enlaces del catálogo según la información disponible.",
-        "Conecta los resultados comerciales con tus plataformas publicitarias mediante eventos de conversión configurados y verificados."
+        "Tus clientes escriben por varios canales, a cualquier hora y también de noche.",
+        "Quien responde primero se queda con la venta; el cliente no espera hasta mañana.",
+        "Contestar «¿cuánto cuesta?» cien veces al día le quita a tu equipo el tiempo de atender y cerrar ventas.",
+        "Sin un orden, no sabes qué contactos están listos para comprar ni a quién hay que volver a escribirle."
       ]
     },
     "incluyeEyebrow": "Funciones disponibles",
@@ -314,7 +392,33 @@ export const productosVenezuela: ProductoVenezuela[] = [
       "path": "/venezuela/pagina-web",
       "titulo": "¿Tu negocio necesita una página web?",
       "texto": "Presenta tus productos y servicios con una página web básica desde US$250 para Venezuela."
-    }
+    },
+    "porNegocio": [
+      {
+        "negocio": "Restaurantes y delivery",
+        "solucion": "Responde el menú, los precios y las zonas de entrega mientras tu equipo prepara los pedidos."
+      },
+      {
+        "negocio": "Bodegones y distribuidoras",
+        "solucion": "Presenta productos y precios, y reúne los datos del pedido para que tu equipo lo confirme."
+      },
+      {
+        "negocio": "Repuestos y ferreterías",
+        "solucion": "Pregunta modelo o medida y te pasa al cliente con la información lista."
+      },
+      {
+        "negocio": "Clínicas, consultorios y estética",
+        "solucion": "Informa servicios y horarios, y reúne los datos para agendar la cita."
+      },
+      {
+        "negocio": "Inmobiliarias",
+        "solucion": "Pregunta presupuesto y zona, y prioriza a los interesados con intención real."
+      },
+      {
+        "negocio": "Tiendas en Instagram y TikTok",
+        "solucion": "Contesta los mensajes directos al instante para que no pierdas ventas por responder tarde."
+      }
+    ]
   }
 ];
 
