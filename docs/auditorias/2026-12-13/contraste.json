@@ -1,0 +1,96 @@
+{
+  "home": [
+    {
+      "selector": "section#servicios > div.mx-auto > p.cf-eyebrow > span.text-gray-500",
+      "snippet": "<span class=\"text-gray-500\">",
+      "text": "              // 01 · <span class=\"text-gray-500\">"
+    },
+    {
+      "selector": "body.min-h-full > div.min-h-screen > main#contenido > section#servicios",
+      "snippet": "<section id=\"servicios\" aria-labelledby=\"servicios-titulo\" class=\"border-t border-white/10 bg-[#0a0b09] py-20\">",
+      "text": "              // 01 · lo que sabemos hacer\n\nServicios\n\nSeis frentes, un solo equipo. Cada ser…<secti"
+    },
+    {
+      "selector": "section#soluciones > div.mx-auto > p.cf-eyebrow > span.text-gray-500",
+      "snippet": "<span class=\"text-gray-500\">",
+      "text": "              // 02 · <span class=\"text-gray-500\">"
+    },
+    {
+      "selector": "body.min-h-full > div.min-h-screen",
+      "snippet": "<div class=\"min-h-screen bg-[#050505] text-[#ededed]\">",
+      "text": "              Saltar al contenido\nCódigo\nFresco\nCasos\nServicios\nProyectos\nBlog\nSobre mí\nEN\nCo…<div c"
+    },
+    {
+      "selector": "li.cf-reveal > a.group > div > p.font-mono",
+      "snippet": "<p class=\"font-mono text-xs text-gray-500\">",
+      "text": "              Lo que construimos<p class=\"font-mono text-xs text-gray-500\">"
+    },
+    {
+      "selector": "section#proyectos > div.mx-auto > p.cf-eyebrow > span.text-gray-500",
+      "snippet": "<span class=\"text-gray-500\">",
+      "text": "              // 03 · <span class=\"text-gray-500\">"
+    },
+    {
+      "selector": "body.min-h-full > div.min-h-screen > main#contenido > section#proyectos",
+      "snippet": "<section id=\"proyectos\" aria-labelledby=\"proyectos-titulo\" class=\"border-t border-white/10 bg-[#0a0b09] py-20\">",
+      "text": "              // 03 · casos reales, con su estado verificado\n\nProyectos\n\nFiltra por disciplin…<secti"
+    },
+    {
+      "selector": "li > a.group > div.flex > span",
+      "snippet": "<span>",
+      "text": "              CASO 08<span>"
+    },
+    {
+      "selector": "div > ul.mt-8 > li > a.group",
+      "snippet": "<a class=\"group flex h-full flex-col rounded-3xl border border-white/10 bg-white/[0.…\" href=\"/casos/zodesk-ecosistema-full-funnel\">",
+      "text": "              CASO 08\nPRODUCTOS · CRM · OPERACIONES · AUTOMATIZACIÓN\nZoDesk, ecosistema full …<a cla"
+    },
+    {
+      "selector": "li > a.group > div.flex > span.text-right",
+      "snippet": "<span class=\"text-right\">",
+      "text": "              PRODUCTOS · CRM · OPERACIONES · AUTOMATIZACIÓN<span class=\"text-right\">"
+    },
+    {
+      "selector": "ul.mt-8 > li > a.group > p.mt-2",
+      "snippet": "<p class=\"mt-2 text-sm text-gray-500\">",
+      "text": "              Producto propio · concesionarios y talleres<p class=\"mt-2 text-sm text-gray-500\">"
+    },
+    {
+      "selector": "section#metodologia > div.mx-auto > p.cf-eyebrow > span.text-gray-500",
+      "snippet": "<span class=\"text-gray-500\">",
+      "text": "              // 04 · <span class=\"text-gray-500\">"
+    },
+    {
+      "selector": "section#contacto > div.mx-auto > p.cf-eyebrow > span.text-gray-500",
+      "snippet": "<span class=\"text-gray-500\">",
+      "text": "              // 05 · <span class=\"text-gray-500\">"
+    },
+    {
+      "selector": "body.min-h-full > div.min-h-screen > main#contenido > section#contacto",
+      "snippet": "<section id=\"contacto\" aria-labelledby=\"contacto-titulo\" class=\"border-t border-white/10 bg-[#0a0b09] py-20\">",
+      "text": "              // 05 · tu turno\n\n¿Tienes una idea?\nHagamos que funcione.\n\nCuéntanos qué quiere…<secti"
+    },
+    {
+      "selector": "body.min-h-full > div.min-h-screen > footer.border-t > p.mx-auto",
+      "snippet": "<p class=\"mx-auto mt-12 max-w-7xl border-t border-white/10 pt-6 text-xs text-gray-500\">",
+      "text": "              © 2026 Código Fresco · Antonio Duque. Los casos describen trabajo real; las cif…<p cla"
+    },
+    {
+      "selector": "body.min-h-full > div.min-h-screen > footer.border-t",
+      "snippet": "<footer class=\"border-t border-white/10 bg-[#050505] px-4 py-14 text-sm text-gray-400 sm:…\">",
+      "text": "              Código Fresco\n\nIdeas frescas que funcionan.\n\nEstrategias y sistemas que conecta…<foote"
+    }
+  ],
+  "chatbot": [
+    {
+      "selector": "body.min-h-full > div.min-h-screen > footer.border-t > p.mx-auto",
+      "snippet": "<p class=\"mx-auto mt-12 max-w-7xl border-t border-white/10 pt-6 text-xs text-gray-500\">",
+      "text": "              © 2026 Código Fresco · Antonio Duque. Los casos describen trabajo real; las cif…<p cla"
+    },
+    {
+      "selector": "body.min-h-full > div.min-h-screen > footer.border-t",
+      "snippet": "<footer class=\"border-t border-white/10 bg-[#050505] px-4 py-14 text-sm text-gray-400 sm:…\">",
+      "text": "              Código Fresco\n\nIdeas frescas que funcionan.\n\nEstrategias y sistemas que conecta…<foote"
+    }
+  ]
+}

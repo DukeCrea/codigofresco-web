@@ -1,0 +1,49 @@
+{
+  "pages": 92,
+  "assets": [
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "contentType": "text/plain; charset=utf-8"
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200,
+      "contentType": "application/xml; charset=utf-8"
+    },
+    {
+      "path": "/llms.txt",
+      "status": 200,
+      "contentType": "text/plain; charset=UTF-8"
+    },
+    {
+      "path": "/llms-full.txt",
+      "status": 200,
+      "contentType": "text/plain; charset=utf-8"
+    },
+    {
+      "path": "/manifest.webmanifest",
+      "status": 200,
+      "contentType": "application/manifest+json; charset=utf-8"
+    },
+    {
+      "path": "/favicon.ico",
+      "status": 200,
+      "contentType": "image/x-icon"
+    },
+    {
+      "path": "/apple-icon.png",
+      "status": 200,
+      "contentType": "image/png"
+    },
+    {
+      "path": "/logo-codigofresco.png",
+      "status": 200,
+      "contentType": "image/png"
+    }
+  ],
+  "jsonLdBlocks": 184,
+  "articles": 26,
+  "caseImages": 20,
+  "entityIds": 190
+}

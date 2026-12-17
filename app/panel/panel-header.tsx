@@ -2,13 +2,14 @@ import Link from "next/link";
 import { logoutPanel } from "./actions";
 
 type PanelHeaderProps = {
-  activo: "leads" | "trabajos" | "clientes";
+  activo: "leads" | "trabajos" | "clientes" | "social";
 };
 
 const pestanas = [
   { id: "leads" as const, etiqueta: "Leads", href: "/panel" },
   { id: "trabajos" as const, etiqueta: "Trabajos", href: "/panel/trabajos" },
   { id: "clientes" as const, etiqueta: "Clientes", href: "/panel/clientes" },
+  { id: "social" as const, etiqueta: "Social", href: "/panel/social" },
 ];
 
 export function PanelHeader({ activo }: PanelHeaderProps) {

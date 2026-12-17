@@ -1,0 +1,43 @@
+{
+  "fecha": "2026-12-13",
+  "commit": "869ba71c5a1b76bc08e0b7a05097bd464dba213c",
+  "propiedad_verificada": "sc-domain:codigofresco.com",
+  "migracion": {
+    "desde": "dukecrea.com",
+    "hacia": "codigofresco.com",
+    "estado": "Este sitio web se está trasladando"
+  },
+  "sitemap": {
+    "estado_observado": "Correcto",
+    "paginas_descubiertas_mostradas": 90,
+    "paginas_sitemap_publicado": 92,
+    "reenviado_despues_despliegue": true
+  },
+  "cobertura": {
+    "fecha_datos": "2026-12-07",
+    "indexadas": 91,
+    "sin_indexar": 14,
+    "noindex_legales": 7,
+    "redirecciones_http_www": 3,
+    "imagenes_og_rastreadas_sin_indexar": 2,
+    "servicio_en_descubierto_sin_indexar": 1,
+    "zodesk_404_historico": 1
+  },
+  "url_inspeccionadas": {
+    "/": "Indexada; nuevo rastreo solicitado y aceptado",
+    "/venezuela": "Indexada",
+    "/venezuela/chatbot-whatsapp": "Prueba en vivo indexable; solicitud de indexación aceptada",
+    "/venezuela/pagina-web": "Solicitud de indexación aceptada",
+    "/en/services/intelligent-admin-dashboard": "Descubierta sin indexar; solicitud de indexación aceptada"
+  },
+  "validacion_404": "Iniciada",
+  "favicon": {
+    "sitio": "Mascota correcta",
+    "google_s2": "CF anterior; actualización pendiente",
+    "nuevo_rastreo_portada": "Aceptado"
+  },
+  "indexnow": {
+    "http": 200,
+    "urls": 6
+  }
+}

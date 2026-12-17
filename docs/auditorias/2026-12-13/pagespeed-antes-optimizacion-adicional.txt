@@ -1,0 +1,244 @@
+PageSpeed Insights
+Copiar vínculo
+Documentos
+Este sitio utiliza cookies de Google para brindar sus servicios y analizar el tráfico.
+Obtén más información.
+Entendido
+Informe desde el 13 dic 2026, 11:20:22 p.m.
+
+Ingresa una URL válida
+
+Analizar
+smartphone
+Celulares
+computer
+Escritorio
+Descubre lo que experimentan tus usuarios reales
+No hay datos
+Diagnostica problemas de rendimiento
+100
+Rendimiento
+100
+Accesibilidad
+100
+Recomendaciones
+100
+SEO
+3/3
+Navegación con agentes
+100
+FCP
++10
+LCP
++25
+TBT
++30
+CLS
++25
+SI
++10
+Rendimiento
+Los valores son estimados y pueden variar. La medición del rendimiento se calcula directamente a partir de estas métricas.Consulta la calculadora.
+0–49
+50–89
+90–100
+MÉTRICAS
+Expandir vista
+First Contentful Paint
+1.1 s
+Largest Contentful Paint
+1.1 s
+Total Blocking Time
+0 ms
+Cumulative Layout Shift
+0
+Speed Index
+2.1 s
+Captured at 13 dic 2026, 11:20 p.m. GMT+1
+Moto G Power emulado with Lighthouse 13.7.0
+Sesión de una sola página
+Carga inicial de la página
+Limitación de la red 4G lenta
+Using HeadlessChromium 158.0.8127.107 with lr
+Ver diagrama de árbol
+Mostrar las auditorías relevantes para la métrica:
+All
+FCP
+LCP
+ESTADÍSTICAS
+Solicitudes de bloqueo de renderización Ahorro estimado de 120 ms
+Árbol de dependencias de red
+Mejora la entrega de imágenes Ahorro estimado de 27 KiB
+Reducir el tiempo de descarga de las imágenes puede mejorar el tiempo de carga percibido de la página y el LCP. Más información para optimizar el tamaño de las imágenes.LCPFCPSin puntuación
+	
+URL
+	
+Tamaño del recurso
+	
+Ahorro estimado
+
+
+codigofresco.com Propio
+	44.2 KiB	27.5 KiB
+
+div.relative > div.mx-auto > div.cf-mascot-wrap > img.cf-swap
+<img alt="" aria-hidden="true" loading="lazy" width="665" height="900" decoding="async" data-nimg="1" class="cf-swap absolute inset-0 mx-auto h-full w-auto opacity-0 " style="color:transparent" sizes="(min-width: 1024px) 26rem, 15rem" srcset="/_next/image?url=%2Fmarca%2Fmascota-corporativa.webp&amp;w=32&amp;q=75&amp;dpl=dpl_4tE…" src="https://codigofresco.com/_next/image?url=%2Fmarca%2Fmascota-corporativa.we…">
+	
+/_next/image?url=…(codigofresco.com)
+	
+44.2 KiB
+	
+27.5 KiB
+
+
+Este archivo de imagen es más grande de lo necesario (640x866) para sus dimensiones de visualización (393x532). Usa imágenes responsivas para reducir el tamaño de descarga de la imagen.
+		
+27.5 KiB
+JavaScript heredado Ahorro estimado de 14 KiB
+El complemento Polyfill y las transformaciones permiten que los navegadores más antiguos utilicen nuevas funciones de JavaScript. Sin embargo, la mayoría no es necesaria en los navegadores actualizados. Considera modificar tu proceso de compilación de JavaScript para que no se transpilen las funciones de Baseline, a menos que sepas que debes admitir navegadores más antiguos. Descubre por qué la mayoría de los sitios pueden implementar código ES6+ sin transpilación.LCPFCPSin puntuación
+URL
+	
+	
+Bytes desperdiciados
+
+
+codigofresco.com Propio
+	14.0 KiB
+
+…chunks/159toa1uph1kc.js(codigofresco.com)
+		
+14.0 KiB
+
+
+…chunks/159toa1uph1kc.js:1:1595(codigofresco.com)
+Array.prototype.at
+	
+
+…chunks/159toa1uph1kc.js:1:983(codigofresco.com)
+Array.prototype.flat
+	
+
+…chunks/159toa1uph1kc.js:1:1096(codigofresco.com)
+Array.prototype.flatMap
+	
+
+…chunks/159toa1uph1kc.js:1:1472(codigofresco.com)
+Object.fromEntries
+	
+
+…chunks/159toa1uph1kc.js:1:1730(codigofresco.com)
+Object.hasOwn
+	
+
+…chunks/159toa1uph1kc.js:1:725(codigofresco.com)
+String.prototype.trimEnd
+	
+
+…chunks/159toa1uph1kc.js:1:640(codigofresco.com)
+String.prototype.trimStart
+	
+Desglose de LCP
+Estas estadísticas también están disponibles en el panel de rendimiento de las Herramientas para desarrolladores de Chrome: graba un registro para ver información más detallada.
+DIAGNÓSTICO
+Reduce el código JavaScript sin usar Ahorro estimado de 84 KiB
+Reduce el código JavaScript sin usar y posterga la carga de las secuencias de comandos hasta que se necesiten, a fin de disminuir los bytes que consume la actividad de red. Obtén información para reducir el JavaScript sin usar.LCPFCPSin puntuación
+URL
+	
+Tamaño de transferencia
+	
+Ahorro estimado
+
+
+codigofresco.com Propio
+132.4 KiB	84.4 KiB
+
+…chunks/3l-9kz_6gsa5r.js(codigofresco.com)
+	
+35.6 KiB
+	
+35.6 KiB
+
+
+…chunks/159toa1uph1kc.js(codigofresco.com)
+	
+71.1 KiB
+	
+26.3 KiB
+
+
+…chunks/1crke30pw27f8.js(codigofresco.com)
+	
+25.6 KiB
+	
+22.4 KiB
+Obtén más información sobre el rendimiento de tu app. Estos números no afectan directamente la medición del rendimiento.
+AUDITORÍAS APROBADAS (22)
+Mostrar
+100
+Accesibilidad
+Estas comprobaciones destacan las oportunidades para mejorar la accesibilidad de tu app web. La detección automática solo puede detectar un subconjunto de problemas y no garantiza la accesibilidad de tu app web, por lo que también se recomienda hacer pruebas manuales.
+ELEMENTOS ADICIONALES QUE SE DEBEN COMPROBAR MANUALMENTE (10)
+Ocultar
+Interactive controls are keyboard focusable
+Interactive elements indicate their purpose and state
+The page has a logical tab order
+Visual order on the page follows DOM order
+User focus is not accidentally trapped in a region
+The user's focus is directed to new content added to the page
+HTML5 landmark elements are used to improve navigation
+Offscreen content is hidden from assistive technology
+Custom controls have associated labels
+Custom controls have ARIA roles
+Estos elementos abarcan áreas que las herramientas de prueba automáticas no contemplan. Obtén más información en nuestra guía sobre cómo revisar los aspectos de accesibilidad.
+AUDITORÍAS APROBADAS (28)
+Mostrar
+NO APLICABLE (35)
+Mostrar
+100
+Recomendaciones
+CONFIANZA Y SEGURIDAD
+Asegúrate de que la CSP sea eficaz contra los ataques XSS
+Usa una política de HSTS sólida
+Asegúrate de que el aislamiento de origen sea adecuado con COOP
+Mitiga el XSS basado en DOM con Trusted Types
+COMPATIBILIDAD DEL NAVEGADOR
+Funciones de Baseline
+AUDITORÍAS APROBADAS (13)
+Mostrar
+NO APLICABLE (3)
+Mostrar
+100
+SEO
+Estas comprobaciones aseguran que tu página esté siguiendo la sugerencia básica de optimización por motores de búsqueda. Existen muchos factores adicionales que Lighthouse no registra y que pueden afectar su clasificación en la búsqueda, como el rendimiento en las Métricas web esenciales. Obtén más información sobre los conceptos básicos de la Búsqueda de Google.
+ELEMENTOS ADICIONALES QUE SE DEBEN COMPROBAR MANUALMENTE (1)
+Ocultar
+Los datos estructurados son válidos
+Ejecuta estos validadores adicionales en tu sitio web para comprobar más prácticas recomendadas de SEO.
+AUDITORÍAS APROBADAS (10)
+Mostrar
+3/3
+Navegación con agentes
+Estas verificaciones garantizan sitios web de alta calidad y navegables para los agentes de IA, y validan la exactitud de las integraciones de WebMCP. Esta categoría aún está en desarrollo y está sujeta a cambios.
+AUDITORÍAS APROBADAS (3)
+Mostrar
+NO APLICABLE (4)
+Mostrar
+Más información acerca de PageSpeed Insights
+Novedades
+Documentación
+Más información sobre el rendimiento de la Web
+Haz preguntas en Stack Overflow
+Lista de distribución
+Contenido relacionado
+Actualizaciones
+Fundamentos de la Web
+Casos de éxito
+Podcasts
+Conectar
+Twitter
+YouTube
+Chrome
+Firebase
+Todos los productos
+Condiciones y Política de Privacidad
+Para obtener más detalles, consulta las Políticas del Sitio de Google Developers.

@@ -44,9 +44,9 @@ export const clientes: Cliente[] = [
     contacto: "Angélica De León Ramírez — fundadora",
     pais: "Panamá",
     alta: "Agosto 2026",
-    estado: "demo",
-    demo: "https://baretecpanama.dukecrea.com",
-    produccion: "",
+    estado: "produccion",
+    demo: "",
+    produccion: "https://baretecpanama.com",
 
     comercial: [
       ["Cotización", "COT-2026-0805-BTP"],
@@ -58,32 +58,37 @@ export const clientes: Cliente[] = [
     ],
 
     tecnico: [
-      ["Stack", "Tema WordPress propio (PHP) + demo estático generado"],
-      ["Fuente única", "El sitio es el tema; el demo se genera renderizando las mismas plantillas"],
-      ["Build del demo", "php build/build.php (usa build/wp-stubs.php)"],
+      ["Stack", "Tema WordPress propio (PHP) sobre EasyWP"],
+      ["Fuente única", "El sitio es el tema; el demo estático se genera con las mismas plantillas"],
       ["Editable por el cliente", "Sí — el registro central theme/inc/content.php genera el Customizer"],
+      ["Publicar cambios", "Subir BARETEC_VERSION · php build/dist.php · subir por SFTP"],
       ["Proyecto local", "~/vercel-projects/baretec-panama"],
-      ["Proyecto Vercel", "baretec-panama"],
+      ["Documentación", "docs/ESTADO.md del repositorio — leer antes de retomar"],
     ],
 
     infra: [
-      ["Dominio", "baretecpanama.com"],
+      ["Sitio", "https://baretecpanama.com — en producción desde el 8 ago 2026"],
       ["Registrador", "GoDaddy — renueva 4 ago 2027, $22.99/año"],
-      ["Subdominio del demo", "baretecpanama.dukecrea.com"],
-      ["DNS del demo", "Cloudflare (zona dukecrea.com) · A → 76.76.21.21 · nube gris, DNS only"],
-      ["Hosting final", "EasyWP"],
-      ["Correos", "Google Workspace — 3 usuarios pagados + 4 alias/grupo"],
+      ["DNS", "Cloudflare (isabel + yoxall .ns.cloudflare.com), cuenta de DUKECREA"],
+      ["SSL", "Cloudflare Universal, renovación automática"],
+      ["Hosting", "EasyWP Turbo — cuenta Namecheap de la clienta, renueva 6 ago 2027"],
+      ["SFTP", "fs-earth.easywp.com · raíz /wptbox · contraseña temporal desde el panel"],
+      ["Correos", "Sin resolver — ver pendientes"],
     ],
 
     pendientes: [
-      "Instalar el tema en EasyWP y migrar el contenido",
-      "Configurar los correos en Google Workspace",
-      "Apuntar baretecpanama.com al hosting final",
+      "Correo del dominio: info@baretecpanama.com se publica en el sitio y todavía no existe",
+      "WP Mail SMTP — el dominio tiene DMARC p=quarantine sin SPF ni DKIM",
+      "Alta en Search Console y envío del sitemap",
+      "Verificar que los respaldos de EasyWP están activos",
+      "Tandas 1 a 4 de la auditoría UX/UI (44 hallazgos confirmados)",
+      "Activar 2FA en la cuenta de Namecheap antes de entregar",
+      "Pasar la zona de Cloudflare a una cuenta de la clienta",
       "Entrega y cobro del 50 % restante",
     ],
 
     notas:
-      "El DNS de dukecrea.com vive en Cloudflare, no en Vercel: el registro del subdominio debe quedar en DNS only (nube gris) o Vercel no emite el certificado SSL. Contenido fuente: documento «BARETEC Panamá — Contenido del sitio web (ES) v6.5». Se maquetó la Opción A (con retrato de la fundadora); si el campo se deja vacío en el Customizer, el bloque degrada solo a la Opción B.",
+      "El DNS acabó en Cloudflare por necesidad, no por preferencia: EasyWP exige un registro ALIAS en la raíz que GoDaddy no soporta, y el SSL gratuito de Namecheap solo se emite si el DNS está en su BasicDNS —imposible hasta transferir el dominio, bloqueado por ICANN hasta el 3 oct 2026—. Cloudflare resuelve ambas cosas con CNAME flattening y certificado propio. SSL/TLS debe permanecer en Full: Flexible provoca bucle de redirecciones y Full strict da error 526. Gotcha de EasyWP: sirve los estáticos con diez años de caché y su CDN ignora el query string, por eso el CSS y el JS se publican con la versión en el nombre del archivo (build/dist.php) y los iconos con sufijo de set. Ojo: existe un borrador del Creador de webs de GoDaddy; si alguien lo publica, GoDaddy reescribe el DNS y tumba la configuración. Contenido fuente: documento v6.6 (13+ años desde 2013, 75.000 t, 5 millones de baterías). El retrato de la fundadora sigue vacío a propósito; el bloque degrada solo a la Opción B.",
   },
 
   {

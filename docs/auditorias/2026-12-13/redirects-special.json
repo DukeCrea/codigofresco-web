@@ -1,0 +1,121 @@
+[
+  {
+    "url": "http://codigofresco.com/venezuela/pagina-web",
+    "status": 200,
+    "final": "https://codigofresco.com/venezuela/pagina-web",
+    "chain": [
+      [
+        308,
+        "http://codigofresco.com/venezuela/pagina-web"
+      ]
+    ],
+    "robots": null,
+    "type": "text/html; charset=utf-8",
+    "body": ""
+  },
+  {
+    "url": "https://www.codigofresco.com/venezuela/pagina-web",
+    "status": 200,
+    "final": "https://codigofresco.com/venezuela/pagina-web",
+    "chain": [
+      [
+        308,
+        "https://www.codigofresco.com/venezuela/pagina-web"
+      ]
+    ],
+    "robots": null,
+    "type": "text/html; charset=utf-8",
+    "body": ""
+  },
+  {
+    "url": "https://dukecrea.com/venezuela/pagina-web",
+    "status": 200,
+    "final": "https://codigofresco.com/venezuela/pagina-web",
+    "chain": [
+      [
+        308,
+        "https://dukecrea.com/venezuela/pagina-web"
+      ]
+    ],
+    "robots": null,
+    "type": "text/html; charset=utf-8",
+    "body": ""
+  },
+  {
+    "url": "https://www.dukecrea.com/servicios/chatbot-whatsapp-redes-sociales-ia",
+    "status": 200,
+    "final": "https://codigofresco.com/servicios/chatbot-whatsapp-redes-sociales-ia",
+    "chain": [
+      [
+        308,
+        "https://www.dukecrea.com/servicios/chatbot-whatsapp-redes-sociales-ia"
+      ]
+    ],
+    "robots": null,
+    "type": "text/html; charset=utf-8",
+    "body": ""
+  },
+  {
+    "url": "https://codigofresco.com/servicios/inexistente-auditoria-20261213",
+    "status": 404,
+    "final": "https://codigofresco.com/servicios/inexistente-auditoria-20261213",
+    "chain": [],
+    "robots": null,
+    "type": "text/html; charset=utf-8",
+    "body": ""
+  },
+  {
+    "url": "https://codigofresco.com/robots.txt",
+    "status": 200,
+    "final": "https://codigofresco.com/robots.txt",
+    "chain": [],
+    "robots": null,
+    "type": "text/plain; charset=utf-8",
+    "body": "User-Agent: *\nAllow: /\nDisallow: /panel\nDisallow: /api/\n\nHost: https://codigofresco.com\nSitemap: https://codigofresco.com/sitemap.xml\n"
+  },
+  {
+    "url": "https://codigofresco.com/llms.txt",
+    "status": 200,
+    "final": "https://codigofresco.com/llms.txt",
+    "chain": [],
+    "robots": null,
+    "type": "text/plain; charset=utf-8",
+    "body": ""
+  },
+  {
+    "url": "https://codigofresco.com/llms-full.txt",
+    "status": 200,
+    "final": "https://codigofresco.com/llms-full.txt",
+    "chain": [],
+    "robots": null,
+    "type": "text/plain; charset=utf-8",
+    "body": ""
+  },
+  {
+    "url": "https://codigofresco.com/panel",
+    "status": 200,
+    "final": "https://codigofresco.com/panel",
+    "chain": [],
+    "robots": null,
+    "type": "text/html; charset=utf-8",
+    "body": ""
+  },
+  {
+    "url": "https://codigofresco.com/demo/camsmark",
+    "status": 200,
+    "final": "https://codigofresco.com/demo/camsmark",
+    "chain": [],
+    "robots": null,
+    "type": "text/html; charset=utf-8",
+    "body": ""
+  },
+  {
+    "url": "https://codigofresco.com/para/empact",
+    "status": 200,
+    "final": "https://codigofresco.com/para/empact",
+    "chain": [],
+    "robots": null,
+    "type": "text/html; charset=utf-8",
+    "body": ""
+  }
+]

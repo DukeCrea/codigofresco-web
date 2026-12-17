@@ -1,0 +1,111 @@
+
+> codigofresco-web@0.1.0 prebuild
+> node scripts/content-dates.mjs
+
+Fechas Git verificadas para 123 archivos.
+
+> codigofresco-web@0.1.0 build
+> next build
+
+▲ Next.js 16.4.6 (Turbopack)
+✓ Running next.config.ts took 27ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 785ms
+  Running TypeScript ...
+  Finished TypeScript in 1816ms ...
+  Collecting page data using 9 workers ...
+  Generating static pages using 9 workers (0/116) ...
+  Generating static pages using 9 workers (29/116) 
+  Generating static pages using 9 workers (58/116) 
+  Generating static pages using 9 workers (87/116) 
+✓ Generating static pages using 9 workers (116/116) in 1012ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ƒ /api/keep-alive
+├ ƒ /api/leads
+├ ○ /apple-icon.png
+├ ○ /blog
+├   /blog/[slug]
+│ └ ● /blog/la-gestacion-de-una-oportunidad
+├ ○ /casos
+├   /casos/[slug]
+│ ├ ● /casos/marketing-dinamico-inventario-remarketing
+│ ├ ● /casos/chatform-financiamiento-vehiculos
+│ ├ ● /casos/email-marketing-envios-segmentados
+│ └ ● [+7 more paths]
+├ ƒ /casos/[slug]/opengraph-image-bk1bk7
+├ ○ /contacto
+├ ○ /cookies
+├ ○ /demo/camsmark
+├ ○ /demo/camsmark/opengraph-image-1lpwu3
+├ ○ /eliminacion-de-datos
+├ ○ /en
+├ ○ /en/about
+├ ○ /en/cases
+├   /en/cases/[slug]
+│ ├ ● /en/cases/dynamic-inventory-marketing-remarketing
+│ ├ ● /en/cases/vehicle-financing-chatform
+│ ├ ● /en/cases/segmented-email-marketing
+│ └ ● [+7 more paths]
+├ ƒ /en/cases/[slug]/opengraph-image-1ktjcm
+├ ○ /en/contact
+├ ○ /en/cookies
+├ ○ /en/privacy
+├ ○ /en/projects
+├ ○ /en/services
+├   /en/services/[slug]
+│ ├ ● /en/services/crm-implementation-sales-follow-up
+│ ├ ● /en/services/marketing-sales-process-automation
+│ ├ ● /en/services/ecommerce-erp-integration
+│ └ ● [+19 more paths]
+├ ○ /en/terms
+├ ○ /icon.png
+├   /industrias/[slug]
+│ ├ ● /industrias/concesionarios-de-autos
+│ └ ● /industrias/tiendas-multi-pais
+├ ○ /llms-full.txt
+├ ○ /manifest.webmanifest
+├ ○ /nosotros
+├ ƒ /panel
+├ ƒ /panel/clientes
+├ ƒ /panel/clientes/[slug]
+├ ƒ /panel/leads/[id]
+├ ƒ /panel/trabajos
+├ ○ /para/empact
+├ ○ /para/empact/opengraph-image-mevtd2
+├ ○ /presentacion
+├ ○ /presentacion/venezuela
+├ ○ /privacidad
+├ ○ /proyectos
+├ ○ /recursos
+├   /recursos/[slug]
+│ ├ ● /recursos/cuanto-cuesta-chatbot-multicanal-venezuela
+│ ├ ● /recursos/chatbot-senales-conversion-meta-google
+│ ├ ● /recursos/wordpress-shopify-o-desarrollo-a-medida
+│ └ ● [+2 more paths]
+├ ○ /robots.txt
+├ ○ /servicios
+├   /servicios/[slug]
+│ ├ ● /servicios/implementacion-crm-seguimiento-comercial
+│ ├ ● /servicios/automatizacion-marketing-procesos-comerciales
+│ ├ ● /servicios/integracion-ecommerce-erp
+│ └ ● [+19 more paths]
+├ ○ /sitemap.xml
+├   /soluciones/[slug]
+│ ├ ● /soluciones/dev
+│ ├ ● /soluciones/automation
+│ └ ● /soluciones/marketing
+├ ○ /terminos
+├ ○ /venezuela
+├ ○ /venezuela/chatbot-whatsapp
+└ ○ /venezuela/pagina-web
+
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
+ƒ  (Dynamic)  server-rendered on demand
+

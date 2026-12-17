@@ -1,0 +1,24 @@
+[
+  {
+    "path": "/demo/camsmark",
+    "status": 200,
+    "robots_meta": [
+      "noindex, nofollow"
+    ],
+    "x_robots": null
+  },
+  {
+    "path": "/para/empact",
+    "status": 200,
+    "robots_meta": [
+      "noindex, nofollow"
+    ],
+    "x_robots": null
+  },
+  {
+    "path": "/demo/camsmark/propuesta.pdf",
+    "status": 200,
+    "robots_meta": [],
+    "x_robots": "noindex, nofollow, noarchive"
+  }
+]

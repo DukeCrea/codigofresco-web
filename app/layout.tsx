@@ -1,7 +1,5 @@
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import { Analytics } from "@vercel/analytics/next";
-import { SpeedInsights } from "@vercel/speed-insights/next";
 import { services, siteConfig } from "./lib/site";
 import { AnalyticsScripts } from "./analytics-scripts";
 import "./globals.css";
@@ -144,8 +142,6 @@ export default function RootLayout({
         />
         {children}
         <AnalyticsScripts />
-        <Analytics />
-        <SpeedInsights />
       </body>
     </html>
   );

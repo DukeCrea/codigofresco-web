@@ -3,6 +3,8 @@
 import Script from "next/script";
 import { usePathname, useSearchParams } from "next/navigation";
 import { Suspense, useEffect } from "react";
+import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import { AnalyticsEvent, track } from "./lib/analytics";
 
 const gaId = process.env.NEXT_PUBLIC_GA_ID;
@@ -87,8 +89,15 @@ function ClickTracker() {
 }
 
 export function AnalyticsScripts() {
+  const pathname = usePathname();
+
+  // La demo es ilustrativa: no carga medición ni envía eventos a terceros.
+  if (pathname === "/demo/camsmark") return null;
+
   return (
     <>
+      <Analytics />
+      <SpeedInsights />
       <ClickTracker />
       {gaId ? (
         <>

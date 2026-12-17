@@ -1,0 +1,50 @@
+[
+  {
+    "user_agent": "Googlebot",
+    "status": 200,
+    "h1": "Chatbots multicanal con IA para atender y vender.",
+    "bytes": 116138
+  },
+  {
+    "user_agent": "Googlebot-Image",
+    "status": 200,
+    "h1": "Chatbots multicanal con IA para atender y vender.",
+    "bytes": 116138
+  },
+  {
+    "user_agent": "OAI-SearchBot",
+    "status": 200,
+    "h1": "Chatbots multicanal con IA para atender y vender.",
+    "bytes": 116138
+  },
+  {
+    "user_agent": "GPTBot",
+    "status": 200,
+    "h1": "Chatbots multicanal con IA para atender y vender.",
+    "bytes": 116138
+  },
+  {
+    "user_agent": "ChatGPT-User",
+    "status": 200,
+    "h1": "Chatbots multicanal con IA para atender y vender.",
+    "bytes": 116138
+  },
+  {
+    "user_agent": "bingbot",
+    "status": 200,
+    "h1": "Chatbots multicanal con IA para atender y vender.",
+    "bytes": 116138
+  },
+  {
+    "user_agent": "ClaudeBot",
+    "status": 200,
+    "h1": "Chatbots multicanal con IA para atender y vender.",
+    "bytes": 116138
+  },
+  {
+    "user_agent": "PerplexityBot",
+    "status": 200,
+    "h1": "Chatbots multicanal con IA para atender y vender.",
+    "bytes": 116138
+  }
+]

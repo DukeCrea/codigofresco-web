@@ -1,0 +1,2830 @@
+{
+  "base": "https://codigofresco.com",
+  "routes": {
+    "": {
+      "canonical": [
+        "https://codigofresco.com"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en"
+        ],
+        [
+          "es",
+          "https://codigofresco.com"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/servicios": {
+      "canonical": [
+        "https://codigofresco.com/servicios"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en/services",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en/services",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/casos": {
+      "canonical": [
+        "https://codigofresco.com/casos"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/cases"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/casos"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/casos"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en/cases",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en/cases",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/proyectos": {
+      "canonical": [
+        "https://codigofresco.com/proyectos"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/projects"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/proyectos"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/proyectos"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en/projects",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en/projects",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/recursos": {
+      "canonical": [
+        "https://codigofresco.com/recursos"
+      ],
+      "alternates": [
+        [
+          "es",
+          "https://codigofresco.com/recursos"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/recursos"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en",
+          "Ir al inicio en inglés"
+        ],
+        [
+          "en",
+          "/en",
+          "Ir al inicio en inglés"
+        ]
+      ]
+    },
+    "/blog": {
+      "canonical": [
+        "https://codigofresco.com/blog"
+      ],
+      "alternates": [
+        [
+          "es",
+          "https://codigofresco.com/blog"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/blog"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/nosotros": {
+      "canonical": [
+        "https://codigofresco.com/nosotros"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/about"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/nosotros"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/nosotros"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en/about",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en/about",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/contacto": {
+      "canonical": [
+        "https://codigofresco.com/contacto"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/contact"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/contacto"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/contacto"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en/contact",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en/contact",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/venezuela": {
+      "canonical": [
+        "https://codigofresco.com/venezuela"
+      ],
+      "alternates": [],
+      "switches": [
+        [
+          "en",
+          "/en",
+          "Ir al inicio en inglés"
+        ],
+        [
+          "en",
+          "/en",
+          "Ir al inicio en inglés"
+        ]
+      ]
+    },
+    "/venezuela/pagina-web": {
+      "canonical": [
+        "https://codigofresco.com/venezuela/pagina-web"
+      ],
+      "alternates": [],
+      "switches": [
+        [
+          "en",
+          "/en",
+          "Ir al inicio en inglés"
+        ],
+        [
+          "en",
+          "/en",
+          "Ir al inicio en inglés"
+        ]
+      ]
+    },
+    "/venezuela/chatbot-whatsapp": {
+      "canonical": [
+        "https://codigofresco.com/venezuela/chatbot-whatsapp"
+      ],
+      "alternates": [],
+      "switches": [
+        [
+          "en",
+          "/en",
+          "Ir al inicio en inglés"
+        ],
+        [
+          "en",
+          "/en",
+          "Ir al inicio en inglés"
+        ]
+      ]
+    },
+    "/soluciones/dev": {
+      "canonical": [
+        "https://codigofresco.com/soluciones/dev"
+      ],
+      "alternates": [
+        [
+          "es",
+          "https://codigofresco.com/soluciones/dev"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/soluciones/dev"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en",
+          "Ir al inicio en inglés"
+        ],
+        [
+          "en",
+          "/en",
+          "Ir al inicio en inglés"
+        ]
+      ]
+    },
+    "/soluciones/automation": {
+      "canonical": [
+        "https://codigofresco.com/soluciones/automation"
+      ],
+      "alternates": [
+        [
+          "es",
+          "https://codigofresco.com/soluciones/automation"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/soluciones/automation"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en",
+          "Ir al inicio en inglés"
+        ],
+        [
+          "en",
+          "/en",
+          "Ir al inicio en inglés"
+        ]
+      ]
+    },
+    "/soluciones/marketing": {
+      "canonical": [
+        "https://codigofresco.com/soluciones/marketing"
+      ],
+      "alternates": [
+        [
+          "es",
+          "https://codigofresco.com/soluciones/marketing"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/soluciones/marketing"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en",
+          "Ir al inicio en inglés"
+        ],
+        [
+          "en",
+          "/en",
+          "Ir al inicio en inglés"
+        ]
+      ]
+    },
+    "/industrias/concesionarios-de-autos": {
+      "canonical": [
+        "https://codigofresco.com/industrias/concesionarios-de-autos"
+      ],
+      "alternates": [
+        [
+          "es",
+          "https://codigofresco.com/industrias/concesionarios-de-autos"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/industrias/concesionarios-de-autos"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en",
+          "Ir al inicio en inglés"
+        ],
+        [
+          "en",
+          "/en",
+          "Ir al inicio en inglés"
+        ]
+      ]
+    },
+    "/industrias/tiendas-multi-pais": {
+      "canonical": [
+        "https://codigofresco.com/industrias/tiendas-multi-pais"
+      ],
+      "alternates": [
+        [
+          "es",
+          "https://codigofresco.com/industrias/tiendas-multi-pais"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/industrias/tiendas-multi-pais"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en",
+          "Ir al inicio en inglés"
+        ],
+        [
+          "en",
+          "/en",
+          "Ir al inicio en inglés"
+        ]
+      ]
+    },
+    "/servicios/implementacion-crm-seguimiento-comercial": {
+      "canonical": [
+        "https://codigofresco.com/servicios/implementacion-crm-seguimiento-comercial"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/crm-implementation-sales-follow-up"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/implementacion-crm-seguimiento-comercial"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/implementacion-crm-seguimiento-comercial"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en/services/crm-implementation-sales-follow-up",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en/services/crm-implementation-sales-follow-up",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/servicios/automatizacion-marketing-procesos-comerciales": {
+      "canonical": [
+        "https://codigofresco.com/servicios/automatizacion-marketing-procesos-comerciales"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/marketing-sales-process-automation"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/automatizacion-marketing-procesos-comerciales"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/automatizacion-marketing-procesos-comerciales"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en/services/marketing-sales-process-automation",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en/services/marketing-sales-process-automation",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/servicios/integracion-ecommerce-erp": {
+      "canonical": [
+        "https://codigofresco.com/servicios/integracion-ecommerce-erp"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/ecommerce-erp-integration"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/integracion-ecommerce-erp"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/integracion-ecommerce-erp"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en/services/ecommerce-erp-integration",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en/services/ecommerce-erp-integration",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/servicios/sistemas-concesionarios-talleres": {
+      "canonical": [
+        "https://codigofresco.com/servicios/sistemas-concesionarios-talleres"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/dealership-workshop-systems"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/sistemas-concesionarios-talleres"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/sistemas-concesionarios-talleres"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en/services/dealership-workshop-systems",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en/services/dealership-workshop-systems",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/servicios/paginas-web-corporativas": {
+      "canonical": [
+        "https://codigofresco.com/servicios/paginas-web-corporativas"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/corporate-websites"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/paginas-web-corporativas"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/paginas-web-corporativas"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en/services/corporate-websites",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en/services/corporate-websites",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/servicios/e-commerce": {
+      "canonical": [
+        "https://codigofresco.com/servicios/e-commerce"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/e-commerce"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/e-commerce"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/e-commerce"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en/services/e-commerce",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en/services/e-commerce",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/servicios/desarrollo-wordpress": {
+      "canonical": [
+        "https://codigofresco.com/servicios/desarrollo-wordpress"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/wordpress-development"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/desarrollo-wordpress"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/desarrollo-wordpress"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en/services/wordpress-development",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en/services/wordpress-development",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/servicios/desarrollo-shopify": {
+      "canonical": [
+        "https://codigofresco.com/servicios/desarrollo-shopify"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/shopify-development"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/desarrollo-shopify"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/desarrollo-shopify"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en/services/shopify-development",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en/services/shopify-development",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/servicios/landing-pages": {
+      "canonical": [
+        "https://codigofresco.com/servicios/landing-pages"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/landing-pages"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/landing-pages"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/landing-pages"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en/services/landing-pages",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en/services/landing-pages",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/servicios/desarrollo-de-software": {
+      "canonical": [
+        "https://codigofresco.com/servicios/desarrollo-de-software"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/custom-software-development"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/desarrollo-de-software"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/desarrollo-de-software"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en/services/custom-software-development",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en/services/custom-software-development",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/servicios/seo-y-geo": {
+      "canonical": [
+        "https://codigofresco.com/servicios/seo-y-geo"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/seo-and-geo"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/seo-y-geo"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/seo-y-geo"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en/services/seo-and-geo",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en/services/seo-and-geo",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/servicios/gestion-control-ads": {
+      "canonical": [
+        "https://codigofresco.com/servicios/gestion-control-ads"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/ads-management"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/gestion-control-ads"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/gestion-control-ads"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en/services/ads-management",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en/services/ads-management",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/servicios/panel-monitor-administrativo-inteligente": {
+      "canonical": [
+        "https://codigofresco.com/servicios/panel-monitor-administrativo-inteligente"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/intelligent-admin-dashboard"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/panel-monitor-administrativo-inteligente"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/panel-monitor-administrativo-inteligente"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en/services/intelligent-admin-dashboard",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en/services/intelligent-admin-dashboard",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/servicios/chatbot-whatsapp-redes-sociales-ia": {
+      "canonical": [
+        "https://codigofresco.com/servicios/chatbot-whatsapp-redes-sociales-ia"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/ai-chatbot-whatsapp-social"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/chatbot-whatsapp-redes-sociales-ia"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/chatbot-whatsapp-redes-sociales-ia"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en/services/ai-chatbot-whatsapp-social",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en/services/ai-chatbot-whatsapp-social",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/servicios/control-gestion-atencion-leads": {
+      "canonical": [
+        "https://codigofresco.com/servicios/control-gestion-atencion-leads"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/lead-management"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/control-gestion-atencion-leads"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/control-gestion-atencion-leads"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en/services/lead-management",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en/services/lead-management",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/servicios/respuestas-automatizadas-comentarios-redes-sociales": {
+      "canonical": [
+        "https://codigofresco.com/servicios/respuestas-automatizadas-comentarios-redes-sociales"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/automated-social-replies"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/respuestas-automatizadas-comentarios-redes-sociales"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/respuestas-automatizadas-comentarios-redes-sociales"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en/services/automated-social-replies",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en/services/automated-social-replies",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/servicios/evaluacion-contenido-empresa": {
+      "canonical": [
+        "https://codigofresco.com/servicios/evaluacion-contenido-empresa"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/content-audit"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/evaluacion-contenido-empresa"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/evaluacion-contenido-empresa"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en/services/content-audit",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en/services/content-audit",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/servicios/creacion-edicion-videos": {
+      "canonical": [
+        "https://codigofresco.com/servicios/creacion-edicion-videos"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/video-production"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/creacion-edicion-videos"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/creacion-edicion-videos"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en/services/video-production",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en/services/video-production",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/servicios/evaluacion-redes-sociales-estrategia-digital-publicidad": {
+      "canonical": [
+        "https://codigofresco.com/servicios/evaluacion-redes-sociales-estrategia-digital-publicidad"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/social-media-audit"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/evaluacion-redes-sociales-estrategia-digital-publicidad"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/evaluacion-redes-sociales-estrategia-digital-publicidad"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en/services/social-media-audit",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en/services/social-media-audit",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/servicios/evaluacion-inversion-ads": {
+      "canonical": [
+        "https://codigofresco.com/servicios/evaluacion-inversion-ads"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/ad-spend-audit"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/evaluacion-inversion-ads"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/evaluacion-inversion-ads"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en/services/ad-spend-audit",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en/services/ad-spend-audit",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/servicios/calculo-roi-publicitario": {
+      "canonical": [
+        "https://codigofresco.com/servicios/calculo-roi-publicitario"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/advertising-roi"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/calculo-roi-publicitario"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/calculo-roi-publicitario"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en/services/advertising-roi",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en/services/advertising-roi",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/servicios/software-automatizado-publicaciones-redes-sociales": {
+      "canonical": [
+        "https://codigofresco.com/servicios/software-automatizado-publicaciones-redes-sociales"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/social-publishing-automation"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/software-automatizado-publicaciones-redes-sociales"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/software-automatizado-publicaciones-redes-sociales"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en/services/social-publishing-automation",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en/services/social-publishing-automation",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/casos/marketing-dinamico-inventario-remarketing": {
+      "canonical": [
+        "https://codigofresco.com/casos/marketing-dinamico-inventario-remarketing"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/cases/dynamic-inventory-marketing-remarketing"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/casos/marketing-dinamico-inventario-remarketing"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/casos/marketing-dinamico-inventario-remarketing"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en/cases/dynamic-inventory-marketing-remarketing",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en/cases/dynamic-inventory-marketing-remarketing",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/casos/chatform-financiamiento-vehiculos": {
+      "canonical": [
+        "https://codigofresco.com/casos/chatform-financiamiento-vehiculos"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/cases/vehicle-financing-chatform"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/casos/chatform-financiamiento-vehiculos"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/casos/chatform-financiamiento-vehiculos"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en/cases/vehicle-financing-chatform",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en/cases/vehicle-financing-chatform",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/casos/email-marketing-envios-segmentados": {
+      "canonical": [
+        "https://codigofresco.com/casos/email-marketing-envios-segmentados"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/cases/segmented-email-marketing"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/casos/email-marketing-envios-segmentados"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/casos/email-marketing-envios-segmentados"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en/cases/segmented-email-marketing",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en/cases/segmented-email-marketing",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/casos/guiones-contenido-basado-en-metricas": {
+      "canonical": [
+        "https://codigofresco.com/casos/guiones-contenido-basado-en-metricas"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/cases/data-driven-content-scripts"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/casos/guiones-contenido-basado-en-metricas"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/casos/guiones-contenido-basado-en-metricas"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en/cases/data-driven-content-scripts",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en/cases/data-driven-content-scripts",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/casos/paneles-monitoreo-leads-ventas": {
+      "canonical": [
+        "https://codigofresco.com/casos/paneles-monitoreo-leads-ventas"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/cases/lead-sales-monitoring-dashboards"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/casos/paneles-monitoreo-leads-ventas"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/casos/paneles-monitoreo-leads-ventas"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en/cases/lead-sales-monitoring-dashboards",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en/cases/lead-sales-monitoring-dashboards",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/casos/reportes-automatizados-por-correo": {
+      "canonical": [
+        "https://codigofresco.com/casos/reportes-automatizados-por-correo"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/cases/automated-email-reporting"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/casos/reportes-automatizados-por-correo"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/casos/reportes-automatizados-por-correo"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en/cases/automated-email-reporting",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en/cases/automated-email-reporting",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/casos/integracion-erp-saint-ecommerce-venezuela": {
+      "canonical": [
+        "https://codigofresco.com/casos/integracion-erp-saint-ecommerce-venezuela"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/cases/saint-erp-ecommerce-integration"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/casos/integracion-erp-saint-ecommerce-venezuela"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/casos/integracion-erp-saint-ecommerce-venezuela"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en/cases/saint-erp-ecommerce-integration",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en/cases/saint-erp-ecommerce-integration",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/casos/zodesk-ecosistema-full-funnel": {
+      "canonical": [
+        "https://codigofresco.com/casos/zodesk-ecosistema-full-funnel"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/cases/zodesk-full-funnel-ecosystem"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/casos/zodesk-ecosistema-full-funnel"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/casos/zodesk-ecosistema-full-funnel"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en/cases/zodesk-full-funnel-ecosystem",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en/cases/zodesk-full-funnel-ecosystem",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/casos/baretec-wordpress-corporativo": {
+      "canonical": [
+        "https://codigofresco.com/casos/baretec-wordpress-corporativo"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/cases/corporate-wordpress-site"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/casos/baretec-wordpress-corporativo"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/casos/baretec-wordpress-corporativo"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en/cases/corporate-wordpress-site",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en/cases/corporate-wordpress-site",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/casos/mili-molo-ecommerce-educativo": {
+      "canonical": [
+        "https://codigofresco.com/casos/mili-molo-ecommerce-educativo"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/cases/educational-ecommerce"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/casos/mili-molo-ecommerce-educativo"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/casos/mili-molo-ecommerce-educativo"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en/cases/educational-ecommerce",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en/cases/educational-ecommerce",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/recursos/cuanto-cuesta-chatbot-multicanal-venezuela": {
+      "canonical": [
+        "https://codigofresco.com/recursos/cuanto-cuesta-chatbot-multicanal-venezuela"
+      ],
+      "alternates": [
+        [
+          "es",
+          "https://codigofresco.com/recursos/cuanto-cuesta-chatbot-multicanal-venezuela"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/recursos/cuanto-cuesta-chatbot-multicanal-venezuela"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en",
+          "Ir al inicio en inglés"
+        ],
+        [
+          "en",
+          "/en",
+          "Ir al inicio en inglés"
+        ]
+      ]
+    },
+    "/recursos/chatbot-senales-conversion-meta-google": {
+      "canonical": [
+        "https://codigofresco.com/recursos/chatbot-senales-conversion-meta-google"
+      ],
+      "alternates": [
+        [
+          "es",
+          "https://codigofresco.com/recursos/chatbot-senales-conversion-meta-google"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/recursos/chatbot-senales-conversion-meta-google"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en",
+          "Ir al inicio en inglés"
+        ],
+        [
+          "en",
+          "/en",
+          "Ir al inicio en inglés"
+        ]
+      ]
+    },
+    "/recursos/wordpress-shopify-o-desarrollo-a-medida": {
+      "canonical": [
+        "https://codigofresco.com/recursos/wordpress-shopify-o-desarrollo-a-medida"
+      ],
+      "alternates": [
+        [
+          "es",
+          "https://codigofresco.com/recursos/wordpress-shopify-o-desarrollo-a-medida"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/recursos/wordpress-shopify-o-desarrollo-a-medida"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en",
+          "Ir al inicio en inglés"
+        ],
+        [
+          "en",
+          "/en",
+          "Ir al inicio en inglés"
+        ]
+      ]
+    },
+    "/recursos/como-medir-roi-publicitario": {
+      "canonical": [
+        "https://codigofresco.com/recursos/como-medir-roi-publicitario"
+      ],
+      "alternates": [
+        [
+          "es",
+          "https://codigofresco.com/recursos/como-medir-roi-publicitario"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/recursos/como-medir-roi-publicitario"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en",
+          "Ir al inicio en inglés"
+        ],
+        [
+          "en",
+          "/en",
+          "Ir al inicio en inglés"
+        ]
+      ]
+    },
+    "/recursos/automatizar-leads-whatsapp-crm": {
+      "canonical": [
+        "https://codigofresco.com/recursos/automatizar-leads-whatsapp-crm"
+      ],
+      "alternates": [
+        [
+          "es",
+          "https://codigofresco.com/recursos/automatizar-leads-whatsapp-crm"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/recursos/automatizar-leads-whatsapp-crm"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en",
+          "Ir al inicio en inglés"
+        ],
+        [
+          "en",
+          "/en",
+          "Ir al inicio en inglés"
+        ]
+      ]
+    },
+    "/blog/la-gestacion-de-una-oportunidad": {
+      "canonical": [
+        "https://codigofresco.com/blog/la-gestacion-de-una-oportunidad"
+      ],
+      "alternates": [
+        [
+          "es",
+          "https://codigofresco.com/blog/la-gestacion-de-una-oportunidad"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/blog/la-gestacion-de-una-oportunidad"
+        ]
+      ],
+      "switches": [
+        [
+          "en",
+          "/en",
+          "Ver esta página en inglés"
+        ],
+        [
+          "en",
+          "/en",
+          "Ver esta página en inglés"
+        ]
+      ]
+    },
+    "/en": {
+      "canonical": [
+        "https://codigofresco.com/en"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en"
+        ],
+        [
+          "es",
+          "https://codigofresco.com"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/",
+          "Ver esta página en español"
+        ]
+      ]
+    },
+    "/en/services": {
+      "canonical": [
+        "https://codigofresco.com/en/services"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/servicios",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/servicios",
+          "Ver esta página en español"
+        ]
+      ]
+    },
+    "/en/cases": {
+      "canonical": [
+        "https://codigofresco.com/en/cases"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/cases"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/casos"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/casos"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/casos",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/casos",
+          "Ver esta página en español"
+        ]
+      ]
+    },
+    "/en/projects": {
+      "canonical": [
+        "https://codigofresco.com/en/projects"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/projects"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/proyectos"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/proyectos"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/proyectos",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/proyectos",
+          "Ver esta página en español"
+        ]
+      ]
+    },
+    "/en/about": {
+      "canonical": [
+        "https://codigofresco.com/en/about"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/about"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/nosotros"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/nosotros"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/nosotros",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/nosotros",
+          "Ver esta página en español"
+        ]
+      ]
+    },
+    "/en/contact": {
+      "canonical": [
+        "https://codigofresco.com/en/contact"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/contact"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/contacto"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/contacto"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/contacto",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/contacto",
+          "Ver esta página en español"
+        ]
+      ]
+    },
+    "/en/services/crm-implementation-sales-follow-up": {
+      "canonical": [
+        "https://codigofresco.com/en/services/crm-implementation-sales-follow-up"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/crm-implementation-sales-follow-up"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/implementacion-crm-seguimiento-comercial"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/implementacion-crm-seguimiento-comercial"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/servicios/implementacion-crm-seguimiento-comercial",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/servicios/implementacion-crm-seguimiento-comercial",
+          "Ver esta página en español"
+        ]
+      ]
+    },
+    "/en/services/marketing-sales-process-automation": {
+      "canonical": [
+        "https://codigofresco.com/en/services/marketing-sales-process-automation"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/marketing-sales-process-automation"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/automatizacion-marketing-procesos-comerciales"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/automatizacion-marketing-procesos-comerciales"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/servicios/automatizacion-marketing-procesos-comerciales",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/servicios/automatizacion-marketing-procesos-comerciales",
+          "Ver esta página en español"
+        ]
+      ]
+    },
+    "/en/services/ecommerce-erp-integration": {
+      "canonical": [
+        "https://codigofresco.com/en/services/ecommerce-erp-integration"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/ecommerce-erp-integration"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/integracion-ecommerce-erp"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/integracion-ecommerce-erp"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/servicios/integracion-ecommerce-erp",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/servicios/integracion-ecommerce-erp",
+          "Ver esta página en español"
+        ]
+      ]
+    },
+    "/en/services/dealership-workshop-systems": {
+      "canonical": [
+        "https://codigofresco.com/en/services/dealership-workshop-systems"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/dealership-workshop-systems"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/sistemas-concesionarios-talleres"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/sistemas-concesionarios-talleres"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/servicios/sistemas-concesionarios-talleres",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/servicios/sistemas-concesionarios-talleres",
+          "Ver esta página en español"
+        ]
+      ]
+    },
+    "/en/services/corporate-websites": {
+      "canonical": [
+        "https://codigofresco.com/en/services/corporate-websites"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/corporate-websites"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/paginas-web-corporativas"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/paginas-web-corporativas"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/servicios/paginas-web-corporativas",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/servicios/paginas-web-corporativas",
+          "Ver esta página en español"
+        ]
+      ]
+    },
+    "/en/services/e-commerce": {
+      "canonical": [
+        "https://codigofresco.com/en/services/e-commerce"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/e-commerce"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/e-commerce"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/e-commerce"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/servicios/e-commerce",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/servicios/e-commerce",
+          "Ver esta página en español"
+        ]
+      ]
+    },
+    "/en/services/wordpress-development": {
+      "canonical": [
+        "https://codigofresco.com/en/services/wordpress-development"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/wordpress-development"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/desarrollo-wordpress"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/desarrollo-wordpress"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/servicios/desarrollo-wordpress",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/servicios/desarrollo-wordpress",
+          "Ver esta página en español"
+        ]
+      ]
+    },
+    "/en/services/shopify-development": {
+      "canonical": [
+        "https://codigofresco.com/en/services/shopify-development"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/shopify-development"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/desarrollo-shopify"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/desarrollo-shopify"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/servicios/desarrollo-shopify",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/servicios/desarrollo-shopify",
+          "Ver esta página en español"
+        ]
+      ]
+    },
+    "/en/services/landing-pages": {
+      "canonical": [
+        "https://codigofresco.com/en/services/landing-pages"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/landing-pages"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/landing-pages"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/landing-pages"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/servicios/landing-pages",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/servicios/landing-pages",
+          "Ver esta página en español"
+        ]
+      ]
+    },
+    "/en/services/custom-software-development": {
+      "canonical": [
+        "https://codigofresco.com/en/services/custom-software-development"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/custom-software-development"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/desarrollo-de-software"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/desarrollo-de-software"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/servicios/desarrollo-de-software",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/servicios/desarrollo-de-software",
+          "Ver esta página en español"
+        ]
+      ]
+    },
+    "/en/services/seo-and-geo": {
+      "canonical": [
+        "https://codigofresco.com/en/services/seo-and-geo"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/seo-and-geo"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/seo-y-geo"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/seo-y-geo"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/servicios/seo-y-geo",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/servicios/seo-y-geo",
+          "Ver esta página en español"
+        ]
+      ]
+    },
+    "/en/services/ads-management": {
+      "canonical": [
+        "https://codigofresco.com/en/services/ads-management"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/ads-management"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/gestion-control-ads"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/gestion-control-ads"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/servicios/gestion-control-ads",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/servicios/gestion-control-ads",
+          "Ver esta página en español"
+        ]
+      ]
+    },
+    "/en/services/intelligent-admin-dashboard": {
+      "canonical": [
+        "https://codigofresco.com/en/services/intelligent-admin-dashboard"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/intelligent-admin-dashboard"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/panel-monitor-administrativo-inteligente"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/panel-monitor-administrativo-inteligente"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/servicios/panel-monitor-administrativo-inteligente",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/servicios/panel-monitor-administrativo-inteligente",
+          "Ver esta página en español"
+        ]
+      ]
+    },
+    "/en/services/ai-chatbot-whatsapp-social": {
+      "canonical": [
+        "https://codigofresco.com/en/services/ai-chatbot-whatsapp-social"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/ai-chatbot-whatsapp-social"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/chatbot-whatsapp-redes-sociales-ia"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/chatbot-whatsapp-redes-sociales-ia"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/servicios/chatbot-whatsapp-redes-sociales-ia",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/servicios/chatbot-whatsapp-redes-sociales-ia",
+          "Ver esta página en español"
+        ]
+      ]
+    },
+    "/en/services/lead-management": {
+      "canonical": [
+        "https://codigofresco.com/en/services/lead-management"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/lead-management"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/control-gestion-atencion-leads"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/control-gestion-atencion-leads"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/servicios/control-gestion-atencion-leads",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/servicios/control-gestion-atencion-leads",
+          "Ver esta página en español"
+        ]
+      ]
+    },
+    "/en/services/automated-social-replies": {
+      "canonical": [
+        "https://codigofresco.com/en/services/automated-social-replies"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/automated-social-replies"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/respuestas-automatizadas-comentarios-redes-sociales"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/respuestas-automatizadas-comentarios-redes-sociales"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/servicios/respuestas-automatizadas-comentarios-redes-sociales",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/servicios/respuestas-automatizadas-comentarios-redes-sociales",
+          "Ver esta página en español"
+        ]
+      ]
+    },
+    "/en/services/content-audit": {
+      "canonical": [
+        "https://codigofresco.com/en/services/content-audit"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/content-audit"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/evaluacion-contenido-empresa"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/evaluacion-contenido-empresa"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/servicios/evaluacion-contenido-empresa",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/servicios/evaluacion-contenido-empresa",
+          "Ver esta página en español"
+        ]
+      ]
+    },
+    "/en/services/video-production": {
+      "canonical": [
+        "https://codigofresco.com/en/services/video-production"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/video-production"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/creacion-edicion-videos"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/creacion-edicion-videos"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/servicios/creacion-edicion-videos",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/servicios/creacion-edicion-videos",
+          "Ver esta página en español"
+        ]
+      ]
+    },
+    "/en/services/social-media-audit": {
+      "canonical": [
+        "https://codigofresco.com/en/services/social-media-audit"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/social-media-audit"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/evaluacion-redes-sociales-estrategia-digital-publicidad"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/evaluacion-redes-sociales-estrategia-digital-publicidad"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/servicios/evaluacion-redes-sociales-estrategia-digital-publicidad",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/servicios/evaluacion-redes-sociales-estrategia-digital-publicidad",
+          "Ver esta página en español"
+        ]
+      ]
+    },
+    "/en/services/ad-spend-audit": {
+      "canonical": [
+        "https://codigofresco.com/en/services/ad-spend-audit"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/ad-spend-audit"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/evaluacion-inversion-ads"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/evaluacion-inversion-ads"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/servicios/evaluacion-inversion-ads",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/servicios/evaluacion-inversion-ads",
+          "Ver esta página en español"
+        ]
+      ]
+    },
+    "/en/services/advertising-roi": {
+      "canonical": [
+        "https://codigofresco.com/en/services/advertising-roi"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/advertising-roi"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/calculo-roi-publicitario"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/calculo-roi-publicitario"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/servicios/calculo-roi-publicitario",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/servicios/calculo-roi-publicitario",
+          "Ver esta página en español"
+        ]
+      ]
+    },
+    "/en/services/social-publishing-automation": {
+      "canonical": [
+        "https://codigofresco.com/en/services/social-publishing-automation"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/services/social-publishing-automation"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/servicios/software-automatizado-publicaciones-redes-sociales"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/servicios/software-automatizado-publicaciones-redes-sociales"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/servicios/software-automatizado-publicaciones-redes-sociales",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/servicios/software-automatizado-publicaciones-redes-sociales",
+          "Ver esta página en español"
+        ]
+      ]
+    },
+    "/en/cases/dynamic-inventory-marketing-remarketing": {
+      "canonical": [
+        "https://codigofresco.com/en/cases/dynamic-inventory-marketing-remarketing"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/cases/dynamic-inventory-marketing-remarketing"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/casos/marketing-dinamico-inventario-remarketing"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/casos/marketing-dinamico-inventario-remarketing"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/casos/marketing-dinamico-inventario-remarketing",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/casos/marketing-dinamico-inventario-remarketing",
+          "Ver esta página en español"
+        ]
+      ]
+    },
+    "/en/cases/vehicle-financing-chatform": {
+      "canonical": [
+        "https://codigofresco.com/en/cases/vehicle-financing-chatform"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/cases/vehicle-financing-chatform"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/casos/chatform-financiamiento-vehiculos"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/casos/chatform-financiamiento-vehiculos"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/casos/chatform-financiamiento-vehiculos",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/casos/chatform-financiamiento-vehiculos",
+          "Ver esta página en español"
+        ]
+      ]
+    },
+    "/en/cases/segmented-email-marketing": {
+      "canonical": [
+        "https://codigofresco.com/en/cases/segmented-email-marketing"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/cases/segmented-email-marketing"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/casos/email-marketing-envios-segmentados"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/casos/email-marketing-envios-segmentados"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/casos/email-marketing-envios-segmentados",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/casos/email-marketing-envios-segmentados",
+          "Ver esta página en español"
+        ]
+      ]
+    },
+    "/en/cases/data-driven-content-scripts": {
+      "canonical": [
+        "https://codigofresco.com/en/cases/data-driven-content-scripts"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/cases/data-driven-content-scripts"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/casos/guiones-contenido-basado-en-metricas"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/casos/guiones-contenido-basado-en-metricas"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/casos/guiones-contenido-basado-en-metricas",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/casos/guiones-contenido-basado-en-metricas",
+          "Ver esta página en español"
+        ]
+      ]
+    },
+    "/en/cases/lead-sales-monitoring-dashboards": {
+      "canonical": [
+        "https://codigofresco.com/en/cases/lead-sales-monitoring-dashboards"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/cases/lead-sales-monitoring-dashboards"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/casos/paneles-monitoreo-leads-ventas"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/casos/paneles-monitoreo-leads-ventas"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/casos/paneles-monitoreo-leads-ventas",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/casos/paneles-monitoreo-leads-ventas",
+          "Ver esta página en español"
+        ]
+      ]
+    },
+    "/en/cases/automated-email-reporting": {
+      "canonical": [
+        "https://codigofresco.com/en/cases/automated-email-reporting"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/cases/automated-email-reporting"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/casos/reportes-automatizados-por-correo"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/casos/reportes-automatizados-por-correo"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/casos/reportes-automatizados-por-correo",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/casos/reportes-automatizados-por-correo",
+          "Ver esta página en español"
+        ]
+      ]
+    },
+    "/en/cases/saint-erp-ecommerce-integration": {
+      "canonical": [
+        "https://codigofresco.com/en/cases/saint-erp-ecommerce-integration"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/cases/saint-erp-ecommerce-integration"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/casos/integracion-erp-saint-ecommerce-venezuela"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/casos/integracion-erp-saint-ecommerce-venezuela"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/casos/integracion-erp-saint-ecommerce-venezuela",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/casos/integracion-erp-saint-ecommerce-venezuela",
+          "Ver esta página en español"
+        ]
+      ]
+    },
+    "/en/cases/zodesk-full-funnel-ecosystem": {
+      "canonical": [
+        "https://codigofresco.com/en/cases/zodesk-full-funnel-ecosystem"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/cases/zodesk-full-funnel-ecosystem"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/casos/zodesk-ecosistema-full-funnel"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/casos/zodesk-ecosistema-full-funnel"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/casos/zodesk-ecosistema-full-funnel",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/casos/zodesk-ecosistema-full-funnel",
+          "Ver esta página en español"
+        ]
+      ]
+    },
+    "/en/cases/corporate-wordpress-site": {
+      "canonical": [
+        "https://codigofresco.com/en/cases/corporate-wordpress-site"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/cases/corporate-wordpress-site"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/casos/baretec-wordpress-corporativo"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/casos/baretec-wordpress-corporativo"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/casos/baretec-wordpress-corporativo",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/casos/baretec-wordpress-corporativo",
+          "Ver esta página en español"
+        ]
+      ]
+    },
+    "/en/cases/educational-ecommerce": {
+      "canonical": [
+        "https://codigofresco.com/en/cases/educational-ecommerce"
+      ],
+      "alternates": [
+        [
+          "en",
+          "https://codigofresco.com/en/cases/educational-ecommerce"
+        ],
+        [
+          "es",
+          "https://codigofresco.com/casos/mili-molo-ecommerce-educativo"
+        ],
+        [
+          "x-default",
+          "https://codigofresco.com/casos/mili-molo-ecommerce-educativo"
+        ]
+      ],
+      "switches": [
+        [
+          "es",
+          "/casos/mili-molo-ecommerce-educativo",
+          "Ver esta página en español"
+        ],
+        [
+          "es",
+          "/casos/mili-molo-ecommerce-educativo",
+          "Ver esta página en español"
+        ]
+      ]
+    }
+  },
+  "bundles": [
+    {
+      "url": "/_next/static/immutable/chunks/03axpy6xmv53g.js",
+      "bytes": 29010,
+      "gzip_bytes": 9897,
+      "editorial": false
+    },
+    {
+      "url": "/_next/static/immutable/chunks/08xvgl1k7kka-.js",
+      "bytes": 23310,
+      "gzip_bytes": 9035,
+      "editorial": false
+    },
+    {
+      "url": "/_next/static/immutable/chunks/0ozuy_y5scjcx.js",
+      "bytes": 169465,
+      "gzip_bytes": 46373,
+      "editorial": false
+    },
+    {
+      "url": "/_next/static/immutable/chunks/159toa1uph1kc.js",
+      "bytes": 228580,
+      "gzip_bytes": 71639,
+      "editorial": false
+    },
+    {
+      "url": "/_next/static/immutable/chunks/1crke30pw27f8.js",
+      "bytes": 79699,
+      "gzip_bytes": 25429,
+      "editorial": false
+    },
+    {
+      "url": "/_next/static/immutable/chunks/1vkbvs5cv4r1l.js",
+      "bytes": 29127,
+      "gzip_bytes": 7636,
+      "editorial": false
+    },
+    {
+      "url": "/_next/static/immutable/chunks/2j4zeuj-eal-8.js",
+      "bytes": 6559,
+      "gzip_bytes": 2340,
+      "editorial": false
+    },
+    {
+      "url": "/_next/static/immutable/chunks/3l-9kz_6gsa5r.js",
+      "bytes": 107835,
+      "gzip_bytes": 35583,
+      "editorial": true
+    },
+    {
+      "url": "/_next/static/immutable/chunks/3sav3yefleyvp.js",
+      "bytes": 13994,
+      "gzip_bytes": 3525,
+      "editorial": false
+    },
+    {
+      "url": "/_next/static/immutable/chunks/turbopack-3h_ctkfaeun7f.js",
+      "bytes": 11199,
+      "gzip_bytes": 4355,
+      "editorial": false
+    }
+  ],
+  "script_bytes": 698778,
+  "script_gzip_bytes": 215812
+}

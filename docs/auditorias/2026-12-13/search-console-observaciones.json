@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-13",
+  "property": "sc-domain:codigofresco.com",
+  "new_domain": {
+    "verified": false,
+    "observation": "Propiedad bajo Sin verificar; al seleccionarla se abre Verificar propiedad del dominio mediante registro DNS.",
+    "indexing_data_available": false
+  },
+  "old_domain": {
+    "property": "sc-domain:dukecrea.com",
+    "verified": true,
+    "indexed": 0,
+    "not_indexed": 58,
+    "performance_window": "2026-09-12/2026-12-11",
+    "clicks": 2,
+    "impressions": 327,
+    "ctr_percent": 0.6,
+    "average_position": 48.1,
+    "address_change_screen": "Formulario inicial; nuevo sitio sin seleccionar; VALIDAR E INFORMAR deshabilitado. No se observa una migración activa en esta vista."
+  },
+  "mutations_performed": []
+}

@@ -1,0 +1,510 @@
+{
+  "pages": [
+    {
+      "path": "/",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/servicios",
+      "status": 200,
+      "date": "2026-11-27"
+    },
+    {
+      "path": "/casos",
+      "status": 200,
+      "date": "2026-11-27"
+    },
+    {
+      "path": "/proyectos",
+      "status": 200,
+      "date": "2026-11-27"
+    },
+    {
+      "path": "/recursos",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/blog",
+      "status": 200,
+      "date": "2026-11-27"
+    },
+    {
+      "path": "/nosotros",
+      "status": 200,
+      "date": "2026-11-27"
+    },
+    {
+      "path": "/contacto",
+      "status": 200,
+      "date": "2026-11-27"
+    },
+    {
+      "path": "/venezuela",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/venezuela/pagina-web",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/venezuela/chatbot-whatsapp",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/soluciones/dev",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/soluciones/automation",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/soluciones/marketing",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/industrias/concesionarios-de-autos",
+      "status": 200,
+      "date": "2026-11-27"
+    },
+    {
+      "path": "/industrias/tiendas-multi-pais",
+      "status": 200,
+      "date": "2026-11-27"
+    },
+    {
+      "path": "/servicios/implementacion-crm-seguimiento-comercial",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/servicios/automatizacion-marketing-procesos-comerciales",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/servicios/integracion-ecommerce-erp",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/servicios/sistemas-concesionarios-talleres",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/servicios/paginas-web-corporativas",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/servicios/e-commerce",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/servicios/desarrollo-wordpress",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/servicios/desarrollo-shopify",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/servicios/landing-pages",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/servicios/desarrollo-de-software",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/servicios/seo-y-geo",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/servicios/gestion-control-ads",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/servicios/panel-monitor-administrativo-inteligente",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/servicios/chatbot-whatsapp-redes-sociales-ia",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/servicios/control-gestion-atencion-leads",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/servicios/respuestas-automatizadas-comentarios-redes-sociales",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/servicios/evaluacion-contenido-empresa",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/servicios/creacion-edicion-videos",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/servicios/evaluacion-redes-sociales-estrategia-digital-publicidad",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/servicios/evaluacion-inversion-ads",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/servicios/calculo-roi-publicitario",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/servicios/software-automatizado-publicaciones-redes-sociales",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/casos/marketing-dinamico-inventario-remarketing",
+      "status": 200,
+      "date": "2026-11-15"
+    },
+    {
+      "path": "/casos/chatform-financiamiento-vehiculos",
+      "status": 200,
+      "date": "2026-11-15"
+    },
+    {
+      "path": "/casos/email-marketing-envios-segmentados",
+      "status": 200,
+      "date": "2026-11-15"
+    },
+    {
+      "path": "/casos/guiones-contenido-basado-en-metricas",
+      "status": 200,
+      "date": "2026-11-15"
+    },
+    {
+      "path": "/casos/paneles-monitoreo-leads-ventas",
+      "status": 200,
+      "date": "2026-11-15"
+    },
+    {
+      "path": "/casos/reportes-automatizados-por-correo",
+      "status": 200,
+      "date": "2026-11-15"
+    },
+    {
+      "path": "/casos/integracion-erp-saint-ecommerce-venezuela",
+      "status": 200,
+      "date": "2026-11-15"
+    },
+    {
+      "path": "/casos/zodesk-ecosistema-full-funnel",
+      "status": 200,
+      "date": "2026-11-15"
+    },
+    {
+      "path": "/casos/baretec-wordpress-corporativo",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/casos/mili-molo-ecommerce-educativo",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/recursos/cuanto-cuesta-chatbot-multicanal-venezuela",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/recursos/chatbot-senales-conversion-meta-google",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/recursos/wordpress-shopify-o-desarrollo-a-medida",
+      "status": 200,
+      "date": "2026-11-15"
+    },
+    {
+      "path": "/recursos/como-medir-roi-publicitario",
+      "status": 200,
+      "date": "2026-11-15"
+    },
+    {
+      "path": "/recursos/automatizar-leads-whatsapp-crm",
+      "status": 200,
+      "date": "2026-11-15"
+    },
+    {
+      "path": "/blog/la-gestacion-de-una-oportunidad",
+      "status": 200,
+      "date": "2026-11-14"
+    },
+    {
+      "path": "/en",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/en/services",
+      "status": 200,
+      "date": "2026-11-27"
+    },
+    {
+      "path": "/en/cases",
+      "status": 200,
+      "date": "2026-11-27"
+    },
+    {
+      "path": "/en/projects",
+      "status": 200,
+      "date": "2026-11-27"
+    },
+    {
+      "path": "/en/about",
+      "status": 200,
+      "date": "2026-11-27"
+    },
+    {
+      "path": "/en/contact",
+      "status": 200,
+      "date": "2026-11-27"
+    },
+    {
+      "path": "/en/services/crm-implementation-sales-follow-up",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/en/services/marketing-sales-process-automation",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/en/services/ecommerce-erp-integration",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/en/services/dealership-workshop-systems",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/en/services/corporate-websites",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/en/services/e-commerce",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/en/services/wordpress-development",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/en/services/shopify-development",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/en/services/landing-pages",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/en/services/custom-software-development",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/en/services/seo-and-geo",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/en/services/ads-management",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/en/services/intelligent-admin-dashboard",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/en/services/ai-chatbot-whatsapp-social",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/en/services/lead-management",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/en/services/automated-social-replies",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/en/services/content-audit",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/en/services/video-production",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/en/services/social-media-audit",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/en/services/ad-spend-audit",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/en/services/advertising-roi",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/en/services/social-publishing-automation",
+      "status": 200,
+      "date": "2026-12-13"
+    },
+    {
+      "path": "/en/cases/dynamic-inventory-marketing-remarketing",
+      "status": 200,
+      "date": "2026-11-15"
+    },
+    {
+      "path": "/en/cases/vehicle-financing-chatform",
+      "status": 200,
+      "date": "2026-11-15"
+    },
+    {
+      "path": "/en/cases/segmented-email-marketing",
+      "status": 200,
+      "date": "2026-11-15"
+    },
+    {
+      "path": "/en/cases/data-driven-content-scripts",
+      "status": 200,
+      "date": "2026-11-15"
+    },
+    {
+      "path": "/en/cases/lead-sales-monitoring-dashboards",
+      "status": 200,
+      "date": "2026-11-15"
+    },
+    {
+      "path": "/en/cases/automated-email-reporting",
+      "status": 200,
+      "date": "2026-11-15"
+    },
+    {
+      "path": "/en/cases/saint-erp-ecommerce-integration",
+      "status": 200,
+      "date": "2026-11-15"
+    },
+    {
+      "path": "/en/cases/zodesk-full-funnel-ecosystem",
+      "status": 200,
+      "date": "2026-11-15"
+    },
+    {
+      "path": "/en/cases/corporate-wordpress-site",
+      "status": 200,
+      "date": "2026-11-27"
+    },
+    {
+      "path": "/en/cases/educational-ecommerce",
+      "status": 200,
+      "date": "2026-11-27"
+    }
+  ],
+  "assets": [
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "contentType": "text/plain; charset=utf-8"
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200,
+      "contentType": "application/xml; charset=utf-8"
+    },
+    {
+      "path": "/llms.txt",
+      "status": 200,
+      "contentType": "text/plain; charset=utf-8"
+    },
+    {
+      "path": "/llms-full.txt",
+      "status": 200,
+      "contentType": "text/plain; charset=utf-8"
+    },
+    {
+      "path": "/manifest.webmanifest",
+      "status": 200,
+      "contentType": "application/manifest+json; charset=utf-8"
+    },
+    {
+      "path": "/favicon.ico",
+      "status": 200,
+      "contentType": "image/vnd.microsoft.icon"
+    },
+    {
+      "path": "/apple-icon.png",
+      "status": 200,
+      "contentType": "image/png"
+    },
+    {
+      "path": "/logo-codigofresco.png",
+      "status": 200,
+      "contentType": "image/png"
+    }
+  ],
+  "jsonLdBlocks": 184,
+  "articles": 26,
+  "caseImages": 20,
+  "entityIds": 190
+}

@@ -1,0 +1,5 @@
+
+> codigofresco-web@0.1.0 audit:seo
+> node scripts/audit-public-pages.mjs
+
+SEO técnico local: 92 URL indexables verificadas sin fallos.

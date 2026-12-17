@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="es" class="oscura">
+<head>
+<meta charset="UTF-8">
+<title>Código Fresco · Presentación comercial</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  @page { size: 1280px 720px; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+  /* Versión A: corporativa clara */
+  .clara {
+    --bg: #ffffff; --panel: #f4f6f2; --panel2: #e9ede6; --ink: #0f1a13; --muted: #5a675f;
+    --line: #dfe5dd; --accent: #3f6212; --lime: #a3e635; --on-lime: #0f1a13;
+    --dark: #0f1a13; --on-dark: #ffffff; --on-dark-muted: #b4beb6; --wm: .16;
+  }
+  /* Versión B: ejecutiva oscura */
+  .oscura {
+    --bg: #0a0e0c; --panel: #131915; --panel2: #1c241f; --ink: #eef2ee; --muted: #97a39b;
+    --line: #27312b; --accent: #a3e635; --lime: #a3e635; --on-lime: #0a0e0c;
+    --dark: #a3e635; --on-dark: #0a0e0c; --on-dark-muted: #2c3b15; --wm: .13;
+  }
+
+  body { font-family: Inter, "Helvetica Neue", Arial, sans-serif; font-size: 15px; line-height: 1.45; color: var(--ink); background: var(--bg); }
+  a { color: inherit; text-decoration: none; }
+  b, strong { font-weight: 700; }
+
+  .s { width: 1280px; height: 720px; padding: 30px 56px 28px; position: relative; overflow: hidden; background: var(--bg); break-after: page; display: flex; flex-direction: column; }
+  .s:last-child { break-after: auto; }
+  /* La mascota original, al fondo y muy tenue, con el código de los lentes visible. */
+  .s::after { content: ""; position: absolute; right: -46px; bottom: -64px; width: 330px; height: 316px; background: url(assets/marca-mascota.png) center / contain no-repeat; opacity: var(--wm); z-index: 0; pointer-events: none; -webkit-mask-image: radial-gradient(circle, #000 1.15px, transparent 1.5px); -webkit-mask-size: 6px 6px; mask-image: radial-gradient(circle, #000 1.15px, transparent 1.5px); mask-size: 6px 6px; }
+  .s > :not(.band) { position: relative; z-index: 1; }
+
+  /* Línea de etapas */
+  .steps { display: flex; align-items: center; gap: 14px; margin-bottom: 26px; }
+  .steps .brand { display: flex; align-items: center; gap: 8px; font-weight: 800; font-size: 13px; margin-right: 10px; white-space: nowrap; }
+  .steps .brand img { width: 22px; height: 22px; }
+  .steps ol { list-style: none; display: flex; flex: 1; gap: 6px; position: relative; }
+  /* La mascota camina por la línea de etapas: avanza un paso en cada lámina. */
+  .steps .walker { position: absolute; bottom: calc(100% - 1px); height: 25px; width: auto; margin-left: -9px; transform-origin: 50% 100%; }
+  .steps .walker.a { transform: rotate(-6deg); }
+  .steps .walker.b { transform: rotate(5deg) translateY(-2px); }
+  .steps li { flex: 1; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding-top: 8px; border-top: 3px solid var(--line); white-space: nowrap; }
+  .steps li.done { border-color: var(--lime); }
+  .steps li.on { border-color: var(--lime); color: var(--ink); }
+  .steps li.on::before { content: "● "; color: var(--accent); }
+  .steps .pg { font-size: 11px; color: var(--muted); font-weight: 600; margin-left: 6px; }
+
+  .eyebrow { font-size: 11.5px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin-bottom: 8px; }
+  h1 { font-size: 62px; line-height: 1.03; letter-spacing: -.03em; font-weight: 800; }
+  h2 { font-size: 44px; line-height: 1.08; letter-spacing: -.025em; font-weight: 800; }
+  h3 { font-size: 19px; font-weight: 700; letter-spacing: -.005em; line-height: 1.25; }
+  .lead { font-size: 20px; color: var(--muted); margin-top: 10px; max-width: 820px; }
+  .small { font-size: 12px; color: var(--muted); }
+  em { font-style: normal; color: var(--accent); }
+  .oscura em { color: var(--lime); }
+  .mt { margin-top: 18px; } .mt2 { margin-top: 26px; } .grow { flex: 1; }
+
+  .g2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .g3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .g4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 22px 22px 20px; }
+  .card p { font-size: 15.5px; color: var(--muted); margin-top: 6px; line-height: 1.4; }
+  .num { font-size: 13px; font-weight: 800; letter-spacing: .1em; color: var(--accent); margin-bottom: 10px; }
+
+  .ic { display: flex; gap: 6px; margin-bottom: 12px; }
+  .ic span { width: 46px; height: 46px; border-radius: 12px; background: #fff; border: 1px solid #dfe5dd; display: flex; align-items: center; justify-content: center; }
+  .ic svg { width: 26px; height: 26px; }
+  .fill { flex: 1; margin-bottom: 18px; }
+  .fill ~ .grow { display: none; }
+  .pain .num { font-size: 40px; letter-spacing: -.02em; line-height: 1; margin-bottom: 22px; }
+  .pain h3 { font-size: 23px; } .pain p { font-size: 16.5px; margin-top: 10px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 7px; align-items: center; }
+  .chip { display: inline-flex; align-items: center; gap: 6px; background: #fff; color: #0f1a13; border: 1px solid #dfe5dd; border-radius: 20px; padding: 6px 13px 6px 10px; font-size: 13px; font-weight: 600; }
+  .chip svg { width: 15px; height: 15px; }
+
+  .shot { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: #0d1110; }
+  .shot .bar { height: 22px; background: var(--panel2); display: flex; align-items: center; gap: 5px; padding: 0 10px; font-size: 10px; color: var(--muted); }
+  .shot .bar s { width: 7px; height: 7px; border-radius: 50%; background: var(--muted); opacity: .45; }
+  .shot .bar span { margin-left: 6px; }
+  .shot img { display: block; width: 100%; }
+
+  .big { font-size: 58px; font-weight: 800; letter-spacing: -.03em; line-height: 1; }
+  .stat { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 24px 22px; border-top: 4px solid var(--lime); }
+  .stat span { display: block; font-size: 15px; color: var(--muted); margin-top: 8px; line-height: 1.35; }
+
+  /* Portada y cierre */
+  .cover { padding: 0; }
+  .cover .band { position: absolute; left: 0; top: 0; bottom: 0; width: 26px; background: var(--lime); }
+  .cover .in { padding: 60px 70px 50px 96px; display: flex; flex-direction: column; height: 100%; position: relative; z-index: 1; }
+  .cover .logo { display: flex; align-items: center; gap: 14px; font-size: 22px; font-weight: 800; }
+  .cover .logo img { width: 44px; height: 44px; }
+  .cover h1 { margin-top: 110px; max-width: 900px; }
+  .cover .lead { font-size: 21px; max-width: 760px; margin-top: 20px; }
+  .cover .meta { margin-top: auto; display: flex; gap: 60px; border-top: 1px solid var(--line); padding-top: 18px; font-size: 14px; }
+  .cover .meta small { display: block; font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; font-weight: 700; }
+  .s.cover::after { right: -30px; top: 70px; bottom: auto; width: 560px; height: 536px; opacity: calc(var(--wm) * 1.25); }
+
+  /* Escalera de digitalización */
+  .ladder { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; align-items: end; }
+  .ladder div { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; display: flex; flex-direction: column; justify-content: flex-end; }
+  .ladder div:nth-child(1) { height: 150px; } .ladder div:nth-child(2) { height: 215px; }
+  .ladder div:nth-child(3) { height: 280px; } .ladder div:nth-child(4) { height: 345px; background: var(--lime); color: var(--on-lime); border-color: var(--lime); }
+  .ladder small { font-size: 11px; font-weight: 800; letter-spacing: .1em; color: var(--accent); }
+  .ladder div:nth-child(4) small, .ladder div:nth-child(4) p { color: var(--on-lime); }
+  .ladder h3 { font-size: 21px; }
+  .ladder p { font-size: 14px; color: var(--muted); margin-top: 4px; line-height: 1.35; }
+
+  .flow { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; }
+  .flow div { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 11px 13px; font-size: 14px; font-weight: 700; }
+  .flow small { display: block; font-size: 10px; font-weight: 800; color: var(--accent); letter-spacing: .1em; }
+  .list { list-style: none; display: grid; gap: 9px; }
+  .list li { display: flex; gap: 10px; font-size: 16.5px; line-height: 1.35; }
+  .list li::before { content: "✓"; flex: none; width: 22px; height: 22px; border-radius: 50%; background: var(--lime); color: var(--on-lime); font-size: 12px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+  .list b { font-weight: 700; }
+
+  /* Conversación de WhatsApp */
+  .wa { width: 330px; border-radius: 22px; overflow: hidden; border: 1px solid var(--line); background: #efe7dd; flex: none; }
+  .wa .hd { background: #075E54; color: #fff; padding: 11px 14px; display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 14px; }
+  .wa .hd i { width: 30px; height: 30px; border-radius: 50%; background: #25D366; display: flex; align-items: center; justify-content: center; }
+  .wa .hd svg { width: 17px; height: 17px; }
+  .wa .hd small { display: block; font-weight: 400; font-size: 11px; opacity: .85; }
+  .wa .bd { padding: 12px 12px 14px; display: flex; flex-direction: column; gap: 7px; }
+  .wa .m { max-width: 84%; padding: 7px 10px; border-radius: 10px; font-size: 12.5px; line-height: 1.35; color: #111b21; background: #fff; align-self: flex-start; box-shadow: 0 1px 0 rgba(0,0,0,.08); }
+  .wa .m.me { background: #d9fdd3; align-self: flex-end; }
+  .wa .m small { display: block; text-align: right; font-size: 9.5px; color: #667781; margin-top: 2px; }
+  .ficha { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; font-size: 13px; }
+  .ficha h3 { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
+  .ficha dl { display: grid; grid-template-columns: auto 1fr; gap: 5px 14px; }
+  .ficha dt { color: var(--muted); } .ficha dd { font-weight: 600; }
+  .tag { display: inline-block; background: var(--lime); color: var(--on-lime); border-radius: 20px; padding: 1px 10px; font-size: 11.5px; font-weight: 800; }
+
+  .proj h3 { margin-top: 12px; display: flex; align-items: center; gap: 10px; }
+  .proj .lg { background: #fff; border: 1px solid #dfe5dd; border-radius: 8px; height: 34px; width: 92px; display: flex; align-items: center; justify-content: center; padding: 5px 8px; flex: none; }
+  .proj .lg img { max-width: 100%; max-height: 24px; }
+  .proj p { font-size: 14.5px; color: var(--muted); margin-top: 6px; line-height: 1.4; }
+  .proj .list { margin-top: 12px; gap: 6px; } .proj .list li { font-size: 13.5px; }
+
+  table { width: 100%; border-collapse: collapse; }
+  th { text-align: left; font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); font-weight: 700; padding: 0 12px 8px; border-bottom: 2px solid var(--ink); }
+  td { padding: 11px 12px; border-bottom: 1px solid var(--line); font-size: 16.5px; vertical-align: middle; }
+  td:first-child { font-weight: 700; }
+  td small { display: block; font-weight: 400; font-size: 13px; color: var(--muted); }
+  td.p { font-weight: 800; font-size: 20px; white-space: nowrap; color: var(--accent); }
+  .oscura td.p { color: var(--lime); }
+  td.t { white-space: nowrap; color: var(--muted); font-weight: 600; }
+
+  .gantt .r { display: grid; grid-template-columns: 290px repeat(10, 1fr); align-items: center; padding: 9px 0; border-bottom: 1px solid var(--line); }
+  .gantt .r.hd { padding: 0 0 6px; border-bottom: 2px solid var(--ink); }
+  .gantt .h { font-size: 10.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding-left: 4px; }
+  .gantt .l { font-size: 16.5px; font-weight: 700; line-height: 1.2; }
+  .gantt .l span { display: block; font-size: 12.5px; font-weight: 400; color: var(--muted); }
+  .gantt .b { height: 30px; border-radius: 6px; background: var(--lime); color: var(--on-lime); font-size: 11.5px; font-weight: 800; display: flex; align-items: center; padding-left: 9px; white-space: nowrap; overflow: hidden; margin: 0 2px; }
+  .gantt .b.alt { background: var(--panel2); color: var(--ink); border: 1px solid var(--line); }
+
+  .cta { background: var(--dark); color: var(--on-dark); border-radius: 20px; padding: 34px 40px; display: flex; justify-content: space-between; align-items: center; gap: 30px; }
+  .cta p { font-size: 17px; margin-top: 8px; color: var(--on-dark-muted); }
+  .cta .btn { display: inline-flex; align-items: center; gap: 10px; background: #25D366; color: #06240f; font-weight: 800; font-size: 20px; padding: 12px 22px; border-radius: 40px; margin-top: 18px; }
+  .cta .btn svg { width: 24px; height: 24px; }
+  .cta .qr { background: #fff; border-radius: 14px; padding: 9px; width: 170px; height: 170px; flex: none; }
+  .cta .qr img { width: 100%; height: 100%; display: block; }
+  .note { font-size: 12.5px; color: var(--muted); margin-top: 10px; }
+</style>
+</head>
+<body><svg width="0" height="0" style="position:absolute"><defs><linearGradient id="ig" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FEDA75"/><stop offset=".3" stop-color="#FA7E1E"/><stop offset=".55" stop-color="#D62976"/><stop offset=".8" stop-color="#962FBF"/><stop offset="1" stop-color="#4F5BD5"/></linearGradient></defs></svg>
+
+<!-- 1. Portada -->
+<section class="s cover">
+  <div class="band"></div>
+  <div class="in">
+    <div class="logo"><img src="assets/marca-chicle.png" alt=""> Código Fresco</div>
+    <h1>Primero entendemos su negocio. Después lo <em>digitalizamos</em>.</h1>
+    <p class="lead">Página web, CRM y ERP a medida, chatbots de WhatsApp, campañas y automatización en un solo equipo.</p>
+    <div class="meta">
+      <div><small>Documento</small><b>Presentación comercial · Venezuela</b></div>
+      <div><small>Fecha</small><b>Noviembre de 2026</b></div>
+      <div><small>WhatsApp</small><b><a href="https://wa.me/50763006579?text=Hola%20C%C3%B3digo%20Fresco%2C%20vi%20su%20portafolio%20y%20quiero%20conversar%20sobre%20un%20proyecto.">+507 6300-6579</a></b></div>
+      <div><small>Web</small><b>codigofresco.com</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. El dolor -->
+<section class="s">
+  <div class="steps"><div class="brand"><img src="assets/marca-chicle.png" alt="">Código Fresco</div><ol><li class="on">Entender</li><li class="">Diagnóstico</li><li class="">Solución</li><li class="">Resultados</li><li class="">Inversión</li><li class="">Siguiente paso</li><img class="walker b" src="assets/marca-caminante.png" alt="" style="left:1.0%"></ol><div class="pg">2 / 12</div></div>
+  <div class="eyebrow">El punto de partida</div>
+  <h2>¿Le suena familiar?</h2>
+  <p class="lead">Así se ve una empresa de servicios que creció más rápido que sus herramientas.</p>
+  <div class="g4 mt2 fill pain">
+    <div class="card"><div class="num">01</div><h3>Cuotas que nadie cobró</h3><p>Los pagos recurrentes dependen de la memoria de una persona.</p></div>
+    <div class="card"><div class="num">02</div><h3>WhatsApp sin responder</h3><p>El cliente escribe de noche y en la mañana ya contrató a otro.</p></div>
+    <div class="card"><div class="num">03</div><h3>Inventario y gastos en Excel</h3><p>Nadie sabe cuánto dejó realmente cada instalación.</p></div>
+    <div class="card"><div class="num">04</div><h3>Publicidad a ciegas</h3><p>Se invierte en anuncios sin saber cuál trae clientes.</p></div>
+  </div>
+  <div class="grow"></div>
+  <div class="card" style="display:flex;justify-content:space-between;align-items:center;gap:24px">
+    <div><h3 style="font-size:20px">Cada uno de estos problemas tiene una solución que ya construimos para otra empresa.</h3></div>
+    <div class="chips" style="flex:none">
+      <span class="chip">Champion Motors</span><span class="chip">Camsmark</span><span class="chip">BARETEC Panamá</span><span class="chip">Mili &amp; Molo</span>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Diagnóstico -->
+<section class="s">
+  <div class="steps"><div class="brand"><img src="assets/marca-chicle.png" alt="">Código Fresco</div><ol><li class="done">Entender</li><li class="on">Diagnóstico</li><li class="">Solución</li><li class="">Resultados</li><li class="">Inversión</li><li class="">Siguiente paso</li><img class="walker a" src="assets/marca-caminante.png" alt="" style="left:10.7%"></ol><div class="pg">3 / 12</div></div>
+  <div class="eyebrow">Diagnóstico</div>
+  <h2>¿Qué tan digitalizada está su empresa?</h2>
+  <p class="lead">Antes de proponer nada, ubicamos en qué nivel está hoy y cuál es el siguiente paso que más rinde.</p>
+  <div style="display:grid;grid-template-columns:1.55fr 1fr;gap:28px;margin-top:auto;align-items:end">
+    <div class="ladder">
+      <div><small>NIVEL 1</small><h3>Manual</h3><p>Papel, Excel y chats sueltos.</p></div>
+      <div><small>NIVEL 2</small><h3>Presente</h3><p>Web, redes y Google al día.</p></div>
+      <div><small>NIVEL 3</small><h3>Conectada</h3><p>Clientes, cobros e inventario en un sistema.</p></div>
+      <div><small>NIVEL 4</small><h3>Automatizada</h3><p>Chatbots, cobros y reportes que trabajan solos.</p></div>
+    </div>
+    <div class="card">
+      <h3>En el diagnóstico revisamos</h3>
+      <ul class="list" style="margin-top:12px">
+        <li>Cómo llegan y cómo se atienden sus clientes</li>
+        <li>Cómo cobra, compra y controla gastos</li>
+        <li>Qué herramientas usa hoy su equipo</li>
+        <li>Qué conviene automatizar primero</li>
+      </ul>
+      <p style="margin-top:14px;color:var(--ink)"><b>Resultado:</b> un plan por etapas con alcance, tiempo e inversión por escrito.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Paquete completo -->
+<section class="s">
+  <div class="steps"><div class="brand"><img src="assets/marca-chicle.png" alt="">Código Fresco</div><ol><li class="done">Entender</li><li class="done">Diagnóstico</li><li class="on">Solución</li><li class="">Resultados</li><li class="">Inversión</li><li class="">Siguiente paso</li><img class="walker b" src="assets/marca-caminante.png" alt="" style="left:20.4%"></ol><div class="pg">4 / 12</div></div>
+  <div class="eyebrow">La solución</div>
+  <h2>Un paquete completo, armado a su medida</h2>
+  <div class="g3 mt2 fill" style="grid-template-columns:repeat(4,1fr)">
+    <div class="card"><div class="ic"><span><svg viewBox="0 0 24 24" fill="#21759B" aria-hidden="true"><path d="M21.469 6.825c.84 1.537 1.318 3.3 1.318 5.175 0 3.979-2.156 7.456-5.363 9.325l3.295-9.527c.615-1.54.82-2.771.82-3.864 0-.405-.026-.78-.07-1.11m-7.981.105c.647-.03 1.232-.105 1.232-.105.582-.075.514-.93-.067-.899 0 0-1.755.135-2.88.135-1.064 0-2.85-.15-2.85-.15-.585-.03-.661.855-.075.885 0 0 .54.061 1.125.09l1.68 4.605-2.37 7.08L5.354 6.9c.649-.03 1.234-.1 1.234-.1.585-.075.516-.93-.065-.896 0 0-1.746.138-2.874.138-.2 0-.438-.008-.69-.015C4.911 3.15 8.235 1.215 12 1.215c2.809 0 5.365 1.072 7.286 2.833-.046-.003-.091-.009-.141-.009-1.06 0-1.812.923-1.812 1.914 0 .89.513 1.643 1.06 2.531.411.72.89 1.643.89 2.977 0 .915-.354 1.994-.821 3.479l-1.075 3.585-3.9-11.61.001.014zM12 22.784c-1.059 0-2.081-.153-3.048-.437l3.237-9.406 3.315 9.087c.024.053.05.101.078.149-1.12.393-2.325.609-3.582.609M1.211 12c0-1.564.336-3.05.935-4.39L7.29 21.709C3.694 19.96 1.212 16.271 1.211 12M12 0C5.385 0 0 5.385 0 12s5.385 12 12 12 12-5.385 12-12S18.615 0 12 0"/></svg></span></div><h3>Página web</h3><p>Corporativa, editable y lista para Google.</p></div>
+    <div class="card"><div class="ic"><span><svg viewBox="0 0 24 24" fill="#FF2D20" aria-hidden="true"><path d="M23.642 5.43a.364.364 0 01.014.1v5.149c0 .135-.073.26-.189.326l-4.323 2.49v4.934a.378.378 0 01-.188.326L9.93 23.949a.316.316 0 01-.066.027c-.008.002-.016.008-.024.01a.348.348 0 01-.192 0c-.011-.002-.02-.008-.03-.012-.02-.008-.042-.014-.062-.025L.533 18.755a.376.376 0 01-.189-.326V2.974c0-.033.005-.066.014-.098.003-.012.01-.02.014-.032a.369.369 0 01.023-.058c.004-.013.015-.022.023-.033l.033-.045c.012-.01.025-.018.037-.027.014-.012.027-.024.041-.034H.53L5.043.05a.375.375 0 01.375 0L9.93 2.647h.002c.015.01.027.021.04.033l.038.027c.013.014.02.03.033.045.008.011.02.021.025.033.01.02.017.038.024.058.003.011.01.021.013.032.01.031.014.064.014.098v9.652l3.76-2.164V5.527c0-.033.004-.066.013-.098.003-.01.01-.02.013-.032a.487.487 0 01.024-.059c.007-.012.018-.02.025-.033.012-.015.021-.03.033-.043.012-.012.025-.02.037-.028.014-.01.026-.023.041-.032h.001l4.513-2.598a.375.375 0 01.375 0l4.513 2.598c.016.01.027.021.042.031.012.01.025.018.036.028.013.014.022.03.034.044.008.012.019.021.024.033.011.02.018.04.024.06.006.01.012.021.015.032zm-.74 5.032V6.179l-1.578.908-2.182 1.256v4.283zm-4.51 7.75v-4.287l-2.147 1.225-6.126 3.498v4.325zM1.093 3.624v14.588l8.273 4.761v-4.325l-4.322-2.445-.002-.003H5.04c-.014-.01-.025-.021-.04-.031-.011-.01-.024-.018-.035-.027l-.001-.002c-.013-.012-.021-.025-.031-.04-.01-.011-.021-.022-.028-.036h-.002c-.008-.014-.013-.031-.02-.047-.006-.016-.014-.027-.018-.043a.49.49 0 01-.008-.057c-.002-.014-.006-.027-.006-.041V5.789l-2.18-1.257zM5.23.81L1.47 2.974l3.76 2.164 3.758-2.164zm1.956 13.505l2.182-1.256V3.624l-1.58.91-2.182 1.255v9.435zm11.581-10.95l-3.76 2.163 3.76 2.163 3.759-2.164zm-.376 4.978L16.21 7.087 14.63 6.18v4.283l2.182 1.256 1.58.908zm-8.65 9.654l5.514-3.148 2.756-1.572-3.757-2.163-4.323 2.489-3.941 2.27z"/></svg></span><span><svg viewBox="0 0 24 24" fill="#4169E1" aria-hidden="true"><path d="M23.5594 14.7228a.5269.5269 0 0 0-.0563-.1191c-.139-.2632-.4768-.3418-1.0074-.2321-1.6533.3411-2.2935.1312-2.5256-.0191 1.342-2.0482 2.445-4.522 3.0411-6.8297.2714-1.0507.7982-3.5237.1222-4.7316a1.5641 1.5641 0 0 0-.1509-.235C21.6931.9086 19.8007.0248 17.5099.0005c-1.4947-.0158-2.7705.3461-3.1161.4794a9.449 9.449 0 0 0-.5159-.0816 8.044 8.044 0 0 0-1.3114-.1278c-1.1822-.0184-2.2038.2642-3.0498.8406-.8573-.3211-4.7888-1.645-7.2219.0788C.9359 2.1526.3086 3.8733.4302 6.3043c.0409.818.5069 3.334 1.2423 5.7436.4598 1.5065.9387 2.7019 1.4334 3.582.553.9942 1.1259 1.5933 1.7143 1.7895.4474.1491 1.1327.1441 1.8581-.7279.8012-.9635 1.5903-1.8258 1.9446-2.2069.4351.2355.9064.3625 1.39.3772a.0569.0569 0 0 0 .0004.0041 11.0312 11.0312 0 0 0-.2472.3054c-.3389.4302-.4094.5197-1.5002.7443-.3102.064-1.1344.2339-1.1464.8115-.0025.1224.0329.2309.0919.3268.2269.4231.9216.6097 1.015.6331 1.3345.3335 2.5044.092 3.3714-.6787-.017 2.231.0775 4.4174.3454 5.0874.2212.5529.7618 1.9045 2.4692 1.9043.2505 0 .5263-.0291.8296-.0941 1.7819-.3821 2.5557-1.1696 2.855-2.9059.1503-.8707.4016-2.8753.5388-4.1012.0169-.0703.0357-.1207.057-.1362.0007-.0005.0697-.0471.4272.0307a.3673.3673 0 0 0 .0443.0068l.2539.0223.0149.001c.8468.0384 1.9114-.1426 2.5312-.4308.6438-.2988 1.8057-1.0323 1.5951-1.6698zM2.371 11.8765c-.7435-2.4358-1.1779-4.8851-1.2123-5.5719-.1086-2.1714.4171-3.6829 1.5623-4.4927 1.8367-1.2986 4.8398-.5408 6.108-.13-.0032.0032-.0066.0061-.0098.0094-2.0238 2.044-1.9758 5.536-1.9708 5.7495-.0002.0823.0066.1989.0162.3593.0348.5873.0996 1.6804-.0735 2.9184-.1609 1.1504.1937 2.2764.9728 3.0892.0806.0841.1648.1631.2518.2374-.3468.3714-1.1004 1.1926-1.9025 2.1576-.5677.6825-.9597.5517-1.0886.5087-.3919-.1307-.813-.5871-1.2381-1.3223-.4796-.839-.9635-2.0317-1.4155-3.5126zm6.0072 5.0871c-.1711-.0428-.3271-.1132-.4322-.1772.0889-.0394.2374-.0902.4833-.1409 1.2833-.2641 1.4815-.4506 1.9143-1.0002.0992-.126.2116-.2687.3673-.4426a.3549.3549 0 0 0 .0737-.1298c.1708-.1513.2724-.1099.4369-.0417.156.0646.3078.26.3695.4752.0291.1016.0619.2945-.0452.4444-.9043 1.2658-2.2216 1.2494-3.1676 1.0128zm2.094-3.988-.0525.141c-.133.3566-.2567.6881-.3334 1.003-.6674-.0021-1.3168-.2872-1.8105-.8024-.6279-.6551-.9131-1.5664-.7825-2.5004.1828-1.3079.1153-2.4468.079-3.0586-.005-.0857-.0095-.1607-.0122-.2199.2957-.2621 1.6659-.9962 2.6429-.7724.4459.1022.7176.4057.8305.928.5846 2.7038.0774 3.8307-.3302 4.7363-.084.1866-.1633.3629-.2311.5454zm7.3637 4.5725c-.0169.1768-.0358.376-.0618.5959l-.146.4383a.3547.3547 0 0 0-.0182.1077c-.0059.4747-.054.6489-.115.8693-.0634.2292-.1353.4891-.1794 1.0575-.11 1.4143-.8782 2.2267-2.4172 2.5565-1.5155.3251-1.7843-.4968-2.0212-1.2217a6.5824 6.5824 0 0 0-.0769-.2266c-.2154-.5858-.1911-1.4119-.1574-2.5551.0165-.5612-.0249-1.9013-.3302-2.6462.0044-.2932.0106-.5909.019-.8918a.3529.3529 0 0 0-.0153-.1126 1.4927 1.4927 0 0 0-.0439-.208c-.1226-.4283-.4213-.7866-.7797-.9351-.1424-.059-.4038-.1672-.7178-.0869.067-.276.1831-.5875.309-.9249l.0529-.142c.0595-.16.134-.3257.213-.5012.4265-.9476 1.0106-2.2453.3766-5.1772-.2374-1.0981-1.0304-1.6343-2.2324-1.5098-.7207.0746-1.3799.3654-1.7088.5321a5.6716 5.6716 0 0 0-.1958.1041c.0918-1.1064.4386-3.1741 1.7357-4.4823a4.0306 4.0306 0 0 1 .3033-.276.3532.3532 0 0 0 .1447-.0644c.7524-.5706 1.6945-.8506 2.802-.8325.4091.0067.8017.0339 1.1742.081 1.939.3544 3.2439 1.4468 4.0359 2.3827.8143.9623 1.2552 1.9315 1.4312 2.4543-1.3232-.1346-2.2234.1268-2.6797.779-.9926 1.4189.543 4.1729 1.2811 5.4964.1353.2426.2522.4522.2889.5413.2403.5825.5515.9713.7787 1.2552.0696.087.1372.1714.1885.245-.4008.1155-1.1208.3825-1.0552 1.717-.0123.1563-.0423.4469-.0834.8148-.0461.2077-.0702.4603-.0994.7662zm.8905-1.6211c-.0405-.8316.2691-.9185.5967-1.0105a2.8566 2.8566 0 0 0 .135-.0406 1.202 1.202 0 0 0 .1342.103c.5703.3765 1.5823.4213 3.0068.1344-.2016.1769-.5189.3994-.9533.6011-.4098.1903-1.0957.333-1.7473.3636-.7197.0336-1.0859-.0807-1.1721-.151zm.5695-9.2712c-.0059.3508-.0542.6692-.1054 1.0017-.055.3576-.112.7274-.1264 1.1762-.0142.4368.0404.8909.0932 1.3301.1066.887.216 1.8003-.2075 2.7014a3.5272 3.5272 0 0 1-.1876-.3856c-.0527-.1276-.1669-.3326-.3251-.6162-.6156-1.1041-2.0574-3.6896-1.3193-4.7446.3795-.5427 1.3408-.5661 2.1781-.463zm.2284 7.0137a12.3762 12.3762 0 0 0-.0853-.1074l-.0355-.0444c.7262-1.1995.5842-2.3862.4578-3.4385-.0519-.4318-.1009-.8396-.0885-1.2226.0129-.4061.0666-.7543.1185-1.0911.0639-.415.1288-.8443.1109-1.3505.0134-.0531.0188-.1158.0118-.1902-.0457-.4855-.5999-1.938-1.7294-3.253-.6076-.7073-1.4896-1.4972-2.6889-2.0395.5251-.1066 1.2328-.2035 2.0244-.1859 2.0515.0456 3.6746.8135 4.8242 2.2824a.908.908 0 0 1 .0667.1002c.7231 1.3556-.2762 6.2751-2.9867 10.5405zm-8.8166-6.1162c-.025.1794-.3089.4225-.6211.4225a.5821.5821 0 0 1-.0809-.0056c-.1873-.026-.3765-.144-.5059-.3156-.0458-.0605-.1203-.178-.1055-.2844.0055-.0401.0261-.0985.0925-.1488.1182-.0894.3518-.1226.6096-.0867.3163.0441.6426.1938.6113.4186zm7.9305-.4114c.0111.0792-.049.201-.1531.3102-.0683.0717-.212.1961-.4079.2232a.5456.5456 0 0 1-.075.0052c-.2935 0-.5414-.2344-.5607-.3717-.024-.1765.2641-.3106.5611-.352.297-.0414.6111.0088.6356.1851z"/></svg></span></div><h3>Tienda o plataforma a medida</h3><p>Base de datos y panel administrativo propios.</p></div>
+    <div class="card"><div class="ic"><span><svg viewBox="0 0 24 24" fill="#E42527" aria-hidden="true"><path d="M8.66 6.897a1.299 1.299 0 0 0-1.205.765l-.642 1.44-.062-.385A1.291 1.291 0 0 0 5.27 7.648l-4.185.678A1.291 1.291 0 0 0 .016 9.807l.678 4.18a1.293 1.293 0 0 0 1.27 1.087c.074 0 .143-.01.216-.017l4.18-.678c.436-.07.784-.351.96-.723l2.933 1.307a1.304 1.304 0 0 0 .988.026c.321-.12.575-.365.716-.678l.28-.629.038.276a1.297 1.297 0 0 0 1.455 1.103l3.712-.501a1.29 1.29 0 0 0 1.03.514h4.236c.713 0 1.29-.58 1.291-1.291V9.545c0-.712-.58-1.291-1.291-1.291h-4.236c-.079 0-.155.008-.23.022a1.309 1.309 0 0 0-.275-.288c-.275-.21-.614-.3-.958-.253l-4.197.571c-.155.021-.3.07-.432.14L9.159 7.01a1.27 1.27 0 0 0-.499-.113zm-.025.705c.077 0 .159.013.24.052l2.971 1.324c-.128.238-.18.508-.142.782l.357 2.596h.002l-.745 1.672a.59.59 0 0 1-.777.296l-3.107-1.385-.004-.041-.41-2.526L8.1 7.95a.589.589 0 0 1 .536-.348zm-3.159.733c.125 0 .245.039.343.112.13.09.21.227.237.382l.234 1.446-.56 1.259a1.27 1.27 0 0 0-.026.987c.12.322.364.575.678.717l.295.131a.585.585 0 0 1-.428.314l-4.185.678a.59.59 0 0 1-.674-.485l-.678-4.18a.588.588 0 0 1 .485-.674l4.185-.678c.03-.004.064-.01.094-.01zm11.705.09a.59.59 0 0 1 .415.173 1.287 1.287 0 0 0-.416.947v4.237c0 .033.003.065.005.097l-3.55.482a.586.586 0 0 1-.66-.502l-.191-1.403.899-2.017a1.29 1.29 0 0 0-.333-1.5l3.754-.51c.026-.004.051-.004.077-.004zm1.3.532h4.227c.326 0 .588.266.588.588v4.237a.589.589 0 0 1-.588.588h-4.237a.564.564 0 0 1-.12-.013c.47-.246.758-.765.684-1.318zm-5.988.309.254.113c.296.133.43.48.296.777l-.432.97-.207-1.465a.58.58 0 0 1 .09-.395zm5.39.538.453 3.325a.583.583 0 0 1-.453.65zM6.496 11.545l.17 1.052a.588.588 0 0 1-.293-.776zm3.985 4.344a.588.588 0 0 0-.612.603c0 .358.244.61.601.61a.582.582 0 0 0 .607-.608c0-.35-.242-.605-.596-.605zm5.545 0a.588.588 0 0 0-.612.603c0 .358.245.61.602.61a.582.582 0 0 0 .606-.608c0-.35-.24-.605-.596-.605zm-8.537.018a.047.047 0 0 0-.048.047v.085c0 .026.021.047.048.047h.52l-.623.9a.052.052 0 0 0-.009.027v.027c0 .026.021.047.048.047h.815a.047.047 0 0 0 .047-.047v-.085a.047.047 0 0 0-.047-.047h-.55l.606-.9a.05.05 0 0 0 .008-.026v-.028a.047.047 0 0 0-.047-.047zm5.303 0a.047.047 0 0 0-.047.047v1.086c0 .026.02.047.047.047h.135a.047.047 0 0 0 .047-.047v-.454h.545v.454c0 .026.02.047.047.047h.134a.047.047 0 0 0 .047-.047v-1.086a.047.047 0 0 0-.047-.047h-.134a.047.047 0 0 0-.047.047v.453h-.545v-.453a.047.047 0 0 0-.047-.047zm-2.324.164c.25 0 .372.194.372.425 0 .219-.109.425-.358.426-.242 0-.375-.197-.375-.419 0-.235.108-.432.36-.432zm5.545 0c.25 0 .372.194.372.425 0 .219-.108.425-.358.426-.242 0-.374-.197-.374-.419 0-.235.108-.432.36-.432z"/></svg></span></div><h3>CRM y ERP</h3><p>Clientes, cobros, gastos e inventario.</p></div>
+    <div class="card"><div class="ic"><span><svg viewBox="0 0 24 24" fill="#25D366" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></span><span><svg viewBox="0 0 24 24" fill="url(#ig)" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></span></div><h3>Chatbot con IA</h3><p>Responde, califica y entrega al vendedor.</p></div>
+    <div class="card"><div class="ic"><span><svg viewBox="0 0 24 24" fill="#0467DF" aria-hidden="true"><path d="M6.915 4.03c-1.968 0-3.683 1.28-4.871 3.113C.704 9.208 0 11.883 0 14.449c0 .706.07 1.369.21 1.973a6.624 6.624 0 0 0 .265.86 5.297 5.297 0 0 0 .371.761c.696 1.159 1.818 1.927 3.593 1.927 1.497 0 2.633-.671 3.965-2.444.76-1.012 1.144-1.626 2.663-4.32l.756-1.339.186-.325c.061.1.121.196.183.3l2.152 3.595c.724 1.21 1.665 2.556 2.47 3.314 1.046.987 1.992 1.22 3.06 1.22 1.075 0 1.876-.355 2.455-.843a3.743 3.743 0 0 0 .81-.973c.542-.939.861-2.127.861-3.745 0-2.72-.681-5.357-2.084-7.45-1.282-1.912-2.957-2.93-4.716-2.93-1.047 0-2.088.467-3.053 1.308-.652.57-1.257 1.29-1.82 2.05-.69-.875-1.335-1.547-1.958-2.056-1.182-.966-2.315-1.303-3.454-1.303zm10.16 2.053c1.147 0 2.188.758 2.992 1.999 1.132 1.748 1.647 4.195 1.647 6.4 0 1.548-.368 2.9-1.839 2.9-.58 0-1.027-.23-1.664-1.004-.496-.601-1.343-1.878-2.832-4.358l-.617-1.028a44.908 44.908 0 0 0-1.255-1.98c.07-.109.141-.224.211-.327 1.12-1.667 2.118-2.602 3.358-2.602zm-10.201.553c1.265 0 2.058.791 2.675 1.446.307.327.737.871 1.234 1.579l-1.02 1.566c-.757 1.163-1.882 3.017-2.837 4.338-1.191 1.649-1.81 1.817-2.486 1.817-.524 0-1.038-.237-1.383-.794-.263-.426-.464-1.13-.464-2.046 0-2.221.63-4.535 1.66-6.088.454-.687.964-1.226 1.533-1.533a2.264 2.264 0 0 1 1.088-.285z"/></svg></span><span><svg viewBox="0 0 24 24" fill="#4285F4" aria-hidden="true"><path d="M3.9998 22.9291C1.7908 22.9291 0 21.1383 0 18.9293s1.7908-3.9998 3.9998-3.9998 3.9998 1.7908 3.9998 3.9998-1.7908 3.9998-3.9998 3.9998zm19.4643-6.0004L15.4632 3.072C14.3586 1.1587 11.9121.5028 9.9988 1.6074S7.4295 5.1585 8.5341 7.0718l8.0009 13.8567c1.1046 1.9133 3.5511 2.5679 5.4644 1.4646 1.9134-1.1046 2.568-3.5511 1.4647-5.4644zM7.5137 4.8438L1.5645 15.1484A4.5 4.5 0 0 1 4 14.4297c2.5597-.0075 4.6248 2.1585 4.4941 4.7148l3.2168-5.5723-3.6094-6.25c-.4499-.7793-.6322-1.6394-.5878-2.4784z"/></svg></span><span><svg viewBox="0 0 24 24" fill="#000000" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></span></div><h3>Campañas publicitarias</h3><p>Meta, Google y TikTok con medición.</p></div>
+    <div class="card"><div class="ic"><span><svg viewBox="0 0 24 24" fill="url(#ig)" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></span><span><svg viewBox="0 0 24 24" fill="#0866FF" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></span><span><svg viewBox="0 0 24 24" fill="#000000" aria-hidden="true"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg></span></div><h3>Contenido y redes</h3><p>Creación de contenido y publicación automática.</p></div>
+    <div class="card"><div class="ic"><span><svg viewBox="0 0 24 24" fill="#26A5E4" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></span></div><h3>Bots de Telegram</h3><p>Consultas, pedidos y avisos al equipo.</p></div>
+    <div class="card"><div class="ic"><span><svg viewBox="0 0 24 24" fill="#4285F4" aria-hidden="true"><path d="M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z"/></svg></span><span><svg viewBox="0 0 24 24" fill="#458CF5" aria-hidden="true"><path d="M8.548 1.156L6.832 2.872v1.682h1.716zm0 3.398v.035H6.832v-.035H3.386L0 7.844v3.577h2.826V8.94c0-.525.429-.954.954-.954h16.476c.525 0 .954.43.954.954v2.48h2.754V7.844l-3.386-3.29H17.3v.035h-1.717v-.035zm7.035 0H17.3V2.872l-1.717-1.716zM8.679 1.188V2.84h6.773V1.188zm11.471 7.07a.834.834 0 00-.132.01l-.543.002c-5.216.014-10.432-.008-15.648.01-.435-.063-.794.436-.716.883v2.264h17.812c-.016-.888.045-1.782-.034-2.666-.104-.342-.427-.502-.739-.502zm-15.422.634a.689.698 0 01.689.698.689.698 0 01-.689.697.689.698 0 01-.688-.697.689.698 0 01.688-.698zm2.134 0a.689.698 0 01.689.698.689.698 0 01-.689.697.689.698 0 01-.688-.697.689.698 0 01.688-.698zM.036 11.645v9.156c0 1.05.858 1.908 1.907 1.908h.883V11.645zm21.174 0v11.064h.882c1.05 0 1.908-.858 1.908-1.908v-9.156zM4.057 13.133v6.85h6.137v-6.85zm13.243.021v3.777l-1.708.977-1.708-.977v-3.758a4.006 4.006 0 000 7.23v2.441h3.457v-2.442a4.006 4.006 0 00-.041-7.248zm-13.243 8.26v1.43h7.925v-1.43z"/></svg></span></div><h3>Google y aplicaciones web</h3><p>Indexación, SEO y web apps a medida.</p></div>
+  </div>
+  <div class="grow"></div>
+  <div class="chips"><span class="small" style="margin-right:6px">También trabajamos con</span>
+    <span class="chip"><svg viewBox="0 0 24 24" fill="#F38020" aria-hidden="true"><path d="M16.5088 16.8447c.1475-.5068.0908-.9707-.1553-1.3154-.2246-.3164-.6045-.499-1.0615-.5205l-8.6592-.1123a.1559.1559 0 0 1-.1333-.0713c-.0283-.042-.0351-.0986-.021-.1553.0278-.084.1123-.1484.2036-.1562l8.7359-.1123c1.0351-.0489 2.1601-.8868 2.5537-1.9136l.499-1.3013c.0215-.0561.0293-.1128.0147-.168-.5625-2.5463-2.835-4.4453-5.5499-4.4453-2.5039 0-4.6284 1.6177-5.3876 3.8614-.4927-.3658-1.1187-.5625-1.794-.499-1.2026.119-2.1665 1.083-2.2861 2.2856-.0283.31-.0069.6128.0635.894C1.5683 13.171 0 14.7754 0 16.752c0 .1748.0142.3515.0352.5273.0141.083.0844.1475.1689.1475h15.9814c.0909 0 .1758-.0645.2032-.1553l.12-.4268zm2.7568-5.5634c-.0771 0-.1611 0-.2383.0112-.0566 0-.1054.0415-.127.0976l-.3378 1.1744c-.1475.5068-.0918.9707.1543 1.3164.2256.3164.6055.498 1.0625.5195l1.8437.1133c.0557 0 .1055.0263.1329.0703.0283.043.0351.1074.0214.1562-.0283.084-.1132.1485-.204.1553l-1.921.1123c-1.041.0488-2.1582.8867-2.5527 1.914l-.1406.3585c-.0283.0713.0215.1416.0986.1416h6.5977c.0771 0 .1474-.0489.169-.126.1122-.4082.1757-.837.1757-1.2803 0-2.6025-2.125-4.727-4.7344-4.727"/></svg>Cloudflare</span><span class="chip">Klaviyo</span><span class="chip"><svg viewBox="0 0 24 24" fill="#635BFF" aria-hidden="true"><path d="M13.976 9.15c-2.172-.806-3.356-1.426-3.356-2.409 0-.831.683-1.305 1.901-1.305 2.227 0 4.515.858 6.09 1.631l.89-5.494C18.252.975 15.697 0 12.165 0 9.667 0 7.589.654 6.104 1.872 4.56 3.147 3.757 4.992 3.757 7.218c0 4.039 2.467 5.76 6.476 7.219 2.585.92 3.445 1.574 3.445 2.583 0 .98-.84 1.545-2.354 1.545-1.875 0-4.965-.921-6.99-2.109l-.9 5.555C5.175 22.99 8.385 24 11.714 24c2.641 0 4.843-.624 6.328-1.813 1.664-1.305 2.525-3.236 2.525-5.732 0-4.128-2.524-5.851-6.594-7.305h.003z"/></svg>Stripe</span><span class="chip"><svg viewBox="0 0 24 24" fill="#7F54B3" aria-hidden="true"><path d="M.754 9.58a.754.754 0 00-.754.758v2.525c0 .42.339.758.758.758h3.135l1.431.799-.326-.799h2.373a.757.757 0 00.758-.758v-2.525a.757.757 0 00-.758-.758H.754zm2.709.445h.03c.065.001.124.023.179.067a.26.26 0 01.103.19.29.29 0 01-.033.16c-.13.239-.236.64-.322 1.199-.083.541-.114.965-.094 1.267a.392.392 0 01-.039.219.213.213 0 01-.176.12c-.086.006-.177-.034-.263-.124-.31-.316-.555-.788-.735-1.416-.216.425-.375.744-.478.957-.196.376-.363.568-.502.578-.09.007-.166-.069-.233-.228-.17-.436-.352-1.277-.548-2.524a.297.297 0 01.054-.222c.047-.064.116-.095.21-.102.169-.013.265.065.288.238.103.695.217 1.284.336 1.766l.727-1.387c.066-.126.15-.192.25-.199.146-.01.237.083.273.28.083.441.188.817.315 1.136.086-.844.233-1.453.44-1.828a.255.255 0 01.218-.147zm1.293.36c.056 0 .116.006.18.02.232.05.411.177.53.386.107.18.161.395.161.654 0 .343-.087.654-.26.94-.2.332-.459.5-.781.5a.88.88 0 01-.18-.022.763.763 0 01-.531-.384 1.287 1.287 0 01-.158-.659c0-.342.085-.655.258-.937.202-.333.462-.498.78-.498zm2.084 0c.056 0 .116.006.18.02.236.05.411.177.53.386.107.18.16.395.16.654 0 .343-.086.654-.259.94-.2.332-.459.5-.781.5a.88.88 0 01-.18-.022.763.763 0 01-.531-.384 1.287 1.287 0 01-.16-.659c0-.342.087-.655.26-.937.202-.333.462-.498.78-.498zm4.437.047c-.305 0-.546.102-.718.304-.173.203-.256.49-.256.856 0 .395.086.697.256.906.17.21.418.316.744.316.315 0 .559-.107.728-.316.17-.21.256-.504.256-.883s-.087-.673-.26-.879c-.176-.202-.424-.304-.75-.304zm-1.466.002a1.13 1.13 0 00-.84.326c-.223.22-.332.499-.332.838 0 .362.108.658.328.88.22.223.505.336.861.336.103 0 .22-.016.346-.052v-.54c-.117.034-.216.051-.303.051a.545.545 0 01-.422-.177c-.106-.12-.16-.278-.16-.48 0-.19.053-.348.156-.468a.498.498 0 01.397-.181c.103 0 .212.015.332.049v-.537a1.394 1.394 0 00-.363-.045zm12.414 0a1.135 1.135 0 00-.84.326c-.223.22-.332.499-.332.838 0 .362.108.658.328.88.22.223.506.336.861.336.103 0 .22-.016.346-.052v-.54c-.116.034-.216.051-.303.051a.545.545 0 01-.422-.177c-.106-.12-.16-.278-.16-.48 0-.19.053-.348.156-.468a.498.498 0 01.397-.181c.103 0 .212.015.332.049v-.537a1.394 1.394 0 00-.363-.045zm-9.598.06l-.29 2.264h.579l.156-1.559.395 1.559h.412l.379-1.555.164 1.555h.603l-.304-2.264h-.791l-.12.508c-.03.13-.06.264-.087.4l-.067.352a29.97 29.97 0 00-.258-1.26h-.771zm2.768 0l-.29 2.264h.579l.156-1.559.396 1.559h.412l.375-1.555.165 1.555h.603l-.305-2.264h-.789l-.119.508c-.03.13-.06.264-.086.4l-.066.352c-.063-.352-.15-.771-.26-1.26h-.771zm3.988 0v2.264h.611v-1.031h.012l.494 1.03h.645l-.489-1.019a.61.61 0 00.37-.552.598.598 0 00-.25-.506c-.167-.123-.394-.186-.68-.186h-.713zm3.377 0v2.264H24v-.483h-.63v-.414h.54v-.468h-.54v-.416h.626v-.483H22.76zm-4.793.004v2.264h1.24v-.483h-.627v-.416h.541v-.468h-.54v-.415h.622v-.482h-1.236zm2.025.432c.146.003.25.025.313.072.063.046.091.12.091.227 0 .156-.135.236-.404.24v-.54zm-15.22.011c-.104 0-.205.069-.301.211a1.078 1.078 0 00-.2.639c0 .096.02.2.06.303.049.13.117.198.196.215.083.016.173-.02.27-.106.123-.11.205-.273.252-.492.016-.077.023-.16.023-.246 0-.097-.02-.2-.06-.303-.05-.13-.116-.198-.196-.215a.246.246 0 00-.045-.006zm2.083 0c-.103 0-.204.069-.3.211a1.078 1.078 0 00-.2.639c0 .096.02.2.06.303.049.13.117.198.196.215.083.016.173-.02.27-.106.123-.11.205-.273.252-.492.013-.077.023-.16.023-.246 0-.097-.02-.2-.06-.303-.05-.13-.116-.198-.196-.215a.246.246 0 00-.045-.006zm4.428.006c.233 0 .354.218.354.66-.004.273-.038.46-.098.553a.293.293 0 01-.262.139.266.266 0 01-.242-.139c-.056-.093-.084-.28-.084-.562 0-.436.11-.65.332-.65Z"/></svg>WooCommerce</span><span class="chip"><svg viewBox="0 0 24 24" fill="#E37400" aria-hidden="true"><path d="M22.84 2.9982v17.9987c.0086 1.6473-1.3197 2.9897-2.967 2.9984a2.9808 2.9808 0 01-.3677-.0208c-1.528-.226-2.6477-1.5558-2.6105-3.1V3.1204c-.0369-1.5458 1.0856-2.8762 2.6157-3.1 1.6361-.1915 3.1178.9796 3.3093 2.6158.014.1201.0208.241.0202.3619zM4.1326 18.0548c-1.6417 0-2.9726 1.331-2.9726 2.9726C1.16 22.6691 2.4909 24 4.1326 24s2.9726-1.3309 2.9726-2.9726-1.331-2.9726-2.9726-2.9726zm7.8728-9.0098c-.0171 0-.0342 0-.0513.0003-1.6495.0904-2.9293 1.474-2.891 3.1256v7.9846c0 2.167.9535 3.4825 2.3505 3.763 1.6118.3266 3.1832-.7152 3.5098-2.327.04-.1974.06-.3983.0593-.5998v-8.9585c.003-1.6474-1.33-2.9852-2.9773-2.9882z"/></svg>Google Analytics</span><span class="chip"><svg viewBox="0 0 24 24" fill="#000000" aria-hidden="true"><path d="M18.665 21.978C16.758 23.255 14.465 24 12 24 5.377 24 0 18.623 0 12S5.377 0 12 0s12 5.377 12 12c0 3.583-1.574 6.801-4.067 9.001L9.219 7.2H7.2v9.596h1.615V9.251l9.85 12.727Zm-3.332-8.533 1.6 2.061V7.2h-1.6v6.245Z"/></svg>Next.js</span><span class="chip">ZoDesk</span>
+  </div>
+</section>
+
+<!-- 5. ERP / CRM -->
+<section class="s">
+  <div class="steps"><div class="brand"><img src="assets/marca-chicle.png" alt="">Código Fresco</div><ol><li class="done">Entender</li><li class="done">Diagnóstico</li><li class="on">Solución</li><li class="">Resultados</li><li class="">Inversión</li><li class="">Siguiente paso</li><img class="walker a" src="assets/marca-caminante.png" alt="" style="left:30.1%"></ol><div class="pg">5 / 12</div></div>
+  <div style="display:grid;grid-template-columns:1fr 1.08fr;gap:34px;flex:1">
+    <div style="display:flex;flex-direction:column">
+      <div class="eyebrow">CRM y ERP a medida</div>
+      <h2>Su operación completa en un solo sistema</h2>
+      <p class="lead" style="font-size:16px">Para una empresa que instala y mantiene aires acondicionados: de la solicitud al cobro mensual, sin hojas de cálculo.</p>
+      <ul class="list mt2">
+        <li><span><b>Clientes y contratos:</b> equipos instalados y vencimientos.</span></li>
+        <li><span><b>Órdenes de trabajo:</b> cotización, agenda y técnico asignado.</span></li>
+        <li><span><b>Cobros recurrentes:</b> cuotas, recordatorios y cartera.</span></li>
+        <li><span><b>Gastos e inventario:</b> compras, caja menuda y existencias.</span></li>
+        <li><span><b>Panel gerencial:</b> ventas, cobros y pendientes del día.</span></li>
+      </ul>
+      <div class="grow"></div>
+      <div class="flow">
+        <div><small>01</small>Solicitud</div><div><small>02</small>Cotización</div><div><small>03</small>Orden</div><div><small>04</small>Ejecución</div><div><small>05</small>Cobro</div><div><small>06</small>Control</div>
+      </div>
+    </div>
+    <div style="display:flex;flex-direction:column;justify-content:center">
+      <div class="shot"><div class="bar"><s></s><s></s><s></s><span>Panel de gestión · datos de demostración</span></div><img src="assets/zodesk-panel.jpg" alt="Panel de gestión con ventas, cuentas por cobrar, gastos y caja menuda"></div>
+      <p class="note">Panel de ZoDesk, nuestro sistema de gestión en producción. La pantalla muestra una empresa ficticia.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Chatbot de WhatsApp -->
+<section class="s">
+  <div class="steps"><div class="brand"><img src="assets/marca-chicle.png" alt="">Código Fresco</div><ol><li class="done">Entender</li><li class="done">Diagnóstico</li><li class="on">Solución</li><li class="">Resultados</li><li class="">Inversión</li><li class="">Siguiente paso</li><img class="walker b" src="assets/marca-caminante.png" alt="" style="left:39.8%"></ol><div class="pg">6 / 12</div></div>
+  <div style="display:grid;grid-template-columns:1fr auto 270px;gap:30px;flex:1;align-items:center">
+    <div>
+      <div class="eyebrow">Chatbot de WhatsApp con IA</div>
+      <h2>Responde al instante y entrega clientes listos</h2>
+      <ul class="list mt2">
+        <li><span><b>Panel administrativo</b> con la ficha de cada cliente.</span></li>
+        <li><span><b>Conectado a su sistema:</b> servicios, precios y disponibilidad reales.</span></li>
+        <li><span><b>Califica</b> cada conversación antes de pasarla al vendedor.</span></li>
+        <li><span><b>Hasta 5.000 conversaciones al mes</b>, con la inteligencia artificial incluida.</span></li>
+      </ul>
+      <div class="chips mt2"><span class="chip"><svg viewBox="0 0 24 24" fill="#25D366" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>WhatsApp Business</span><span class="chip"><svg viewBox="0 0 24 24" fill="url(#ig)" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg>Instagram</span><span class="chip"><svg viewBox="0 0 24 24" fill="#26A5E4" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>Telegram</span><span class="chip">Suscripción por ZoDesk</span></div>
+    </div>
+    <div class="wa">
+      <div class="hd"><i><svg viewBox="0 0 24 24" fill="#ffffff" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></i><div>Clima Total<small>Asistente virtual · en línea</small></div></div>
+      <div class="bd">
+        <div class="m me">Hola, ¿cuánto cuesta instalar un split de 12.000 BTU?<small>8:42 p. m.</small></div>
+        <div class="m">¡Hola! La instalación básica cuesta USD 85 e incluye 3 metros de tubería. ¿En qué zona se encuentra?<small>8:42 p. m.</small></div>
+        <div class="m me">En Costa del Este.<small>8:43 p. m.</small></div>
+        <div class="m">Tenemos cupo el jueves a las 9:00 a. m. ¿Se la agendo?<small>8:43 p. m.</small></div>
+        <div class="m me">Sí, por favor.<small>8:44 p. m.</small></div>
+        <div class="m">Listo. Un asesor le confirma en la mañana. 👍<small>8:44 p. m.</small></div>
+      </div>
+    </div>
+    <div>
+      <div class="ficha">
+        <h3>Ficha en el panel</h3>
+        <dl><dt>Servicio</dt><dd>Instalación split 12.000 BTU</dd><dt>Zona</dt><dd>Costa del Este</dd><dt>Cita</dt><dd>Jueves, 9:00 a. m.</dd><dt>Estado</dt><dd><span class="tag">Listo para agendar</span></dd></dl>
+      </div>
+      <p class="note">Conversación de ejemplo con una empresa y precios ficticios.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Marketing completo -->
+<section class="s">
+  <div class="steps"><div class="brand"><img src="assets/marca-chicle.png" alt="">Código Fresco</div><ol><li class="done">Entender</li><li class="done">Diagnóstico</li><li class="on">Solución</li><li class="">Resultados</li><li class="">Inversión</li><li class="">Siguiente paso</li><img class="walker a" src="assets/marca-caminante.png" alt="" style="left:49.5%"></ol><div class="pg">7 / 12</div></div>
+  <div class="eyebrow">Marketing completo</div>
+  <h2>Campañas, contenido y redes que trabajan juntas</h2>
+  <div class="g3 mt2 fill">
+    <div class="card"><div class="ic"><span><svg viewBox="0 0 24 24" fill="#0467DF" aria-hidden="true"><path d="M6.915 4.03c-1.968 0-3.683 1.28-4.871 3.113C.704 9.208 0 11.883 0 14.449c0 .706.07 1.369.21 1.973a6.624 6.624 0 0 0 .265.86 5.297 5.297 0 0 0 .371.761c.696 1.159 1.818 1.927 3.593 1.927 1.497 0 2.633-.671 3.965-2.444.76-1.012 1.144-1.626 2.663-4.32l.756-1.339.186-.325c.061.1.121.196.183.3l2.152 3.595c.724 1.21 1.665 2.556 2.47 3.314 1.046.987 1.992 1.22 3.06 1.22 1.075 0 1.876-.355 2.455-.843a3.743 3.743 0 0 0 .81-.973c.542-.939.861-2.127.861-3.745 0-2.72-.681-5.357-2.084-7.45-1.282-1.912-2.957-2.93-4.716-2.93-1.047 0-2.088.467-3.053 1.308-.652.57-1.257 1.29-1.82 2.05-.69-.875-1.335-1.547-1.958-2.056-1.182-.966-2.315-1.303-3.454-1.303zm10.16 2.053c1.147 0 2.188.758 2.992 1.999 1.132 1.748 1.647 4.195 1.647 6.4 0 1.548-.368 2.9-1.839 2.9-.58 0-1.027-.23-1.664-1.004-.496-.601-1.343-1.878-2.832-4.358l-.617-1.028a44.908 44.908 0 0 0-1.255-1.98c.07-.109.141-.224.211-.327 1.12-1.667 2.118-2.602 3.358-2.602zm-10.201.553c1.265 0 2.058.791 2.675 1.446.307.327.737.871 1.234 1.579l-1.02 1.566c-.757 1.163-1.882 3.017-2.837 4.338-1.191 1.649-1.81 1.817-2.486 1.817-.524 0-1.038-.237-1.383-.794-.263-.426-.464-1.13-.464-2.046 0-2.221.63-4.535 1.66-6.088.454-.687.964-1.226 1.533-1.533a2.264 2.264 0 0 1 1.088-.285z"/></svg></span><span><svg viewBox="0 0 24 24" fill="#4285F4" aria-hidden="true"><path d="M3.9998 22.9291C1.7908 22.9291 0 21.1383 0 18.9293s1.7908-3.9998 3.9998-3.9998 3.9998 1.7908 3.9998 3.9998-1.7908 3.9998-3.9998 3.9998zm19.4643-6.0004L15.4632 3.072C14.3586 1.1587 11.9121.5028 9.9988 1.6074S7.4295 5.1585 8.5341 7.0718l8.0009 13.8567c1.1046 1.9133 3.5511 2.5679 5.4644 1.4646 1.9134-1.1046 2.568-3.5511 1.4647-5.4644zM7.5137 4.8438L1.5645 15.1484A4.5 4.5 0 0 1 4 14.4297c2.5597-.0075 4.6248 2.1585 4.4941 4.7148l3.2168-5.5723-3.6094-6.25c-.4499-.7793-.6322-1.6394-.5878-2.4784z"/></svg></span><span><svg viewBox="0 0 24 24" fill="#000000" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></span></div><h3>Campañas en Meta, Google y TikTok</h3>
+      <ul class="list" style="margin-top:12px"><li>Estructura por objetivo y público</li><li>Catálogo conectado al inventario</li><li>Medición de WhatsApp y formularios</li></ul></div>
+    <div class="card"><div class="ic"><span><svg viewBox="0 0 24 24" fill="#000000" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></span><span><svg viewBox="0 0 24 24" fill="url(#ig)" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></span></div><h3>Creación de contenido</h3>
+      <ul class="list" style="margin-top:12px"><li>Guiones e ideas de video basados en métricas</li><li>Edición para formato vertical</li><li>Un video se convierte en textos listos para cada red</li></ul></div>
+    <div class="card"><div class="ic"><span><svg viewBox="0 0 24 24" fill="url(#ig)" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></span><span><svg viewBox="0 0 24 24" fill="#0866FF" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></span><span><svg viewBox="0 0 24 24" fill="#000000" aria-hidden="true"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg></span></div><h3>Publicación automática</h3>
+      <ul class="list" style="margin-top:12px"><li>Publicaciones, carruseles e historias diarias</li><li>Contenido generado desde el catálogo</li><li>Hoy publica el inventario de Champion Motors</li></ul></div>
+  </div>
+  <div class="grow"></div>
+  <div class="flow" style="grid-template-columns:repeat(5,1fr)">
+    <div><small>01</small>Objetivo</div><div><small>02</small>Estructura de campaña</div><div><small>03</small>Contenido</div><div><small>04</small>Medición</div><div><small>05</small>Optimización semanal</div>
+  </div>
+</section>
+
+<!-- 8. Proyectos -->
+<section class="s">
+  <div class="steps"><div class="brand"><img src="assets/marca-chicle.png" alt="">Código Fresco</div><ol><li class="done">Entender</li><li class="done">Diagnóstico</li><li class="done">Solución</li><li class="on">Resultados</li><li class="">Inversión</li><li class="">Siguiente paso</li><img class="walker b" src="assets/marca-caminante.png" alt="" style="left:59.2%"></ol><div class="pg">8 / 12</div></div>
+  <div class="eyebrow">Resultados</div>
+  <h2>Cuatro proyectos en producción</h2>
+  <div class="g4 mt2">
+    <div class="proj"><div class="shot"><div class="bar"><s></s><s></s><s></s><span>championmotors.com.pa</span></div><img src="assets/champion.jpg" alt="Sitio de Champion Motors"></div>
+      <h3><span class="lg"><img src="assets/champion-footer.png" alt="" style="max-height:28px"></span>Champion Motors</h3><p>Concesionario de autos, Panamá.</p><ul class="list"><li>Web con inventario y buscador</li><li>Asistente de financiamiento</li><li>Campañas en Meta, Google y TikTok</li><li>Publicación automática en redes</li></ul></div>
+    <div class="proj"><div class="shot"><div class="bar"><s></s><s></s><s></s><span>camsmark.com</span></div><img src="assets/camsmark-producto-stock.jpg" alt="Tienda de Camsmark" style="aspect-ratio:1440/740;object-fit:cover;object-position:top"></div>
+      <h3><span class="lg"><img src="assets/camsmark-black.png" alt=""></span>Camsmark</h3><p>Herramientas industriales, Panamá y Venezuela.</p><ul class="list"><li>Dos tiendas: en USD y en VES</li><li>Panel administrativo propio</li><li>Más de 900 páginas en Google</li><li>Integración con ERP SAINT en curso</li></ul></div>
+    <div class="proj"><div class="shot"><div class="bar"><s></s><s></s><s></s><span>baretecpanama.com</span></div><img src="assets/baretec.jpg" alt="Sitio de BARETEC Panamá"></div>
+      <h3><span class="lg"><img src="assets/baretec.svg" alt=""></span>BARETEC</h3><p>Comercio internacional, Panamá.</p><ul class="list"><li>Web corporativa en WordPress</li><li>Español e inglés</li><li>Editable por el cliente</li><li>Correos corporativos</li></ul></div>
+    <div class="proj"><div class="shot"><div class="bar"><s></s><s></s><s></s><span>milimolo.com</span></div><img src="assets/milimolo.jpg" alt="Sitio de Mili &amp; Molo"></div>
+      <h3><span class="lg"><img src="assets/milimolo.png" alt=""></span>Mili &amp; Molo</h3><p>Educación infantil bilingüe.</p><ul class="list"><li>Tienda en WooCommerce</li><li>Pagos con Stripe y PayPal</li><li>Correo con Klaviyo y Brevo</li><li>SEO propio, 100 sobre 100</li></ul></div>
+  </div>
+  <div class="grow"></div>
+  <p class="note">Capturas de las páginas públicas, noviembre de 2026.</p>
+</section>
+
+<!-- 9. Números -->
+<section class="s">
+  <div class="steps"><div class="brand"><img src="assets/marca-chicle.png" alt="">Código Fresco</div><ol><li class="done">Entender</li><li class="done">Diagnóstico</li><li class="done">Solución</li><li class="on">Resultados</li><li class="">Inversión</li><li class="">Siguiente paso</li><img class="walker a" src="assets/marca-caminante.png" alt="" style="left:68.9%"></ol><div class="pg">9 / 12</div></div>
+  <div class="eyebrow">Resultados medidos</div>
+  <h2>Los números de una operación real</h2>
+  <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;margin-top:26px">
+    <div>
+      <div class="chips" style="margin-bottom:10px"><span class="chip"><svg viewBox="0 0 24 24" fill="#000000" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>TikTok Ads · Champion Motors</span></div>
+      <div class="stat"><div class="big">959 mil</div><span>impresiones en 14 días, con 549 mil reproducciones de video</span></div>
+      <div class="stat" style="margin-top:12px"><div class="big">USD 0,32</div><span>por cada mil impresiones; 4.646 clics a USD 0,07 cada uno</span></div>
+    </div>
+    <div>
+      <div class="chips" style="margin-bottom:10px"><span class="chip"><svg viewBox="0 0 24 24" fill="#4285F4" aria-hidden="true"><path d="M3.9998 22.9291C1.7908 22.9291 0 21.1383 0 18.9293s1.7908-3.9998 3.9998-3.9998 3.9998 1.7908 3.9998 3.9998-1.7908 3.9998-3.9998 3.9998zm19.4643-6.0004L15.4632 3.072C14.3586 1.1587 11.9121.5028 9.9988 1.6074S7.4295 5.1585 8.5341 7.0718l8.0009 13.8567c1.1046 1.9133 3.5511 2.5679 5.4644 1.4646 1.9134-1.1046 2.568-3.5511 1.4647-5.4644zM7.5137 4.8438L1.5645 15.1484A4.5 4.5 0 0 1 4 14.4297c2.5597-.0075 4.6248 2.1585 4.4941 4.7148l3.2168-5.5723-3.6094-6.25c-.4499-.7793-.6322-1.6394-.5878-2.4784z"/></svg>Google Ads · Champion Motors</span></div>
+      <div class="stat"><div class="big">361</div><span>clics al botón de WhatsApp atribuidos a los anuncios en 7 días</span></div>
+      <div class="stat" style="margin-top:12px"><div class="big">32</div><span>conversaciones iniciadas, más 14 solicitudes de compra y venta de autos</span></div>
+    </div>
+    <div>
+      <div class="chips" style="margin-bottom:10px"><span class="chip"><svg viewBox="0 0 24 24" fill="#4285F4" aria-hidden="true"><path d="M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z"/></svg>Google · los 4 sitios</span></div>
+      <div class="stat"><div class="big">100 / 100</div><span>en SEO técnico en 3 de los 4 sitios (el cuarto, 92)</span></div>
+      <div class="stat" style="margin-top:12px"><div class="big">2.283</div><span>páginas declaradas a Google en los mapas del sitio; las 4 webs son rastreables</span></div>
+    </div>
+  </div>
+  <div class="grow"></div>
+  <p class="note">Fuentes: TikTok Ads, del 13 al 26 de noviembre de 2026 (USD 311 de inversión). Google Ads, del 12 al 18 de noviembre de 2026; los clics a WhatsApp no equivalen a clientes atendidos. SEO: medición propia con Google Lighthouse en móvil, 27 de noviembre de 2026.</p>
+</section>
+
+<!-- 10. Inversión -->
+<section class="s">
+  <div class="steps"><div class="brand"><img src="assets/marca-chicle.png" alt="">Código Fresco</div><ol><li class="done">Entender</li><li class="done">Diagnóstico</li><li class="done">Solución</li><li class="done">Resultados</li><li class="on">Inversión</li><li class="">Siguiente paso</li><img class="walker b" src="assets/marca-caminante.png" alt="" style="left:78.6%"></ol><div class="pg">10 / 12</div></div>
+  <div class="eyebrow">Inversión y tiempos</div>
+  <h2>Precios claros desde el primer día</h2>
+  <table style="margin-top:20px">
+    <thead><tr><th>Solución</th><th>Inversión</th><th>Entrega</th></tr></thead>
+    <tbody>
+      <tr><td>Página web en WordPress<small>Diseño personalizable, editable por usted</small></td><td class="p">Desde USD 350</td><td class="t">1 a 2 semanas</td></tr>
+      <tr><td>Indexación en Google<small>Search Console, mapa del sitio y SEO técnico</small></td><td class="p">USD 70 a 100</td><td class="t">2 a 3 días</td></tr>
+      <tr><td>Tienda o plataforma a medida<small>Base de datos, panel administrativo e inventario</small></td><td class="p">USD 1.500 a 1.800</td><td class="t">4 a 6 semanas</td></tr>
+      <tr><td>Chatbot de WhatsApp con IA<small>Panel, ficha del cliente y hasta 5.000 conversaciones al mes</small></td><td class="p">USD 250 a 350 al mes</td><td class="t">1 a 2 semanas</td></tr>
+      <tr><td>Campañas y publicación automática<small>Meta, Google y TikTok; la pauta se paga aparte</small></td><td class="p">Desde USD 250 al mes</td><td class="t">Activas en 1 semana</td></tr>
+      <tr><td>CRM o ERP a medida<small>Por módulos, según el diagnóstico</small></td><td class="p">Por cotización</td><td class="t">6 a 10 semanas</td></tr>
+      <tr><td>Bot de Telegram o aplicación web<small>Según el alcance</small></td><td class="p">Por cotización</td><td class="t">2 a 4 semanas</td></tr>
+    </tbody>
+  </table>
+  <div class="grow"></div>
+  <p class="note">Se puede pagar en bolívares, dólares u otra divisa. Valores de referencia. La complejidad del proyecto y las solicitudes adicionales se cotizan aparte y se confirman por escrito antes de empezar.</p>
+</section>
+
+<!-- 11. Cronograma -->
+<section class="s">
+  <div class="steps"><div class="brand"><img src="assets/marca-chicle.png" alt="">Código Fresco</div><ol><li class="done">Entender</li><li class="done">Diagnóstico</li><li class="done">Solución</li><li class="done">Resultados</li><li class="on">Inversión</li><li class="">Siguiente paso</li><img class="walker a" src="assets/marca-caminante.png" alt="" style="left:88.3%"></ol><div class="pg">11 / 12</div></div>
+  <div class="eyebrow">Cronograma</div>
+  <h2>El paquete completo, en diez semanas</h2>
+  <div class="gantt" style="margin-top:22px">
+    <div class="r hd"><div></div><div class="h">Sem 1</div><div class="h">2</div><div class="h">3</div><div class="h">4</div><div class="h">5</div><div class="h">6</div><div class="h">7</div><div class="h">8</div><div class="h">9</div><div class="h">10</div></div>
+    <div class="r"><div class="l">Diagnóstico<span>Procesos, datos y prioridades</span></div><div class="b" style="grid-column:2 / span 1">1 sem</div></div>
+    <div class="r"><div class="l">Página web y Google<span>Sitio publicado e indexado</span></div><div class="b alt" style="grid-column:2 / span 2">2 semanas</div></div>
+    <div class="r"><div class="l">Campañas y contenido<span>Meta, Google y TikTok</span></div><div class="b" style="grid-column:3 / span 9">Activas desde la semana 2</div></div>
+    <div class="r"><div class="l">Chatbot de WhatsApp<span>Panel y ficha del cliente</span></div><div class="b alt" style="grid-column:3 / span 2">2 semanas</div></div>
+    <div class="r"><div class="l">ERP: clientes y órdenes<span>Primer módulo en uso</span></div><div class="b" style="grid-column:3 / span 3">3 semanas</div></div>
+    <div class="r"><div class="l">ERP: cobros recurrentes<span>Cuotas y recordatorios</span></div><div class="b alt" style="grid-column:6 / span 2">2 semanas</div></div>
+    <div class="r"><div class="l">ERP: gastos e inventario<span>Compras y existencias</span></div><div class="b" style="grid-column:8 / span 2">2 semanas</div></div>
+    <div class="r"><div class="l">Capacitación y puesta en marcha<span>Datos migrados, equipo listo</span></div><div class="b alt" style="grid-column:10 / span 2">2 semanas</div></div>
+  </div>
+  <div class="grow"></div>
+  <p class="note">Cronograma de referencia para una empresa de servicios. Se ajusta en el diagnóstico según los módulos y los datos que haya que migrar.</p>
+</section>
+
+<!-- 12. Cierre -->
+<section class="s">
+  <div class="steps"><div class="brand"><img src="assets/marca-chicle.png" alt="">Código Fresco</div><ol><li class="done">Entender</li><li class="done">Diagnóstico</li><li class="done">Solución</li><li class="done">Resultados</li><li class="done">Inversión</li><li class="on">Siguiente paso</li><img class="walker b" src="assets/marca-caminante.png" alt="" style="left:98.0%"></ol><div class="pg">12 / 12</div></div>
+  <div class="eyebrow">Siguiente paso</div>
+  <h2>Empecemos por entender su negocio</h2>
+  <div class="g3 mt2 pain">
+    <div class="card"><div class="num">01</div><h3>Conversación inicial</h3><p>Nos cuenta cómo trabaja hoy y qué le quita más tiempo.</p></div>
+    <div class="card"><div class="num">02</div><h3>Diagnóstico y propuesta</h3><p>Plan por etapas con alcance, tiempo e inversión.</p></div>
+    <div class="card"><div class="num">03</div><h3>Primera entrega</h3><p>Algo funcionando en las primeras dos semanas.</p></div>
+  </div>
+  <div class="grow"></div>
+  <div class="cta">
+    <div>
+      <h2>Conversemos por WhatsApp</h2>
+      <p>Coordinamos el diagnóstico en una llamada de 30 minutos.</p>
+      <a class="btn" href="https://wa.me/50763006579?text=Hola%20C%C3%B3digo%20Fresco%2C%20vi%20su%20portafolio%20y%20quiero%20conversar%20sobre%20un%20proyecto."><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> +507 6300-6579</a>
+      <p style="font-size:13px;margin-top:14px">wa.me/50763006579 · codigofresco.com · hola@codigofresco.com</p>
+    </div>
+    <a class="qr" href="https://wa.me/50763006579?text=Hola%20C%C3%B3digo%20Fresco%2C%20vi%20su%20portafolio%20y%20quiero%20conversar%20sobre%20un%20proyecto."><img src="assets/qr-whatsapp.svg" alt="Código QR para escribir por WhatsApp"></a>
+  </div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "css_bloqueante": 0,
+  "estilos_inline": 1,
+  "formulario_en_portada": false,
+  "buscador_archivo_en_portada": false,
+  "catalogo_servicios": false,
+  "polyfills_antiguos": false,
+  "url_can_parse_preservado": true
+}
