@@ -171,6 +171,10 @@
     "published": "2026-08-06",
     "modified": "2026-11-14"
   },
+  "app/(es)/presentacion/carpoint/page.tsx": {
+    "published": "2026-12-09",
+    "modified": "2026-12-09"
+  },
   "app/(es)/presentacion/page.tsx": {
     "published": "2026-11-27",
     "modified": "2026-11-27"
@@ -299,13 +303,17 @@
     "published": "2026-11-14",
     "modified": "2026-11-14"
   },
+  "app/components/presentacion/deck-carpoint.tsx": {
+    "published": "2026-12-09",
+    "modified": "2026-12-09"
+  },
   "app/components/presentacion/deck-progress.tsx": {
     "published": "2026-11-27",
     "modified": "2026-11-27"
   },
   "app/components/presentacion/deck.tsx": {
     "published": "2026-11-27",
-    "modified": "2026-11-27"
+    "modified": "2026-12-09"
   },
   "app/fonts.ts": {
     "published": "2026-11-14",
@@ -429,7 +437,7 @@
   },
   "app/lib/presentacion.ts": {
     "published": "2026-11-27",
-    "modified": "2026-11-27"
+    "modified": "2026-12-09"
   },
   "app/lib/seo.ts": {
     "published": "2026-08-17",
